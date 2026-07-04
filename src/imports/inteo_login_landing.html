@@ -1,0 +1,500 @@
+
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Cinzel:wght@400;500&family=Jost:wght@300;400;500&display=swap');
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  .page {
+    background: #0d0a07;
+    min-height: 100vh;
+    font-family: 'Jost', sans-serif;
+    position: relative;
+    overflow-x: hidden;
+  }
+
+  .bg-texture {
+    position: fixed; inset: 0;
+    background:
+      radial-gradient(ellipse 80% 60% at 50% 0%, #2a1f12 0%, transparent 65%),
+      radial-gradient(ellipse 40% 30% at 80% 80%, #1a100a 0%, transparent 60%),
+      #0d0a07;
+    pointer-events: none;
+    z-index: 0;
+  }
+
+  .grain {
+    position: fixed; inset: 0;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.04'/%3E%3C/svg%3E");
+    opacity: 0.15;
+    pointer-events: none;
+    z-index: 1;
+  }
+
+  .content { position: relative; z-index: 2; }
+
+  /* NAV */
+  nav {
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 28px 52px;
+    border-bottom: 0.5px solid rgba(180,150,90,0.18);
+  }
+
+  .nav-logo {
+    font-family: 'Cinzel', serif;
+    font-size: 13px;
+    letter-spacing: 0.35em;
+    color: rgba(200,170,110,0.5);
+    text-transform: uppercase;
+  }
+
+  .login-btn {
+    font-family: 'Jost', sans-serif;
+    font-size: 12px;
+    font-weight: 400;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: #0d0a07;
+    background: linear-gradient(135deg, #c8a96e 0%, #e8c98a 50%, #b8914a 100%);
+    border: none;
+    padding: 10px 28px;
+    cursor: pointer;
+    transition: opacity 0.2s;
+    border-radius: 1px;
+  }
+  .login-btn:hover { opacity: 0.85; }
+
+  /* HERO */
+  .hero {
+    text-align: center;
+    padding: 72px 40px 56px;
+  }
+
+  .eyebrow {
+    font-family: 'Jost', sans-serif;
+    font-size: 10px;
+    letter-spacing: 0.5em;
+    text-transform: uppercase;
+    color: rgba(200,170,110,0.55);
+    margin-bottom: 24px;
+  }
+
+  .brand-name {
+    font-family: 'Cinzel', serif;
+    font-size: clamp(72px, 14vw, 130px);
+    font-weight: 400;
+    letter-spacing: 0.18em;
+    color: #c8a96e;
+    line-height: 1;
+    background: linear-gradient(180deg, #e8c98a 0%, #c8a96e 45%, #8a6530 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    margin-bottom: 20px;
+  }
+
+  .tagline {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 18px;
+    font-style: italic;
+    color: rgba(200,170,110,0.45);
+    letter-spacing: 0.12em;
+    margin-bottom: 52px;
+  }
+
+  .divider {
+    display: flex; align-items: center; justify-content: center; gap: 16px;
+    margin-bottom: 64px;
+  }
+  .divider-line { width: 80px; height: 0.5px; background: rgba(200,170,110,0.3); }
+  .divider-diamond {
+    width: 6px; height: 6px;
+    background: #c8a96e;
+    transform: rotate(45deg);
+    opacity: 0.6;
+  }
+
+  /* SECTION TITLE */
+  .section-label {
+    text-align: center;
+    font-family: 'Jost', sans-serif;
+    font-size: 10px;
+    letter-spacing: 0.5em;
+    text-transform: uppercase;
+    color: rgba(200,170,110,0.4);
+    margin-bottom: 48px;
+    padding: 0 40px;
+  }
+
+  /* CATEGORIES */
+  .categories-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1px;
+    background: rgba(200,170,110,0.08);
+    margin: 0;
+    border-top: 0.5px solid rgba(200,170,110,0.12);
+    border-bottom: 0.5px solid rgba(200,170,110,0.12);
+  }
+
+  .cat-card {
+    background: #0d0a07;
+    padding: 40px 36px;
+    cursor: pointer;
+    transition: background 0.3s;
+    position: relative;
+    overflow: hidden;
+  }
+  .cat-card:hover { background: #141009; }
+  .cat-card::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 2px;
+    background: linear-gradient(90deg, transparent, #c8a96e, transparent);
+    opacity: 0;
+    transition: opacity 0.3s;
+  }
+  .cat-card:hover::before { opacity: 1; }
+
+  .cat-number {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 11px;
+    letter-spacing: 0.3em;
+    color: rgba(200,170,110,0.3);
+    margin-bottom: 16px;
+    display: block;
+  }
+
+  .cat-icon {
+    font-size: 28px;
+    margin-bottom: 16px;
+    display: block;
+    filter: sepia(1) hue-rotate(5deg) saturate(0.6) brightness(0.8);
+  }
+
+  .cat-title {
+    font-family: 'Cinzel', serif;
+    font-size: 15px;
+    font-weight: 400;
+    letter-spacing: 0.12em;
+    color: #c8a96e;
+    margin-bottom: 8px;
+    text-transform: uppercase;
+  }
+
+  .cat-desc {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 14px;
+    color: rgba(200,170,110,0.45);
+    line-height: 1.7;
+    font-style: italic;
+    margin-bottom: 16px;
+  }
+
+  .cat-tags {
+    display: flex; flex-wrap: wrap; gap: 6px;
+  }
+
+  .tag {
+    font-size: 9px;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: rgba(200,170,110,0.5);
+    border: 0.5px solid rgba(200,170,110,0.2);
+    padding: 3px 8px;
+    border-radius: 0;
+    font-family: 'Jost', sans-serif;
+  }
+
+  .cat-arrow {
+    position: absolute;
+    right: 28px;
+    bottom: 28px;
+    font-size: 18px;
+    color: rgba(200,170,110,0.2);
+    transition: color 0.3s, transform 0.3s;
+    font-family: 'Cormorant Garamond', serif;
+  }
+  .cat-card:hover .cat-arrow { color: rgba(200,170,110,0.7); transform: translateX(4px); }
+
+  /* FEATURED BANNER */
+  .featured-banner {
+    margin: 0;
+    padding: 52px 52px;
+    display: flex; align-items: center; justify-content: space-between;
+    border-bottom: 0.5px solid rgba(200,170,110,0.1);
+    flex-wrap: wrap; gap: 24px;
+  }
+
+  .banner-left {}
+  .banner-label {
+    font-size: 9px; letter-spacing: 0.45em; text-transform: uppercase;
+    color: rgba(200,170,110,0.35); margin-bottom: 8px; font-family: 'Jost', sans-serif;
+  }
+  .banner-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 32px;
+    color: rgba(200,170,110,0.8);
+    font-style: italic;
+  }
+
+  .explore-btn {
+    font-family: 'Jost', sans-serif;
+    font-size: 10px;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    color: #c8a96e;
+    background: transparent;
+    border: 0.5px solid rgba(200,170,110,0.4);
+    padding: 12px 32px;
+    cursor: pointer;
+    transition: all 0.25s;
+  }
+  .explore-btn:hover {
+    background: rgba(200,170,110,0.06);
+    border-color: rgba(200,170,110,0.7);
+  }
+
+  /* FOOTER */
+  .footer {
+    padding: 36px 52px;
+    display: flex; align-items: center; justify-content: space-between;
+    flex-wrap: wrap; gap: 16px;
+  }
+  .footer-brand {
+    font-family: 'Cinzel', serif;
+    font-size: 11px; letter-spacing: 0.3em;
+    color: rgba(200,170,110,0.25);
+  }
+  .footer-text {
+    font-size: 11px; color: rgba(200,170,110,0.2);
+    font-family: 'Jost', sans-serif; letter-spacing: 0.1em;
+  }
+</style>
+
+<div class="page">
+  <div class="bg-texture"></div>
+  <div class="grain"></div>
+
+  <div class="content">
+    <nav>
+      <div class="nav-logo">Inteo &nbsp;·&nbsp; Maison de Luxe</div>
+      <button class="login-btn">Sign In</button>
+    </nav>
+
+    <div class="hero">
+      <p class="eyebrow">Curated Interiors of the World</p>
+      <div class="brand-name">INTEO</div>
+      <p class="tagline">Where architecture meets antiquity</p>
+      <div class="divider">
+        <div class="divider-line"></div>
+        <div class="divider-diamond"></div>
+        <div class="divider-line"></div>
+      </div>
+    </div>
+
+    <p class="section-label">Explore our collections</p>
+
+    <div class="categories-grid">
+
+      <div class="cat-card">
+        <span class="cat-number">01</span>
+        <span class="cat-icon">🕯</span>
+        <div class="cat-title">Chandeliers</div>
+        <p class="cat-desc">Cascading crystal, hand-blown Murano glass, and antique brass — light as sculpture.</p>
+        <div class="cat-tags">
+          <span class="tag">Crystal</span>
+          <span class="tag">Murano Glass</span>
+          <span class="tag">Wrought Iron</span>
+          <span class="tag">Art Deco</span>
+          <span class="tag">Empire</span>
+          <span class="tag">Rococo</span>
+        </div>
+        <div class="cat-arrow">→</div>
+      </div>
+
+      <div class="cat-card">
+        <span class="cat-number">02</span>
+        <span class="cat-icon">🪨</span>
+        <div class="cat-title">Rare Marbles</div>
+        <p class="cat-desc">Quarried from the world's most coveted geological wonders — raw, eternal, unmatched.</p>
+        <div class="cat-tags">
+          <span class="tag">Calacatta</span>
+          <span class="tag">Statuario</span>
+          <span class="tag">Nero Marquina</span>
+          <span class="tag">Breccia</span>
+          <span class="tag">Verde Alpi</span>
+          <span class="tag">Onyx</span>
+        </div>
+        <div class="cat-arrow">→</div>
+      </div>
+
+      <div class="cat-card">
+        <span class="cat-number">03</span>
+        <span class="cat-icon">🗺</span>
+        <div class="cat-title">Marble by Origin</div>
+        <p class="cat-desc">Each region yields stone with a distinct soul — from the hills of Carrara to the courts of Persia.</p>
+        <div class="cat-tags">
+          <span class="tag">Indian Makrana</span>
+          <span class="tag">Persian Emperador</span>
+          <span class="tag">Portuguese Moca Cream</span>
+          <span class="tag">Turkish White</span>
+          <span class="tag">Greek Thassos</span>
+          <span class="tag">Belgian Black</span>
+        </div>
+        <div class="cat-arrow">→</div>
+      </div>
+
+      <div class="cat-card">
+        <span class="cat-number">04</span>
+        <span class="cat-icon">🏺</span>
+        <div class="cat-title">Mosaic & Inlay Art</div>
+        <p class="cat-desc">Millennia-old traditions of pietra dura, Zellige, and Roman mosaic revived for modern interiors.</p>
+        <div class="cat-tags">
+          <span class="tag">Pietra Dura</span>
+          <span class="tag">Zellige Moroccan</span>
+          <span class="tag">Byzantine</span>
+          <span class="tag">Florentine Scagliola</span>
+          <span class="tag">Mother of Pearl</span>
+        </div>
+        <div class="cat-arrow">→</div>
+      </div>
+
+      <div class="cat-card">
+        <span class="cat-number">05</span>
+        <span class="cat-icon">🪟</span>
+        <div class="cat-title">Stained Glass & Lattices</div>
+        <p class="cat-desc">Jali screens, Gothic tracery, and Art Nouveau panels — translucent stories told in light.</p>
+        <div class="cat-tags">
+          <span class="tag">Mughal Jali</span>
+          <span class="tag">Gothic Lead</span>
+          <span class="tag">Tiffany Style</span>
+          <span class="tag">Mashrabiya</span>
+          <span class="tag">Arabesque</span>
+        </div>
+        <div class="cat-arrow">→</div>
+      </div>
+
+      <div class="cat-card">
+        <span class="cat-number">06</span>
+        <span class="cat-icon">🌿</span>
+        <div class="cat-title">Exotic Hardwoods</div>
+        <p class="cat-desc">Sustainably sourced rare timbers — ebony, zebrawood, wenge — for panelling and flooring.</p>
+        <div class="cat-tags">
+          <span class="tag">Macassar Ebony</span>
+          <span class="tag">Zebrawood</span>
+          <span class="tag">Wenge</span>
+          <span class="tag">Rosewood</span>
+          <span class="tag">Amboyna Burl</span>
+        </div>
+        <div class="cat-arrow">→</div>
+      </div>
+
+      <div class="cat-card">
+        <span class="cat-number">07</span>
+        <span class="cat-icon">✦</span>
+        <div class="cat-title">Gilded & Metalwork</div>
+        <p class="cat-desc">Gold leaf, repoussé brass, and patinated bronze surfaces that command reverence.</p>
+        <div class="cat-tags">
+          <span class="tag">22K Gold Leaf</span>
+          <span class="tag">Repoussé Brass</span>
+          <span class="tag">Oxidised Bronze</span>
+          <span class="tag">Silver Leaf</span>
+          <span class="tag">Champlevé</span>
+        </div>
+        <div class="cat-arrow">→</div>
+      </div>
+
+      <div class="cat-card">
+        <span class="cat-number">08</span>
+        <span class="cat-icon">🧵</span>
+        <div class="cat-title">Heritage Textiles</div>
+        <p class="cat-desc">Hand-loomed silks, Aubusson tapestries, and brocades woven in centuries-old traditions.</p>
+        <div class="cat-tags">
+          <span class="tag">Kanchipuram Silk</span>
+          <span class="tag">Aubusson Tapestry</span>
+          <span class="tag">Venetian Damask</span>
+          <span class="tag">Ikat</span>
+          <span class="tag">Suzani</span>
+        </div>
+        <div class="cat-arrow">→</div>
+      </div>
+
+      <div class="cat-card">
+        <span class="cat-number">09</span>
+        <span class="cat-icon">🏛</span>
+        <div class="cat-title">Decorative Stone & Onyx</div>
+        <p class="cat-desc">Backlit onyx panels, lapis lazuli insets, and travertine surfaces with otherworldly depth.</p>
+        <div class="cat-tags">
+          <span class="tag">Honey Onyx</span>
+          <span class="tag">Lapis Lazuli</span>
+          <span class="tag">Travertine</span>
+          <span class="tag">Alabaster</span>
+          <span class="tag">Quartzite</span>
+          <span class="tag">Malachite</span>
+        </div>
+        <div class="cat-arrow">→</div>
+      </div>
+
+      <div class="cat-card">
+        <span class="cat-number">10</span>
+        <span class="cat-icon">💎</span>
+        <div class="cat-title">Statement Hardware</div>
+        <p class="cat-desc">Door handles, cabinet pulls, and fixtures as jewellery — hand-cast, hand-finished.</p>
+        <div class="cat-tags">
+          <span class="tag">Antique Brass</span>
+          <span class="tag">Unlacquered Brass</span>
+          <span class="tag">Polished Nickel</span>
+          <span class="tag">Burnished Gold</span>
+          <span class="tag">Gun Metal</span>
+        </div>
+        <div class="cat-arrow">→</div>
+      </div>
+
+      <div class="cat-card">
+        <span class="cat-number">11</span>
+        <span class="cat-icon">🪞</span>
+        <div class="cat-title">Antique Mirrors & Glass</div>
+        <p class="cat-desc">Mercury glass, foxed mirrors, and hand-silvered Venetian panels that age with grace.</p>
+        <div class="cat-tags">
+          <span class="tag">Mercury Glass</span>
+          <span class="tag">Foxed Venetian</span>
+          <span class="tag">Antiqued Bronze</span>
+          <span class="tag">Smoked Glass</span>
+          <span class="tag">Convex</span>
+        </div>
+        <div class="cat-arrow">→</div>
+      </div>
+
+      <div class="cat-card">
+        <span class="cat-number">12</span>
+        <span class="cat-icon">🌊</span>
+        <div class="cat-title">Handcrafted Tiles</div>
+        <p class="cat-desc">Encaustic cement, hand-painted Talavera, and terra cotta from ancient Mediterranean kilns.</p>
+        <div class="cat-tags">
+          <span class="tag">Encaustic Cement</span>
+          <span class="tag">Talavera</span>
+          <span class="tag">Iznik</span>
+          <span class="tag">Delft</span>
+          <span class="tag">Terracotta</span>
+          <span class="tag">Hispano-Moresque</span>
+        </div>
+        <div class="cat-arrow">→</div>
+      </div>
+
+    </div>
+
+    <div class="featured-banner">
+      <div class="banner-left">
+        <p class="banner-label">Current focus</p>
+        <p class="banner-title">The Persian Marble Collection — Spring 2026</p>
+      </div>
+      <button class="explore-btn">Explore Collection</button>
+    </div>
+
+    <div class="footer">
+      <div class="footer-brand">INTEO</div>
+      <div class="footer-text">By appointment · Mumbai · Milan · London</div>
+    </div>
+  </div>
+</div>

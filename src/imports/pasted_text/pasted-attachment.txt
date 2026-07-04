@@ -1,0 +1,946 @@
+# COMPLETE HIERARCHICAL CATEGORIZATION - ADDITIONAL PROPERTY TYPES
+## Bungalows, Royal Palaces, Mountain Chalets, Beach Houses, Private Yachts, Restaurants & Stores
+
+---
+
+## 🏘️ BUNGALOWS (9 Main Categories)
+
+```
+BUNGALOWS
+│
+├── Grand Entrance & Foyer
+│   ├── Single-Story Entry Designs (40-50 images)
+│   ├── Artistic Entry Installations (40-50 images)
+│   ├── Open Entrance Galleries (40-45 images)
+│   ├── Heritage Architectural Entries (40-45 images)
+│   ├── Contemporary Minimalist Entries (40-45 images)
+│   └── Statement Foyer Lighting (40-45 images)
+│
+├── Primary Formal Living Room
+│   ├── Double-Height Living Spaces (45-50 images)
+│   ├── Feature Wall Installations (45-50 images)
+│   ├── Custom Statement Lighting (40-45 images)
+│   ├── Modular Seating Arrangements (40-45 images)
+│   ├── Large Format Rugs & Textiles (40-45 images)
+│   ├── Fireplace Focal Points (40-45 images)
+│   └── Connection to Outdoor Spaces (40-45 images)
+│
+├── Open Kitchen & Dining
+│   ├── Large Island Kitchens (45-50 images)
+│   ├── Marble & Stone Countertops (45-50 images)
+│   ├── Open Kitchen-to-Dining Flow (40-45 images)
+│   ├── Premium Appliances (40-45 images)
+│   ├── Custom Cabinetry & Storage (40-45 images)
+│   ├── Island Pendant Lighting (40-45 images)
+│   ├── Dining Table Settings (40-45 images)
+│   └── Kitchen-Dining Ambiance (40-45 images)
+│
+├── Master Bedroom Suite
+│   ├── Ground-Floor Master Suites (45-50 images)
+│   ├── Comfortable Bed Designs (45-50 images)
+│   ├── Seating Niches & Reading Areas (40-45 images)
+│   ├── Warm Ambient Lighting (40-45 images)
+│   ├── Connection to Private Outdoor (40-45 images)
+│   ├── Custom Headboard Walls (40-45 images)
+│   ├── Layered Textiles & Rugs (40-45 images)
+│   └── Personal Art Collections (40-45 images)
+│
+├── Spa-Inspired Bathrooms
+│   ├── Freestanding Soaking Tubs (45-50 images)
+│   ├── Walk-In Shower Systems (45-50 images)
+│   ├── Dual Vanity Designs (40-45 images)
+│   ├── Natural Stone Finishes (40-45 images)
+│   ├── Heated Flooring Systems (40-45 images)
+│   ├── Wellness Lighting (40-45 images)
+│   ├── Steam Rooms & Saunas (40-45 images)
+│   └── Spa Accessories & Details (40-45 images)
+│
+├── Guest Bedrooms
+│   ├── Comfortable Guest Beds (45-50 images)
+│   ├── Ensuite Bathroom Guest Rooms (45-50 images)
+│   ├── Guest Room Ambiance (40-45 images)
+│   ├── Multi-Functional Furniture (40-45 images)
+│   ├── Quality Linens & Textiles (40-45 images)
+│   ├── Soft Accent Lighting (40-45 images)
+│   ├── Guest Amenities Display (40-45 images)
+│   └── Private Sitting Areas (40-45 images)
+│
+├── Home Office & Study
+│   ├── Dedicated Office Spaces (45-50 images)
+│   ├── Custom Desks & Workstations (45-50 images)
+│   ├── Built-in Shelving & Storage (40-45 images)
+│   ├── Task & Ambient Lighting (40-45 images)
+│   ├── Video Conference Setup (40-45 images)
+│   ├── Comfort Seating (40-45 images)
+│   ├── Acoustic Treatments (40-45 images)
+│   └── Organized Office Design (40-45 images)
+│
+├── Recreation & Entertainment
+│   ├── Home Theater Spaces (45-50 images)
+│   ├── Game Room Setups (45-50 images)
+│   ├── Casual Seating Areas (40-45 images)
+│   ├── Entertainment Lighting (40-45 images)
+│   ├── Audio/Visual Integration (40-45 images)
+│   ├── Bar Counter Areas (40-45 images)
+│   ├── Billiards & Gaming Tables (40-45 images)
+│   └── Recreation Room Decor (40-45 images)
+│
+└── Outdoor Living & Verandas
+    ├── Large Covered Verandas (45-50 images)
+    ├── Terrace & Patio Designs (45-50 images)
+    ├── Outdoor Lounge Furniture (40-45 images)
+    ├── Landscape Lighting (40-45 images)
+    ├── Garden Integration (40-45 images)
+    ├── Fire Pits & Heating (40-45 images)
+    ├── Dining Pergolas (40-45 images)
+    └── Natural Material Finishes (40-45 images)
+```
+
+---
+
+## 👑 ROYAL PALACES (14 Main Categories)
+
+```
+ROYAL PALACES
+│
+├── Throne Room & State Hall
+│   ├── Grand Throne Configurations (45-50 images)
+│   ├── Ceremonial Staging (45-50 images)
+│   ├── Ornate Wall Treatments (40-45 images)
+│   ├── Dramatic Chandeliers (40-45 images)
+│   ├── Gold & Precious Finishes (40-45 images)
+│   ├── Marble Flooring (40-45 images)
+│   ├── Grand Scale Design (40-45 images)
+│   ├── Throne Dais & Platform (40-45 images)
+│   └── State Portrait Galleries (40-45 images)
+│
+├── Grand State Reception Hall
+│   ├── Multi-Story Reception Spaces (45-50 images)
+│   ├── Ornate Ceiling Details (45-50 images)
+│   ├── Architectural Columns (40-45 images)
+│   ├── Grand Chandeliers (40-45 images)
+│   ├── Formal Seating Arrangements (40-45 images)
+│   ├── Royal Carpet & Rugs (40-45 images)
+│   ├── Heritage Artwork (40-45 images)
+│   ├── Diplomatic Reception Layout (40-45 images)
+│   └── State Reception Decor (40-45 images)
+│
+├── Royal Ballroom
+│   ├── Massive Dance Floors (45-50 images)
+│   ├── Crystal Chandeliers (45-50 images)
+│   ├── Ornate Crown Molding (40-45 images)
+│   ├── Formal Ballroom Seating (40-45 images)
+│   ├── Musician Platforms (40-45 images)
+│   ├── Dramatic Drapery (40-45 images)
+│   ├── Ballroom Lighting Design (40-45 images)
+│   ├── Grand Staircases (40-45 images)
+│   └── Formal Ball Setup (40-45 images)
+│
+├── Royal Private Quarters
+│   ├── Private Bedroom Suites (45-50 images)
+│   ├── Royal Four-Poster Beds (45-50 images)
+│   ├── Sitting Rooms & Parlors (40-45 images)
+│   ├── Private Fireplaces (40-45 images)
+│   ├── Personal Art Collections (40-45 images)
+│   ├── Warm Intimate Lighting (40-45 images)
+│   ├── Heritage Textiles (40-45 images)
+│   ├── Private Balconies (40-45 images)
+│   └── Royal Suite Dressing Rooms (40-45 images)
+│
+├── State Dining Hall
+│   ├── Long Formal Dining Tables (45-50 images)
+│   ├── Grand State Chandeliers (45-50 images)
+│   ├── Ornate Paneling (40-45 images)
+│   ├── State Dinnerware Display (40-45 images)
+│   ├── Wine Cellar & Display (40-45 images)
+│   ├── Formal Place Settings (40-45 images)
+│   ├── State Portrait Galleries (40-45 images)
+│   ├── Formal Curtains & Drapes (40-45 images)
+│   └── Ceremonial Dining Setup (40-45 images)
+│
+├── Library & Study
+│   ├── Extensive Book Collections (45-50 images)
+│   ├── Dark Wood Paneling (45-50 images)
+│   ├── Leather Furniture (40-45 images)
+│   ├── Royal Fireplaces (40-45 images)
+│   ├── Heritage Desks (40-45 images)
+│   ├── Warm Lighting (40-45 images)
+│   ├── Rare Manuscripts Display (40-45 images)
+│   ├── Library Ladders (40-45 images)
+│   └── Academic Collections (40-45 images)
+│
+├── Art Gallery & Museum
+│   ├── Museum-Quality Track Lighting (45-50 images)
+│   ├── Gallery Wall Systems (45-50 images)
+│   ├── Climate Control (40-45 images)
+│   ├── Pedestal Display Systems (40-45 images)
+│   ├── Marble Gallery Flooring (40-45 images)
+│   ├── Royal Art Collections (40-45 images)
+│   ├── Sculpture Display Areas (40-45 images)
+│   ├── Custom Gallery Frames (40-45 images)
+│   └── Rotating Exhibition Space (40-45 images)
+│
+├── Royal Music Room
+│   ├── Grand Piano Installations (45-50 images)
+│   ├── Acoustic Design (45-50 images)
+│   ├── Performance Stages (40-45 images)
+│   ├── Royal Seating (40-45 images)
+│   ├── Instrument Display (40-45 images)
+│   ├── Ornate Ceiling (40-45 images)
+│   ├── Formal Lighting (40-45 images)
+│   ├── Heritage Instruments (40-45 images)
+│   └── Concert Hall Setup (40-45 images)
+│
+├── Ceremonial Chambers
+│   ├── Crown Jewel Displays (45-50 images)
+│   ├── Ceremonial Artifact Storage (45-50 images)
+│   ├── Security Features (40-45 images)
+│   ├── Formal Display Cases (40-45 images)
+│   ├── Dramatic Lighting (40-45 images)
+│   ├── Gold & Precious Finishes (40-45 images)
+│   ├── Ornate Architecture (40-45 images)
+│   ├── Historic Ceremony Setups (40-45 images)
+│   └── Regal Display (40-45 images)
+│
+├── Royal Kitchen & Pantry
+│   ├── Commercial Kitchen Equipment (45-50 images)
+│   ├── Staff Kitchen Areas (45-50 images)
+│   ├── Formal Pantry Design (40-45 images)
+│   ├── Food Preparation Stations (40-45 images)
+│   ├── Storage & Organization (40-45 images)
+│   ├── Service Areas (40-45 images)
+│   ├── Kitchen Lighting (40-45 images)
+│   ├── Equipment Display (40-45 images)
+│   └── Formal Serving Stations (40-45 images)
+│
+├── Royal Bathhouse
+│   ├── Spa Pools & Baths (45-50 images)
+│   ├── Ornate Tile Work (45-50 images)
+│   ├── Steam & Sauna Rooms (40-45 images)
+│   ├── Marble Surfaces (40-45 images)
+│   ├── Luxury Fixtures (40-45 images)
+│   ├── Formal Dressing Rooms (40-45 images)
+│   ├── Wellness Features (40-45 images)
+│   ├── Heated Floors (40-45 images)
+│   └── Formal Bathing Chambers (40-45 images)
+│
+├── Courtyard & Gardens
+│   ├── Formal Palace Courtyards (45-50 images)
+│   ├── Ornamental Fountains (45-50 images)
+│   ├── Formal Landscape Design (40-45 images)
+│   ├── Sculpture Gardens (40-45 images)
+│   ├── Ornamental Plantings (40-45 images)
+│   ├── Formal Walkways (40-45 images)
+│   ├── Water Features (40-45 images)
+│   ├── Evening Lighting Design (40-45 images)
+│   └── Ceremonial Garden Spaces (40-45 images)
+│
+├── Guard Halls & Security
+│   ├── Royal Guard Stations (45-50 images)
+│   ├── Formal Security Design (45-50 images)
+│   ├── Discreet Security Features (40-45 images)
+│   ├── Guard Room Seating (40-45 images)
+│   ├── Communication Systems (40-45 images)
+│   ├── Strategic Viewing Areas (40-45 images)
+│   ├── Secret Passage Design (40-45 images)
+│   ├── Secure Entry Points (40-45 images)
+│   └── Formal Guard Decor (40-45 images)
+│
+└── Royal Chapel
+    ├── Ornate Chapel Interiors (45-50 images)
+    ├── Altar Designs (45-50 images)
+    ├── Religious Artwork (40-45 images)
+    ├── Chapel Seating (40-45 images)
+    ├── Stained Glass (40-45 images)
+    ├── Ornate Chandeliers (40-45 images)
+    ├── Sacred Decor (40-45 images)
+    ├── Formal Lighting (40-45 images)
+    └── Ceremonial Setup (40-45 images)
+```
+
+---
+
+## ⛰️ MOUNTAIN CHALETS (10 Main Categories)
+
+```
+MOUNTAIN CHALETS
+│
+├── Alpine Entry & Foyer
+│   ├── Stone Entry Walls (40-50 images)
+│   ├── Wood Beam Entries (40-50 images)
+│   ├── Mountain View Entries (40-45 images)
+│   ├── Fireplace Focal Points (40-45 images)
+│   ├── Rustic Luxury Entries (40-45 images)
+│   ├── Boot & Gear Areas (40-45 images)
+│   └── Warming Seating (40-45 images)
+│
+├── Grand Rustic Living Room
+│   ├── Stone Feature Walls (45-50 images)
+│   ├── Large Fireplaces (45-50 images)
+│   ├── Exposed Wooden Beams (40-45 images)
+│   ├── Cozy Seating Arrangements (40-45 images)
+│   ├── Mountain View Windows (40-45 images)
+│   ├── Warm Ambient Lighting (40-45 images)
+│   ├── Layered Textiles & Rugs (40-45 images)
+│   └── Heritage Artwork (40-45 images)
+│
+├── Chef's Kitchen & Dining
+│   ├── Professional Kitchen Setup (45-50 images)
+│   ├── Large Dining Tables (45-50 images)
+│   ├── Stone Countertops (40-45 images)
+│   ├── Wood Finishes (40-45 images)
+│   ├── Mountain View Dining (40-45 images)
+│   ├── Open Kitchen Layout (40-45 images)
+│   ├── Rustic Ambiance (40-45 images)
+│   └── Formal Place Settings (40-45 images)
+│
+├── Master Mountain Suite
+│   ├── Rustic Bed Designs (45-50 images)
+│   ├── Stone Fireplaces (45-50 images)
+│   ├── Mountain View Windows (40-45 images)
+│   ├── Wood Paneling (40-45 images)
+│   ├── Cozy Textiles (40-45 images)
+│   ├── Warm Lighting Design (40-45 images)
+│   ├── Private Seating Areas (40-45 images)
+│   └── Nature Connection (40-45 images)
+│
+├── Spa Bathroom & Wellness
+│   ├── Stone & Marble Bathrooms (45-50 images)
+│   ├── Soaking Tubs (45-50 images)
+│   ├── Sauna & Steam Rooms (40-45 images)
+│   ├── Natural Materials (40-45 images)
+│   ├── Mountain View Bathrooms (40-45 images)
+│   ├── Warm Lighting (40-45 images)
+│   ├── Heated Floors (40-45 images)
+│   └── Wellness Features (40-45 images)
+│
+├── Guest Bedrooms
+│   ├── Rustic Comfort Beds (45-50 images)
+│   ├── Stone & Wood Details (45-50 images)
+│   ├── Ensuite Bathrooms (40-45 images)
+│   ├── Mountain View Rooms (40-45 images)
+│   ├── Warm Furnishings (40-45 images)
+│   ├── Cozy Lighting (40-45 images)
+│   ├── Heritage Textiles (40-45 images)
+│   └── Guest Comfort Features (40-45 images)
+│
+├── Ski Lodge Lounge
+│   ├── Large Fireplaces (45-50 images)
+│   ├── Casual Seating (45-50 images)
+│   ├── Après-Ski Bars (40-45 images)
+│   ├── Warming Areas (40-45 images)
+│   ├── Stone & Wood Design (40-45 images)
+│   ├── Rustic Decor (40-45 images)
+│   ├── Ambient Lighting (40-45 images)
+│   └── Mountain Memorabilia (40-45 images)
+│
+├── Library & Study
+│   ├── Dark Wood Paneling (45-50 images)
+│   ├── Book Collections (45-50 images)
+│   ├── Fireplace Seating (40-45 images)
+│   ├── Custom Desks (40-45 images)
+│   ├── Warm Lighting (40-45 images)
+│   ├── Mountain Views (40-45 images)
+│   ├── Heritage Artwork (40-45 images)
+│   └── Intellectual Retreat (40-45 images)
+│
+├── Mountain Recreation
+│   ├── Game Rooms (45-50 images)
+│   ├── Billiards & Dart Boards (45-50 images)
+│   ├── Home Theaters (40-45 images)
+│   ├── Entertainment Bars (40-45 images)
+│   ├── Casual Seating (40-45 images)
+│   ├── Ambient Lighting (40-45 images)
+│   ├── Sport Equipment Display (40-45 images)
+│   └── Recreation Ambiance (40-45 images)
+│
+└── Outdoor Terraces & Views
+    ├── Large Stone Terraces (45-50 images)
+    ├── Mountain View Decks (45-50 images)
+    ├── Outdoor Fireplaces (40-45 images)
+    ├── Heated Outdoor Spaces (40-45 images)
+    ├── Stone & Wood Railings (40-45 images)
+    ├── Landscape Lighting (40-45 images)
+    ├── Alpine Gardens (40-45 images)
+    └── Sunset Viewing Areas (40-45 images)
+```
+
+---
+
+## 🏖️ BEACH HOUSES (10 Main Categories)
+
+```
+BEACH HOUSES
+│
+├── Beachfront Entry & Foyer
+│   ├── Open & Airy Entries (40-50 images)
+│   ├── Coastal Material Entries (40-50 images)
+│   ├── Ocean View Foyers (40-45 images)
+│   ├── Bright Lighting Design (40-45 images)
+│   ├── Sand-Free Entry Areas (40-45 images)
+│   ├── Coastal Decor (40-45 images)
+│   └── View Optimization (40-45 images)
+│
+├── Living Room with Ocean Views
+│   ├── Floor-to-Ceiling Windows (45-50 images)
+│   ├── Panoramic Ocean Views (45-50 images)
+│   ├── Light & Airy Seating (40-45 images)
+│   ├── Coastal Color Palettes (40-45 images)
+│   ├── Natural Light Maximization (40-45 images)
+│   ├── Waterproof Furnishings (40-45 images)
+│   ├── Relaxed Elegance (40-45 images)
+│   └── Ocean Breeze Connection (40-45 images)
+│
+├── Coastal Kitchen & Dining
+│   ├── Open Kitchen Designs (45-50 images)
+│   ├── Island Countertops (45-50 images)
+│   ├── Light Materials (40-45 images)
+│   ├── Dining with Ocean Views (40-45 images)
+│   ├── Casual Elegance (40-45 images)
+│   ├── Bright Lighting (40-45 images)
+│   ├── Easy-Clean Finishes (40-45 images)
+│   └── Beachside Ambiance (40-45 images)
+│
+├── Master Bedroom Retreat
+│   ├── Ocean View Beds (45-50 images)
+│   ├── Light & Breezy Designs (45-50 images)
+│   ├── Coastal Textiles (40-45 images)
+│   ├── Window Seating Nooks (40-45 images)
+│   ├── Relaxation Focus (40-45 images)
+│   ├── Natural Color Palettes (40-45 images)
+│   ├── Sound of Ocean Features (40-45 images)
+│   └── Beach Bedroom Ambiance (40-45 images)
+│
+├── Spa-Style Bathrooms
+│   ├── Open Shower Designs (45-50 images)
+│   ├── Outdoor Shower Areas (45-50 images)
+│   ├── Light & Natural Materials (40-45 images)
+│   ├── Ocean View Bathrooms (40-45 images)
+│   ├── Waterproof Finishes (40-45 images)
+│   ├── Soaking Tubs (40-45 images)
+│   ├── Bright Lighting (40-45 images)
+│   └── Beach Bathroom Spa (40-45 images)
+│
+├── Guest Bedrooms
+│   ├── Casual Comfort Beds (45-50 images)
+│   ├── Light & Airy Rooms (45-50 images)
+│   ├── Ocean View Guest Rooms (40-45 images)
+│   ├── Ensuite Bathrooms (40-45 images)
+│   ├── Coastal Furnishings (40-45 images)
+│   ├── Natural Lighting (40-45 images)
+│   ├── Relaxed Elegance (40-45 images)
+│   └── Beach House Comfort (40-45 images)
+│
+├── Casual Living Spaces
+│   ├── Family Room Designs (45-50 images)
+│   ├── Casual Seating (45-50 images)
+│   ├── Entertainment Areas (40-45 images)
+│   ├── Game Spaces (40-45 images)
+│   ├── Relaxed Furnishings (40-45 images)
+│   ├── Natural Light (40-45 images)
+│   ├── Casual Ambiance (40-45 images)
+│   └── Beach House Leisure (40-45 images)
+│
+├── Deck & Patio Areas
+│   ├── Large Ocean Decks (45-50 images)
+│   ├── Dining Decks (45-50 images)
+│   ├── Lounge Areas (40-45 images)
+│   ├── Weather-Resistant Furniture (40-45 images)
+│   ├── Ocean Breeze Seating (40-45 images)
+│   ├── Shade Structures (40-45 images)
+│   ├── Evening Lighting (40-45 images)
+│   └── Coastal Living Spaces (40-45 images)
+│
+├── Beach Access Features
+│   ├── Beach Entry Pathways (45-50 images)
+│   ├── Outdoor Shower Stations (45-50 images)
+│   ├── Gear Storage Areas (40-45 images)
+│   ├── Beach Equipment Display (40-45 images)
+│   ├── Sand Management (40-45 images)
+│   ├── Weatherproof Design (40-45 images)
+│   ├── Functional Beach Access (40-45 images)
+│   └── Beachside Convenience (40-45 images)
+│
+└── Waterfront Observation Spaces
+    ├── Large Window Installations (45-50 images)
+    ├── Window Seat Niches (45-50 images)
+    ├── Observation Decks (40-45 images)
+    ├── Binocular Stations (40-45 images)
+    ├── View Maximization (40-45 images)
+    ├── Natural Light Optimization (40-45 images)
+    ├── Sunset Viewing Areas (40-45 images)
+    └── Ocean Connection Spaces (40-45 images)
+```
+
+---
+
+## ⛵ PRIVATE YACHTS (9 Main Categories)
+
+```
+PRIVATE YACHTS
+│
+├── Master Cabin Suite
+│   ├── King Bed Configurations (40-50 images)
+│   ├── Built-in Sleeping Areas (40-50 images)
+│   ├── Compact Luxury Design (40-45 images)
+│   ├── Window Portholes (40-45 images)
+│   ├── Marine Finishes (40-45 images)
+│   ├── Lighting Solutions (40-45 images)
+│   ├── Storage Integration (40-45 images)
+│   └── Ocean View Bedrooms (40-45 images)
+│
+├── Guest Cabins
+│   ├── Multiple Guest Staterooms (45-50 images)
+│   ├── Bunk Bed Configurations (45-50 images)
+│   ├── Ensuite Marine Bathrooms (40-45 images)
+│   ├── Compact Guest Spaces (40-45 images)
+│   ├── Marine Materials (40-45 images)
+│   ├── Cabin Lighting (40-45 images)
+│   ├── Storage Solutions (40-45 images)
+│   └── Guest Comfort (40-45 images)
+│
+├── Main Saloon & Lounge
+│   ├── Open Salon Designs (45-50 images)
+│   ├── Compact Seating (45-50 images)
+│   ├── Panoramic Windows (40-45 images)
+│   ├── Entertainment Systems (40-45 images)
+│   ├── Luxury Materials (40-45 images)
+│   ├── Ambient Lighting (40-45 images)
+│   ├── Ocean Views (40-45 images)
+│   └── Saloon Furnishings (40-45 images)
+│
+├── Galley Kitchen
+│   ├── Compact Professional Kitchens (45-50 images)
+│   ├── Marine Appliances (45-50 images)
+│   ├── Storage & Organization (40-45 images)
+│   ├── Waterproof Finishes (40-45 images)
+│   ├── Stainless Steel Fixtures (40-45 images)
+│   ├── Efficient Layout (40-45 images)
+│   ├── Counter Designs (40-45 images)
+│   └── Yacht Kitchen Functionality (40-45 images)
+│
+├── Marine Bathrooms
+│   ├── Compact Head Designs (45-50 images)
+│   ├── Marine Fixtures (45-50 images)
+│   ├── Water-Efficient Systems (40-45 images)
+│   ├── Shower Enclosures (40-45 images)
+│   ├── Waterproof Materials (40-45 images)
+│   ├── Limited Space Solutions (40-45 images)
+│   ├── Luxury Marine Bathrooms (40-45 images)
+│   └── Functional Design (40-45 images)
+│
+├── Deck & Outdoor Spaces
+│   ├── Teak Deck Installations (45-50 images)
+│   ├── Outdoor Lounge Areas (45-50 images)
+│   ├── Sun Deck Seating (40-45 images)
+│   ├── Water-Resistant Furniture (40-45 images)
+│   ├── Dining Deck Setup (40-45 images)
+│   ├── Railing & Safety Features (40-45 images)
+│   ├── Shade Solutions (40-45 images)
+│   └── Deck Ambiance (40-45 images)
+│
+├── Bridge & Navigation
+│   ├── Control Room Setup (45-50 images)
+│   ├── Navigation Systems (45-50 images)
+│   ├── High-Tech Integration (40-45 images)
+│   ├── Captain's Station (40-45 images)
+│   ├── Monitor Displays (40-45 images)
+│   ├── Functional Seating (40-45 images)
+│   ├── Lighting Design (40-45 images)
+│   └── Technical Integration (40-45 images)
+│
+├── Water Toys & Storage
+│   ├── Jet Ski Storage (45-50 images)
+│   ├── Diving Equipment Areas (45-50 images)
+│   ├── Tender Boat Garage (40-45 images)
+│   ├── Sports Equipment Storage (40-45 images)
+│   ├── Watersports Gear (40-45 images)
+│   ├── Organized Storage (40-45 images)
+│   ├── Access & Deployment (40-45 images)
+│   └── Adventure Equipment (40-45 images)
+│
+└── Crew Areas
+    ├── Crew Quarters (45-50 images)
+    ├── Galley for Crew (45-50 images)
+    ├── Staff Bathroom (40-45 images)
+    ├── Crew Rest Areas (40-45 images)
+    ├── Compact Staff Spaces (40-45 images)
+    ├── Functional Design (40-45 images)
+    ├── Crew Comfort (40-45 images)
+    └── Behind-Scenes Areas (40-45 images)
+```
+
+---
+
+## 🍽️ RESTAURANTS (11 Main Categories)
+
+```
+RESTAURANTS
+│
+├── Fine Dining Salon
+│   ├── Elegant Table Settings (45-50 images)
+│   ├── Formal Seating Arrangements (45-50 images)
+│   ├── Ambient Lighting Design (40-45 images)
+│   ├── Feature Wall Installations (40-45 images)
+│   ├── High-End Furnishings (40-45 images)
+│   ├── Place Setting Details (40-45 images)
+│   ├── Formal Dining Ambiance (40-45 images)
+│   ├── Architectural Details (40-45 images)
+│   └── Luxury Service Setup (40-45 images)
+│
+├── Bar & Lounge Area
+│   ├── Luxury Bar Counters (45-50 images)
+│   ├── Premium Liquor Displays (45-50 images)
+│   ├── Lounge Seating (40-45 images)
+│   ├── Dramatic Bar Lighting (40-45 images)
+│   ├── Mixology Stations (40-45 images)
+│   ├── Cocktail Ambiance (40-45 images)
+│   ├── Bar Back Design (40-45 images)
+│   ├── Premium Finishes (40-45 images)
+│   └── Bar Service Setup (40-45 images)
+│
+├── Casual Dining Area
+│   ├── Comfortable Seating (45-50 images)
+│   ├── Casual Table Configurations (45-50 images)
+│   ├── Warm Lighting (40-45 images)
+│   ├── Accessible Design (40-45 images)
+│   ├── Family-Friendly Setup (40-45 images)
+│   ├── Open Kitchen View (40-45 images)
+│   ├── Casual Elegance (40-45 images)
+│   ├── Flow & Movement (40-45 images)
+│   └── Welcoming Ambiance (40-45 images)
+│
+├── Private Dining Rooms
+│   ├── Intimate Room Setups (45-50 images)
+│   ├── Private Table Configurations (45-50 images)
+│   ├── Soundproof Design (40-45 images)
+│   ├── Dramatic Private Lighting (40-45 images)
+│   ├── Executive Setup (40-45 images)
+│   ├── Private Service Features (40-45 images)
+│   ├── Bespoke Decor (40-45 images)
+│   ├── Meeting Space Integration (40-45 images)
+│   └── Intimate Ambiance (40-45 images)
+│
+├── Open Kitchen & Show Cooking
+│   ├── Kitchen Theater Design (45-50 images)
+│   ├── Live Cooking Stations (45-50 images)
+│   ├── Chef's Counter Seating (40-45 images)
+│   ├── Spectator Viewing (40-45 images)
+│   ├── Professional Equipment (40-45 images)
+│   ├── Theatrical Lighting (40-45 images)
+│   ├── Performance Kitchen (40-45 images)
+│   ├── Chef Interaction (40-45 images)
+│   └── Interactive Dining (40-45 images)
+│
+├── Main Kitchen & Prep
+│   ├── Professional Kitchen Layouts (45-50 images)
+│   ├── Commercial Equipment (45-50 images)
+│   ├── Prep Station Design (40-45 images)
+│   ├── Line Cook Areas (40-45 images)
+│   ├── Expediting Station (40-45 images)
+│   ├── Storage & Organization (40-45 images)
+│   ├── Functional Flooring (40-45 images)
+│   ├── Kitchen Lighting (40-45 images)
+│   └── Professional Workflow (40-45 images)
+│
+├── Entrance & Reception
+│   ├── Welcoming Entries (45-50 images)
+│   ├── Host Stand Design (45-50 images)
+│   ├── Coat Check Areas (40-45 images)
+│   ├── Greeting Spaces (40-45 images)
+│   ├── Dramatic Entry Lighting (40-45 images)
+│   ├── Statement Installations (40-45 images)
+│   ├── First Impression Design (40-45 images)
+│   ├── Accessibility Features (40-45 images)
+│   └── Welcome Ambiance (40-45 images)
+│
+├── Wine Cellar & Tasting
+│   ├── Climate-Controlled Cellars (45-50 images)
+│   ├── Wine Racking Systems (45-50 images)
+│   ├── Tasting Room Setup (40-45 images)
+│   ├── Wine Display Lighting (40-45 images)
+│   ├── Tasting Counter (40-45 images)
+│   ├── Sommelier Station (40-45 images)
+│   ├── Wine Pairing Setup (40-45 images)
+│   ├── Educational Display (40-45 images)
+│   └── Wine Ambiance (40-45 images)
+│
+├── Outdoor Dining Terrace
+│   ├── Patio Dining Setups (45-50 images)
+│   ├── Outdoor Table Arrangements (45-50 images)
+│   ├── Shade Structures (40-45 images)
+│   ├── Landscape Lighting (40-45 images)
+│   ├── Weather-Resistant Furniture (40-45 images)
+│   ├── Ambient Outdoor Lighting (40-45 images)
+│   ├── Al Fresco Dining (40-45 images)
+│   ├── Outdoor Kitchen (40-45 images)
+│   └── Garden Ambiance (40-45 images)
+│
+├── Restroom & Amenities
+│   ├── Luxury Restroom Design (45-50 images)
+│   ├── Upscale Fixtures (45-50 images)
+│   ├── Amenity Stations (40-45 images)
+│   ├── Soft Lighting (40-45 images)
+│   ├── Premium Materials (40-45 images)
+│   ├── Hand Soap & Towel Display (40-45 images)
+│   ├── Fragrance Elements (40-45 images)
+│   ├── Mirror & Lighting Setup (40-45 images)
+│   └── Guest Comfort (40-45 images)
+│
+└── Manager's Office & Break Areas
+    ├── Office Design (45-50 images)
+    ├── Break Room Setup (45-50 images)
+    ├── Staff Meeting Spaces (40-45 images)
+    ├── Administrative Areas (40-45 images)
+    ├── Comfortable Seating (40-45 images)
+    ├── Functional Design (40-45 images)
+    ├── Staff Amenities (40-45 images)
+    ├── Organizational Storage (40-45 images)
+    └── Behind-Scenes Comfort (40-45 images)
+```
+
+---
+
+## 🏪 LUXURY RETAIL STORES (11 Main Categories)
+
+```
+LUXURY RETAIL STORES
+│
+├── Boutique Entrance & Facade
+│   ├── Grand Entry Statements (45-50 images)
+│   ├── Display Window Design (45-50 images)
+│   ├── Branded Entry Lighting (40-45 images)
+│   ├── Architectural Facades (40-45 images)
+│   ├── Welcome Threshold (40-45 images)
+│   ├── Entry Flooring (40-45 images)
+│   ├── Signage & Branding (40-45 images)
+│   ├── First Impression Impact (40-45 images)
+│   └── Luxury Arrival Experience (40-45 images)
+│
+├── Main Sales Floor
+│   ├── Open Floor Layouts (45-50 images)
+│   ├── Display Table Design (45-50 images)
+│   ├── Product Showcases (40-45 images)
+│   ├── Ambient Floor Lighting (40-45 images)
+│   ├── Jewelry Display Cases (40-45 images)
+│   ├── Clothing Racks & Organization (40-45 images)
+│   ├── Visual Merchandising (40-45 images)
+│   ├── Customer Flow Design (40-45 images)
+│   └── Sales Floor Ambiance (40-45 images)
+│
+├── Premium Product Display
+│   ├── Illuminated Display Cases (45-50 images)
+│   ├── Spotlight Installations (45-50 images)
+│   ├── Museum-Quality Displays (40-45 images)
+│   ├── Pedestal Display Systems (40-45 images)
+│   ├── Track Lighting Design (40-45 images)
+│   ├── Custom Display Architecture (40-45 images)
+│   ├── Artifact Display (40-45 images)
+│   ├── Eye-Level Product Highlight (40-45 images)
+│   └── Premium Presentation (40-45 images)
+│
+├── Fitting Room & Service Areas
+│   ├── Luxury Fitting Rooms (45-50 images)
+│   ├── Individual Room Design (45-50 images)
+│   ├── Mirrors & Lighting (40-45 images)
+│   ├── Seating for Companions (40-45 images)
+│   ├── Premium Finishes (40-45 images)
+│   ├── Privacy Solutions (40-45 images)
+│   ├── Service Stations (40-45 images)
+│   ├── Comfort Amenities (40-45 images)
+│   └── Personalized Service Area (40-45 images)
+│
+├── Cash Register & Checkout
+│   ├── Luxury Checkout Counters (45-50 images)
+│   ├── Register Design (45-50 images)
+│   ├── Payment Processing Stations (40-45 images)
+│   ├── Dramatic Checkout Lighting (40-45 images)
+│   ├── Gift Wrapping Stations (40-45 images)
+│   ├── Premium Materials (40-45 images)
+│   ├── Customer Privacy (40-45 images)
+│   ├── Service Efficiency (40-45 images)
+│   └── Transaction Ambiance (40-45 images)
+│
+├── VIP Lounge & Private Shopping
+│   ├── Exclusive Lounge Spaces (45-50 images)
+│   ├── Private Viewing Rooms (45-50 images)
+│   ├── Comfortable Seating (40-45 images)
+│   ├── Complimentary Service Setup (40-45 images)
+│   ├── Premium Refreshments (40-45 images)
+│   ├── Personal Shopping Consultation (40-45 images)
+│   ├── Bespoke Service Stations (40-45 images)
+│   ├── Private Entry Access (40-45 images)
+│   └── Exclusive Ambiance (40-45 images)
+│
+├── Stockroom & Storage
+│   ├── Organized Stock Areas (45-50 images)
+│   ├── Shelving Systems (45-50 images)
+│   ├── Inventory Management (40-45 images)
+│   ├── Efficient Organization (40-45 images)
+│   ├── Climate Control (40-45 images)
+│   ├── Security Systems (40-45 images)
+│   ├── Staff Work Areas (40-45 images)
+│   ├── Functional Design (40-45 images)
+│   └── Behind-Scenes Organization (40-45 images)
+│
+├── Window Displays & Features
+│   ├── Seasonal Window Displays (45-50 images)
+│   ├── Artistic Display Design (45-50 images)
+│   ├── Dramatic Feature Lighting (40-45 images)
+│   ├── Visual Storytelling (40-45 images)
+│   ├── Prop Integration (40-45 images)
+│   ├── Display Backgrounds (40-45 images)
+│   ├── Rotation Systems (40-45 images)
+│   ├── Curb Appeal (40-45 images)
+│   └── Narrative Displays (40-45 images)
+│
+├── Dressing Rooms & Mirrors
+│   ├── Individual Dressing Booths (45-50 images)
+│   ├── Full-Length Mirrors (45-50 images)
+│   ├── Flattering Lighting (40-45 images)
+│   ├── Privacy Features (40-45 images)
+│   ├── Comfortable Seating (40-45 images)
+│   ├── Premium Furnishings (40-45 images)
+│   ├── Ventilation & Climate (40-45 images)
+│   ├── Personal Shopping Assistance (40-45 images)
+│   └── Dressing Experience (40-45 images)
+│
+├── Store Flooring & Architecture
+│   ├── Marble & Luxury Flooring (45-50 images)
+│   ├── Architectural Details (45-50 images)
+│   ├── Ceiling Design (40-45 images)
+│   ├── Column Features (40-45 images)
+│   ├── Wall Treatments (40-45 images)
+│   ├── Structural Elements (40-45 images)
+│   ├── Accessibility Features (40-45 images)
+│   ├── Spatial Flow (40-45 images)
+│   └── Architectural Luxury (40-45 images)
+│
+└── Restroom & Client Amenities
+    ├── Luxury Restroom Design (45-50 images)
+    ├── Premium Fixtures (45-50 images)
+    ├── Ambient Lighting (40-45 images)
+    ├── Amenity Stations (40-45 images)
+    ├── Fragrance Elements (40-45 images)
+    ├── Mirror & Vanity Setup (40-45 images)
+    ├── Comfort Seating (40-45 images)
+    ├── Premium Materials (40-45 images)
+    └── Client Comfort (40-45 images)
+```
+
+---
+
+## 📊 COMPLETE IMAGE COUNT - ALL ADDITIONAL PROPERTIES
+
+```
+BUNGALOWS: 9 categories × 8 subcategories × 44 avg = 3,168 images
+
+ROYAL PALACES: 14 categories × 9 subcategories × 45 avg = 5,670 images
+
+MOUNTAIN CHALETS: 10 categories × 8 subcategories × 45 avg = 3,600 images
+
+BEACH HOUSES: 10 categories × 8 subcategories × 44 avg = 3,520 images
+
+PRIVATE YACHTS: 9 categories × 8 subcategories × 44 avg = 3,168 images
+
+RESTAURANTS: 11 categories × 9 subcategories × 45 avg = 4,455 images
+
+LUXURY RETAIL STORES: 11 categories × 9 subcategories × 45 avg = 4,455 images
+
+TOTAL ADDITIONAL: 74 CATEGORIES × 672 SUBCATEGORIES = 28,036 IMAGES
+```
+
+---
+
+## 🔄 COMPLETE PROJECT SUMMARY
+
+### ALL INTERIOR DESIGN & COMMERCIAL CATEGORIES
+
+```
+RESIDENTIAL PROPERTIES:
+├── Luxury Apartments (covered previously)
+├── Villa Estates (covered previously)
+├── Grand Mansions (covered previously)
+├── Penthouses (covered previously)
+├── Bungalows (9 categories = 3,168 images)
+├── Royal Palaces (14 categories = 5,670 images)
+├── Mountain Chalets (10 categories = 3,600 images)
+├── Beach Houses (10 categories = 3,520 images)
+└── Private Yachts (9 categories = 3,168 images)
+
+COMMERCIAL PROPERTIES:
+├── Restaurants (11 categories = 4,455 images)
+└── Luxury Retail Stores (11 categories = 4,455 images)
+
+PRODUCT STORE:
+└── Lighting & Fixtures (118 subcategories = 5,283 images)
+
+GRAND TOTALS:
+├── Total Main Categories: 64
+├── Total Leaf Subcategories: 1,467
+└── Total Images: 49,349 IMAGES
+```
+
+---
+
+## 🎯 FIGMA IMPLEMENTATION ROADMAP
+
+### File Organization Structure:
+```
+📁 LUXURY INTERIOR DESIGN PLATFORM
+├─ 📁 STORE (118 subcategories)
+│
+├─ 📁 INTERIOR DESIGN
+│  ├─ 📁 Residential
+│  │  ├─ Luxury Apartments
+│  │  ├─ Villa Estates
+│  │  ├─ Grand Mansions
+│  │  ├─ Penthouses
+│  │  ├─ Bungalows (9 main × 8 subcats)
+│  │  ├─ Royal Palaces (14 main × 9 subcats)
+│  │  ├─ Mountain Chalets (10 main × 8 subcats)
+│  │  ├─ Beach Houses (10 main × 8 subcats)
+│  │  └─ Private Yachts (9 main × 8 subcats)
+│  │
+│  └─ 📁 Commercial
+│     ├─ Restaurants (11 main × 9 subcats)
+│     └─ Luxury Retail Stores (11 main × 9 subcats)
+│
+└─ 📄 Component Library & Specifications
+```
+
+---
+
+## ✨ KEY SPECIFICATIONS
+
+### Per Leaf Subcategory:
+- **30-50 high-quality images minimum**
+- Professional photography (lifestyle + detail shots)
+- Mixed perspectives (wide, medium, close-up)
+- Color-coded by material/finish/style
+- Trend-aligned selections (2024-2026)
+- Alternative color variations
+
+### Quality Standards:
+- Minimum 1920x1080 resolution
+- Professional studio or luxury lifestyle photography
+- Clear subject focus with depth
+- Warm, layered lighting
+- Material texture visibility
+- Scale references (human presence or known objects)
+
+---
+
+## 📋 NEXT STEPS
+
+1. **Research & Curation** - Use provided Unsplash keywords
+2. **Image Organization** - Categorize into folder structure
+3. **Figma Setup** - Create components and pages
+4. **Content Assembly** - Build detail pages with image grids
+5. **Navigation Implementation** - Link between categories
+6. **Quality Assurance** - Review consistency and completeness
+7. **Launch & Optimization** - Deploy and gather feedback
+
+---
+
+**Complete categorization now covers 64 main property/retail categories with 1,467 leaf subcategories and 49,349 total images!**
