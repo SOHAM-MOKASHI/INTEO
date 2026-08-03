@@ -3153,29 +3153,52 @@ Include 3-5 recommendations ordered by priority. Only use subcategory names exac
         imageData = btoa(binary);
       }
 
-      const response = await fetch(
-        `https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent?key=${effectiveKey}`,
-        {
-          method: "POST",
-          headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({
-            contents: [{
-              parts: [
-                { text: prompt },
-                { inline_data: { mime_type: mimeType, data: imageData } },
-              ],
-            }],
-            generationConfig: {
-              temperature: 0.7,
-              maxOutputTokens: 1500,
-            },
-          }),
-        }
-      );
+      // Try modern Gemini models with fallback
+      const modelsToTry = [
+        "gemini-2.5-flash",
+        "gemini-2.0-flash",
+        "gemini-1.5-flash-latest",
+        "gemini-1.5-flash"
+      ];
 
-      if (!response.ok) {
-        const errData = await response.json().catch(() => ({}));
-        throw new Error(errData?.error?.message || `API error ${response.status}`);
+      let response: Response | null = null;
+      let lastErrorMessage = "";
+
+      for (const modelName of modelsToTry) {
+        try {
+          const res = await fetch(
+            `https://generativelanguage.googleapis.com/v1beta/models/${modelName}:generateContent?key=${effectiveKey}`,
+            {
+              method: "POST",
+              headers: { "Content-Type": "application/json" },
+              body: JSON.stringify({
+                contents: [{
+                  parts: [
+                    { text: prompt },
+                    { inline_data: { mime_type: mimeType, data: imageData } },
+                  ],
+                }],
+                generationConfig: {
+                  temperature: 0.7,
+                  maxOutputTokens: 1500,
+                },
+              }),
+            }
+          );
+          if (res.ok) {
+            response = res;
+            break;
+          } else {
+            const errData = await res.json().catch(() => ({}));
+            lastErrorMessage = errData?.error?.message || `API error ${res.status}`;
+          }
+        } catch (e: any) {
+          lastErrorMessage = e?.message || "Network request failed";
+        }
+      }
+
+      if (!response) {
+        throw new Error(lastErrorMessage || "Failed to analyze image with available Gemini models");
       }
 
       const data = await response.json();
