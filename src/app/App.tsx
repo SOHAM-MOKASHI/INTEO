@@ -3983,38 +3983,18 @@ function ServiceRequirementsView({
                             </div>
                           </div>
 
-                          <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-                            <p
-                              className="flex-1 min-w-0"
-                              style={{
-                                fontFamily: "'Cormorant Garamond', serif",
-                                fontSize: "18px",
-                                color: "rgba(200,170,110,0.65)",
-                                fontStyle: "italic",
-                                lineHeight: 1.6,
-                              }}
-                            >
-                              {activeSegment.description}
-                            </p>
-                            <motion.button
-                              onClick={() => openAIDecorator(activeSegment)}
-                              className="shrink-0 flex items-center gap-2 px-4 py-2.5 rounded transition-all self-start sm:self-center"
-                              style={{
-                                fontFamily: "'Jost', sans-serif",
-                                fontSize: "10px",
-                                letterSpacing: "0.2em",
-                                textTransform: "uppercase",
-                                color: "#c8a96e",
-                                cursor: "pointer",
-                                background: "rgba(200,170,110,0.08)",
-                                border: "1px solid rgba(200,170,110,0.3)",
-                              }}
-                              whileHover={{ background: "rgba(200,170,110,0.18)", borderColor: "rgba(200,170,110,0.6)" }}
-                              whileTap={{ scale: 0.96 }}
-                            >
-                              <span>✦</span> AI Decorator
-                            </motion.button>
-                          </div>
+                          <p
+                            style={{
+                              fontFamily: "'Cormorant Garamond', serif",
+                              fontSize: "18px",
+                              color: "rgba(200,170,110,0.65)",
+                              fontStyle: "italic",
+                              lineHeight: 1.6,
+                              maxWidth: "800px",
+                            }}
+                          >
+                            {activeSegment.description}
+                          </p>
                         </div>
                         
                         {activeSegment.subcategories && activeSegment.subcategories.length > 0 ? (
