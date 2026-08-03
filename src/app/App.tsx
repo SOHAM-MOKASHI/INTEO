@@ -118,12 +118,46 @@ const luxuryApartmentsSegments: ServiceSegment[] = [
     image: pools.living[1] || pools.living[0],
     productIds: ["rm2", "mi1", "sg2", "light-6-2-0", "ht2"],
     subcategories: [
-      { name: "Skyline Glazing & Window Treatments", description: "Full-height panoramic glazing with automated motorised sheer and blackout drapery systems.", images: gi(pools.cityview) },
-      { name: "Luxury Modular Seating", description: "Custom deep-seat sectionals, chaises, and swivel armchairs in Italian velvet and bouclé.", images: gi(pools.living) },
-      { name: "Feature Fireplace & Media Walls", description: "Integrated bioethanol fireplaces housed in book-matched quartzite feature walls.", images: gi(pools.marble) },
-      { name: "Statement Designer Pendants", description: "Oversized contemporary chandeliers and linear LED installations scaling the living space.", images: gi(pools.chandelier) },
-      { name: "Heritage Textiles & Custom Rugs", description: "Hand-knotted silk-wool area rugs, custom cushions, and layered acoustic drapery.", images: gi(pools.textile) },
-      { name: "Architectural Partitions & Screens", description: "Slatted bronze, fluted glass, and macassar ebony room dividers for open-plan living flow.", images: gi(pools.gallery) },
+      {
+        name: "Modular Sofas & Sectionals",
+        description: "Custom deep-seat sectionals, chaises, and curved sofas in Italian velvet and bouclé.",
+        images: gi(pools.living)
+      },
+      {
+        name: "Accent Chairs & Recliners",
+        description: "Swivel armchairs, sculptured lounge seats, and leather club chairs designed for urban comfort.",
+        images: gi(pools.living)
+      },
+      {
+        name: "Coffee & Side Tables",
+        description: "Tiered marble coffee tables, smoked glass accents, and bronze side pedestals.",
+        images: gi(pools.mirror)
+      },
+      {
+        name: "Fireplace & Feature Walls",
+        description: "Integrated bioethanol fireplaces housed in book-matched quartzite feature walls.",
+        images: gi(pools.marble)
+      },
+      {
+        name: "Chandeliers & Pendants",
+        description: "Oversized contemporary chandeliers and linear LED installations scaling the principal living space.",
+        images: gi(pools.chandelier)
+      },
+      {
+        name: "Area Rugs & Carpets",
+        description: "Hand-knotted silk-wool area rugs, custom geometric carpets, and plush acoustic floor coverings.",
+        images: gi(pools.textile)
+      },
+      {
+        name: "Media Consoles & TV Units",
+        description: "Architectural TV wall joinery, concealed AV equipment cabinets, and floating display shelves.",
+        images: gi(pools.gallery)
+      },
+      {
+        name: "Window Drapery & Blinds",
+        description: "Motorized sheer and blackout drapery systems integrated with smart home Lutron scenes.",
+        images: gi(pools.cityview)
+      }
     ]
   },
   {
@@ -133,12 +167,41 @@ const luxuryApartmentsSegments: ServiceSegment[] = [
     image: pools.dining[1] || pools.dining[0],
     productIds: ["ch4", "eh2", "gm2", "am2", "rm1"],
     subcategories: [
-      { name: "Custom Sculptural Dining Tables", description: "Extendable marble-top and smoked eucalyptus dining tables scaled for ten to fourteen guests.", images: gi(pools.dining) },
-      { name: "Cascading Crystal Lighting", description: "Bohemian crystal clusters and modern brass branch chandeliers suspended over the table.", images: gi(pools.chandelier) },
-      { name: "Integrated Wine & Bar Cabinets", description: "Backlit bronze-and-glass wine display cabinets with temperature-controlled cellaring.", images: gi(pools.wine) },
-      { name: "Hardwood & Marble Flooring", description: "Herringbone parquet flooring with brass inlay borders and marble threshold transitions.", images: gi(pools.marble) },
-      { name: "Bespoke Dining Chairs", description: "Hand-stitched leather and mohair velvet dining chairs engineered for maximum dining comfort.", images: gi(pools.textile) },
-      { name: "Atmospheric Wall Paneling", description: "Fluted timber panelling, Venetian plaster finish, and hand-painted silk wallcoverings.", images: gi(pools.gallery) },
+      {
+        name: "Dining Tables",
+        description: "Extendable marble-top, solid quartz, and smoked eucalyptus dining tables scaling up to fourteen guests.",
+        images: gi(pools.dining)
+      },
+      {
+        name: "Dining Chairs",
+        description: "Hand-stitched leather and mohair velvet dining chairs engineered for maximum dining comfort.",
+        images: gi(pools.textile)
+      },
+      {
+        name: "Crystal Chandeliers",
+        description: "Bohemian crystal clusters and modern brass branch chandeliers suspended directly over the dining table.",
+        images: gi(pools.chandelier)
+      },
+      {
+        name: "Wine Display Cabinets",
+        description: "Backlit bronze-and-glass wine display cabinets with temperature-controlled cellaring.",
+        images: gi(pools.wine)
+      },
+      {
+        name: "Sideboards & Credenzas",
+        description: "Fluted timber sideboards with marble tops for elegant buffet service and dinnerware storage.",
+        images: gi(pools.dining)
+      },
+      {
+        name: "Hardwood & Marble Flooring",
+        description: "Herringbone parquet flooring with brass inlay borders and marble threshold transitions.",
+        images: gi(pools.marble)
+      },
+      {
+        name: "Wall Paneling & Art",
+        description: "Fluted timber panelling, Venetian plaster finish, and hand-painted silk wallcoverings.",
+        images: gi(pools.gallery)
+      }
     ]
   },
   {
@@ -148,12 +211,41 @@ const luxuryApartmentsSegments: ServiceSegment[] = [
     image: pools.kitchen[1] || pools.kitchen[0],
     productIds: ["eh3", "rm3", "sh2", "light-2-0-0", "ds1"],
     subcategories: [
-      { name: "Waterfall Stone Islands", description: "Double-depth quartzite and Calacatta Viola islands with continuous mitered waterfall edges.", images: gi(pools.kitchen) },
-      { name: "Integrated Sub-Zero & Gaggenau Appliances", description: "Concealed refrigeration, induction cooktops, dual ovens, and sommelier wine preservation.", images: gi(pools.kitchen) },
-      { name: "Hidden Butler's Pantry & Storage", description: "Full-height pocket-door pantries equipped with secondary prep sinks and coffee stations.", images: gi(pools.closet) },
-      { name: "Designer Island Pendant Lighting", description: "Hand-blown glass pendants and brushed brass tube clusters highlighting the island workstation.", images: gi(pools.chandelier) },
-      { name: "Rare Stone Backsplashes", description: "Book-matched slab stone backsplashes with integrated LED task lighting and brass shelving.", images: gi(pools.marble) },
-      { name: "Custom Lacquered Cabinetry", description: "Matte lacquered cabinet fronts with solid brass, gunmetal, or knurled hardware.", images: gi(pools.mirror) },
+      {
+        name: "Waterfall Island Counters",
+        description: "Double-depth quartzite and Calacatta Viola islands with continuous mitered waterfall edges.",
+        images: gi(pools.kitchen)
+      },
+      {
+        name: "Kitchen Cabinets & Drawers",
+        description: "Matte lacquered cabinetry with solid brass, gunmetal, or knurled handles and soft-close hardware.",
+        images: gi(pools.kitchen)
+      },
+      {
+        name: "Built-In Appliances",
+        description: "Concealed Sub-Zero refrigeration, Gaggenau induction cooktops, dual ovens, and wine preservation.",
+        images: gi(pools.kitchen)
+      },
+      {
+        name: "Island Bar Stools",
+        description: "Ergonomic counter-height bar stools in leather and brushed brass to complement the island counter.",
+        images: gi(pools.bar)
+      },
+      {
+        name: "Pendant Lighting",
+        description: "Hand-blown glass pendants and brushed brass tube clusters highlighting the island workstation.",
+        images: gi(pools.chandelier)
+      },
+      {
+        name: "Stone Backsplashes",
+        description: "Book-matched slab stone backsplashes with integrated LED task lighting and brass shelving.",
+        images: gi(pools.marble)
+      },
+      {
+        name: "Butler's Pantry & Storage",
+        description: "Full-height pocket-door pantries equipped with secondary prep sinks and coffee stations.",
+        images: gi(pools.closet)
+      }
     ]
   },
   {
@@ -163,12 +255,36 @@ const luxuryApartmentsSegments: ServiceSegment[] = [
     image: pools.bar[1] || pools.bar[0],
     productIds: ["ds2", "gm2", "sh3", "light-7-2-0", "ht1"],
     subcategories: [
-      { name: "Bespoke Marble & Brass Bar", description: "Custom curved bar counter with fluted wood base, marble top, and integrated brass footrail.", images: gi(pools.bar) },
-      { name: "Backlit Onyx Display Shelving", description: "Translucent onyx panels with addressable LED backlighting for premium bottle display.", images: gi(pools.bar) },
-      { name: "Sommelier Wine Vault", description: "Glass-enclosed, climate-controlled wine cellars integrated into the lounge architecture.", images: gi(pools.wine) },
-      { name: "Velvet Lounge Seating", description: "Low-slung cocktail sofas, tufted banquettes, and leather bar stools.", images: gi(pools.textile) },
-      { name: "Mood Lighting & Sound Integration", description: "Dimmable architectural sconces, cove LEDs, and invisible acoustic sound ceiling panels.", images: gi(pools.theater) },
-      { name: "Artisan Glassware & Accessories", description: "Crystal decanters, ice wells, and unlacquered brass barware accessories.", images: gi(pools.mirror) },
+      {
+        name: "Marble Bar Counters",
+        description: "Custom curved bar counter with fluted wood base, marble top, and integrated brass footrail.",
+        images: gi(pools.bar)
+      },
+      {
+        name: "Bar Stools & Seating",
+        description: "Leather bar stools, low-slung cocktail sofas, and tufted velvet banquettes for guests.",
+        images: gi(pools.textile)
+      },
+      {
+        name: "Backlit Display Shelving",
+        description: "Translucent onyx panels with addressable LED backlighting for premium bottle display.",
+        images: gi(pools.bar)
+      },
+      {
+        name: "Wine Vaults & Cellars",
+        description: "Glass-enclosed, climate-controlled wine cellars integrated into the lounge architecture.",
+        images: gi(pools.wine)
+      },
+      {
+        name: "Lounge Sofas & Banquettes",
+        description: "Low-slung cocktail sofas, tufted velvet banquettes, and plush leather lounge seating.",
+        images: gi(pools.living)
+      },
+      {
+        name: "Glassware & Bar Accessories",
+        description: "Crystal decanters, ice wells, and unlacquered brass barware accessories.",
+        images: gi(pools.mirror)
+      }
     ]
   },
   {
@@ -178,12 +294,36 @@ const luxuryApartmentsSegments: ServiceSegment[] = [
     image: pools.bedroom[1] || pools.bedroom[0],
     productIds: ["ht3", "eh1", "am3", "light-1-0-2", "rm2"],
     subcategories: [
-      { name: "Custom King Bed & Headboard Walls", description: "Floor-to-ceiling velvet or silk padded wall panels integrated with floating bedside tables.", images: gi(pools.bedroom) },
-      { name: "Skyline Sitting Alcove", description: "Private master lounge nook with swivel armchairs positioned for sunrise/sunset views.", images: gi(pools.cityview) },
-      { name: "Automated Climate & Shades", description: "Whisper-quiet motorized sheer and blackout curtains integrated with Lutron smart scenes.", images: gi(pools.living) },
-      { name: "Warm Layered Ambient Lighting", description: "Soft cove illumination, bedside crystal drop pendants, and warm reading sconces.", images: gi(pools.chandelier) },
-      { name: "Luxe Bedding & Textiles", description: "1000-thread-count Egyptian cotton, cashmere bed throws, and hand-tufted silk carpets.", images: gi(pools.textile) },
-      { name: "Personal Gallery & Vanity Nook", description: "Discreet dressing table with illuminated vanity mirror and curated art walls.", images: gi(pools.gallery) },
+      {
+        name: "Luxury Beds & Headboards",
+        description: "Custom King beds with floor-to-ceiling velvet or silk padded headboard wall panels.",
+        images: gi(pools.bedroom)
+      },
+      {
+        name: "Bedside Tables & Nightstands",
+        description: "Floating marble-topped bedside tables integrated with reading lamps and charging stations.",
+        images: gi(pools.bedroom)
+      },
+      {
+        name: "Lounge Chairs & Sitting Nooks",
+        description: "Private master lounge nook with swivel armchairs positioned for sunrise and sunset views.",
+        images: gi(pools.cityview)
+      },
+      {
+        name: "Bedroom Lighting & Pendants",
+        description: "Soft cove illumination, bedside crystal drop pendants, and warm reading sconces.",
+        images: gi(pools.chandelier)
+      },
+      {
+        name: "Motorized Drapery & Shades",
+        description: "Whisper-quiet motorized sheer and blackout curtains integrated with Lutron smart scenes.",
+        images: gi(pools.textile)
+      },
+      {
+        name: "Vanity Dressing Tables",
+        description: "Discreet dressing table with illuminated vanity mirror, velvet stool, and curated art walls.",
+        images: gi(pools.gallery)
+      }
     ]
   },
   {
@@ -193,12 +333,31 @@ const luxuryApartmentsSegments: ServiceSegment[] = [
     image: pools.closet[1] || pools.closet[0],
     productIds: ["eh4", "sh2", "light-2-1-0", "am4"],
     subcategories: [
-      { name: "Custom Glass-Front Wardrobes", description: "Smoked glass and macassar ebony wardrobe doors with integrated internal sensor lighting.", images: gi(pools.closet) },
-      { name: "Central Jewelry & Watch Island", description: "Leather-wrapped island dresser with glass display top, watch winders, and velvet drawers.", images: gi(pools.closet) },
-      { name: "Illuminated Shoe & Handbag Display", description: "Dedicated shelving bays with warm LED strip lighting and angled mirror backings.", images: gi(pools.mirror) },
-      { name: "Atelier Vanity Mirror", description: "Dimmable halo-lit vanity mirror with integrated touch controls and velvet stool.", images: gi(pools.mirror) },
-      { name: "Dressing Seating & Poufs", description: "Tufted silk ottomans and circular plush seating for complete dressing comfort.", images: gi(pools.textile) },
-      { name: "Full-Height Antiqued Mirrors", description: "Floor-to-ceiling mirror panels amplifying spatial depth and natural light.", images: gi(pools.mirror) },
+      {
+        name: "Glass-Front Wardrobes",
+        description: "Smoked glass and macassar ebony wardrobe doors with integrated internal sensor lighting.",
+        images: gi(pools.closet)
+      },
+      {
+        name: "Jewelry & Watch Islands",
+        description: "Leather-wrapped island dresser with glass display top, watch winders, and velvet drawers.",
+        images: gi(pools.closet)
+      },
+      {
+        name: "Shoe & Handbag Shelves",
+        description: "Dedicated shelving bays with warm LED strip lighting and angled mirror backings.",
+        images: gi(pools.mirror)
+      },
+      {
+        name: "Atelier Vanity Mirrors",
+        description: "Dimmable halo-lit vanity mirror with integrated touch controls and velvet stool.",
+        images: gi(pools.mirror)
+      },
+      {
+        name: "Dressing Benches & Poufs",
+        description: "Tufted silk ottomans and circular plush seating for complete dressing comfort.",
+        images: gi(pools.textile)
+      }
     ]
   },
   {
@@ -208,12 +367,36 @@ const luxuryApartmentsSegments: ServiceSegment[] = [
     image: pools.bathroom[1] || pools.bathroom[0],
     productIds: ["ds3", "sh3", "hct1", "gm3", "light-3-0-0"],
     subcategories: [
-      { name: "Freestanding Soaking Tub with Views", description: "Sculptural marble or cast-stone soaking tub positioned against panoramic window vistas.", images: gi(pools.bathroom) },
-      { name: "Frameless Glass Rain Shower Suite", description: "Overhead rain showerheads, body jets, steam function, and book-matched marble slabs.", images: gi(pools.bathroom) },
-      { name: "Dual Stone Vanities & Fixtures", description: "Floating vanity units with cantilevered stone sinks and polished nickel or gold tapware.", images: gi(pools.marble) },
-      { name: "Heated Marble Floors & Rails", description: "Radiant underfloor heating and wall-mounted heated towel bars in brushed brass.", images: gi(pools.marble) },
-      { name: "Backlit Mirrors & Cove Lighting", description: "Architectural LED cove lighting and anti-fog backlit vanity mirrors.", images: gi(pools.chandelier) },
-      { name: "Steam Room & Hydrotherapy", description: "Integrated glass-enclosed steam shower with aromatherapy and chromotherapy lighting.", images: gi(pools.gym) },
+      {
+        name: "Freestanding Soaking Tubs",
+        description: "Sculptural marble or cast-stone soaking tub positioned against panoramic window vistas.",
+        images: gi(pools.bathroom)
+      },
+      {
+        name: "Dual Stone Vanities & Sinks",
+        description: "Floating vanity units with cantilevered stone sinks and polished nickel or gold tapware.",
+        images: gi(pools.marble)
+      },
+      {
+        name: "Glass Rain Showers",
+        description: "Frameless glass shower suite with overhead rain showerhead, body jets, and steam functions.",
+        images: gi(pools.bathroom)
+      },
+      {
+        name: "Backlit Vanity Mirrors",
+        description: "Architectural anti-fog backlit vanity mirrors with adjustable warmth temperature controls.",
+        images: gi(pools.mirror)
+      },
+      {
+        name: "Heated Towel Bars & Fixtures",
+        description: "Radiant underfloor marble heating and wall-mounted heated towel bars in brushed brass.",
+        images: gi(pools.marble)
+      },
+      {
+        name: "Steam Rooms & Saunas",
+        description: "Integrated glass-enclosed steam shower with aromatherapy and chromotherapy lighting.",
+        images: gi(pools.gym)
+      }
     ]
   },
   {
@@ -223,12 +406,36 @@ const luxuryApartmentsSegments: ServiceSegment[] = [
     image: pools.library[1] || pools.library[0],
     productIds: ["eh2", "gm3", "sh4", "light-1-2-0", "am3"],
     subcategories: [
-      { name: "Full-Height Library Joinery", description: "Custom walnut or stained oak shelving walls with concealed LED strip accent lighting.", images: gi(pools.library) },
-      { name: "Bespoke Executive Desk", description: "Leather-inset hardwood desk with integrated wireless charging and wire management.", images: gi(pools.library) },
-      { name: "Ergonomic & Club Seating", description: "Hand-stitched leather executive chairs and comfortable reader armchairs.", images: gi(pools.textile) },
-      { name: "Acoustic Wall Paneling", description: "Upholstered fabric or timber slat acoustic wall coverings for video conferencing privacy.", images: gi(pools.theater) },
-      { name: "Task & Architectural Lighting", description: "Precision LED desk task lighting, recessed spots, and indirect ceiling washes.", images: gi(pools.chandelier) },
-      { name: "Art & Award Display Niches", description: "Illuminated display niches for trophy collections, fine art, and rare editions.", images: gi(pools.gallery) },
+      {
+        name: "Executive Desks",
+        description: "Leather-inset hardwood desk with integrated wireless charging and concealed cable management.",
+        images: gi(pools.library)
+      },
+      {
+        name: "Office & Ergonomic Chairs",
+        description: "Hand-stitched leather executive chairs and comfortable reader armchairs for long working sessions.",
+        images: gi(pools.textile)
+      },
+      {
+        name: "Full-Height Bookcases",
+        description: "Custom walnut or stained oak shelving walls with concealed LED strip accent lighting.",
+        images: gi(pools.library)
+      },
+      {
+        name: "Desk Lamps & Task Lighting",
+        description: "Precision LED desk task lighting, recessed spots, and indirect ceiling washes.",
+        images: gi(pools.chandelier)
+      },
+      {
+        name: "Acoustic Wall Panels",
+        description: "Upholstered fabric or timber slat acoustic wall coverings for video conferencing privacy.",
+        images: gi(pools.theater)
+      },
+      {
+        name: "Trophy & Art Display Niches",
+        description: "Illuminated display niches for trophy collections, fine art, and rare editions.",
+        images: gi(pools.gallery)
+      }
     ]
   },
   {
@@ -238,12 +445,31 @@ const luxuryApartmentsSegments: ServiceSegment[] = [
     image: pools.theater[1] || pools.theater[0],
     productIds: ["ht1", "light-4-0-0", "eh3"],
     subcategories: [
-      { name: "Tiered Leather Cinema Seating", description: "Motorized recliners with cup holders, USB ports, and lumbar support on raised tiers.", images: gi(pools.theater) },
-      { name: "Acoustic Fabric & Diffuser Walls", description: "Bespoke acoustic wall padding in deep charcoal and navy mohair velvet.", images: gi(pools.theater) },
-      { name: "4K Laser Projection & Atmos Sound", description: "Micro-perforated acoustic screens paired with 9.2.4 Dolby Atmos speaker systems.", images: gi(pools.theater) },
-      { name: "Starry Ceiling & Cove Lighting", description: "Fiber-optic star ceiling effects and automated step and aisle safety lighting.", images: gi(pools.chandelier) },
-      { name: "Wet Bar & Refreshment Station", description: "Integrated popcorn maker, beverage fridge, and snack drawers built into joinery.", images: gi(pools.bar) },
-      { name: "Sound Isolation Construction", description: "Floating acoustic floor and double-stud soundproof wall construction.", images: gi(pools.theater) },
+      {
+        name: "Tiered Cinema Recliners",
+        description: "Motorized recliners with cup holders, USB ports, and lumbar support on raised tiers.",
+        images: gi(pools.theater)
+      },
+      {
+        name: "Projection Screens & Speakers",
+        description: "Micro-perforated acoustic screens paired with 9.2.4 Dolby Atmos speaker systems.",
+        images: gi(pools.theater)
+      },
+      {
+        name: "Acoustic Wall Padding",
+        description: "Bespoke acoustic wall padding in deep charcoal and navy mohair velvet.",
+        images: gi(pools.theater)
+      },
+      {
+        name: "Starry Ceiling & Cove Lights",
+        description: "Fiber-optic star ceiling effects and automated step and aisle safety lighting.",
+        images: gi(pools.chandelier)
+      },
+      {
+        name: "Media Bar & Refreshments",
+        description: "Integrated popcorn maker, beverage fridge, and snack drawers built into joinery.",
+        images: gi(pools.bar)
+      }
     ]
   },
   {
@@ -253,12 +479,36 @@ const luxuryApartmentsSegments: ServiceSegment[] = [
     image: pools.outdoor[1] || pools.outdoor[0],
     productIds: ["hct4", "light-8-0-0", "sh1", "rm3", "ds3"],
     subcategories: [
-      { name: "Panoramic Cityline Views", description: "Low-iron glass balustrades framing unobstructed skyline and sunset vistas.", images: gi(pools.cityview) },
-      { name: "Weatherproof Luxury Seating", description: "Teak, powder-coated aluminum, and quick-dry outdoor cushion seating.", images: gi(pools.outdoor) },
-      { name: "Sky Bar & Outdoor Kitchen", description: "Stainless steel grill, stone counter bar, and outdoor refrigeration.", images: gi(pools.bar) },
-      { name: "Bioethanol Fire Tables", description: "Sculptural fire pits and linear gas fire tables providing warmth and ambience.", images: gi(pools.outdoor) },
-      { name: "Vertical Gardens & Greenery", description: "Irrigated living plant walls and architectural ceramic planters for outdoor tranquility.", images: gi(pools.outdoor) },
-      { name: "Architectural Landscape Lighting", description: "Low-voltage accent uplighting for plants and soft step lighting for night use.", images: gi(pools.chandelier) },
+      {
+        name: "Outdoor Lounge Sofas",
+        description: "Teak, powder-coated aluminum, and quick-dry outdoor cushion sectional sofas.",
+        images: gi(pools.outdoor)
+      },
+      {
+        name: "Bioethanol Fire Tables",
+        description: "Sculptural fire pits and linear gas fire tables providing warmth and nighttime ambience.",
+        images: gi(pools.outdoor)
+      },
+      {
+        name: "Outdoor Kitchen & Sky Bar",
+        description: "Stainless steel grill, stone counter bar, and outdoor beverage refrigeration.",
+        images: gi(pools.bar)
+      },
+      {
+        name: "Terrace Dining Sets",
+        description: "Weatherproof dining tables and armchairs for alfresco dining under the stars.",
+        images: gi(pools.outdoor)
+      },
+      {
+        name: "Vertical Plant Walls",
+        description: "Irrigated living plant walls and architectural ceramic planters for outdoor tranquility.",
+        images: gi(pools.outdoor)
+      },
+      {
+        name: "Glass Balustrades & Views",
+        description: "Low-iron glass balustrades framing unobstructed skyline and sunset vistas.",
+        images: gi(pools.cityview)
+      }
     ]
   },
   {
@@ -268,12 +518,31 @@ const luxuryApartmentsSegments: ServiceSegment[] = [
     image: pools.gym[1] || pools.gym[0],
     productIds: ["light-4-2-0", "ds3", "sh3", "rm2"],
     subcategories: [
-      { name: "Technogym Equipment Suite", description: "State-of-the-art cardio and strength equipment positioned toward skyline views.", images: gi(pools.gym) },
-      { name: "Mirrored Walls & LED Lighting", description: "Full-wall mirror panels with integrated LED strip lighting for technique alignment.", images: gi(pools.gym) },
-      { name: "Yoga & Meditation Corner", description: "Quiet padded floor area with acoustic ceiling treatment and serene lighting.", images: gi(pools.outdoor) },
-      { name: "Sauna & Cold Plunge Suite", description: "Custom infrared cedar sauna and compact cold plunge tub for post-workout recovery.", images: gi(pools.bathroom) },
-      { name: "HEPA Air Purification & Climate", description: "Dedicated HVAC with HEPA filtration and rapid climate adjustment for workout sessions.", images: gi(pools.gym) },
-      { name: "Towel & Hydration Bar", description: "Built-in joinery with water dispenser, chilled towel fridge, and audio controls.", images: gi(pools.bar) },
+      {
+        name: "Fitness & Gym Equipment",
+        description: "State-of-the-art Technogym cardio and strength equipment positioned toward skyline views.",
+        images: gi(pools.gym)
+      },
+      {
+        name: "Mirrored Workout Walls",
+        description: "Full-wall mirror panels with integrated LED strip lighting for technique alignment.",
+        images: gi(pools.gym)
+      },
+      {
+        name: "Yoga & Meditation Mats",
+        description: "Quiet padded floor area with acoustic ceiling treatment and serene lighting.",
+        images: gi(pools.outdoor)
+      },
+      {
+        name: "Infrared Saunas & Cold Plunges",
+        description: "Custom infrared cedar sauna and compact cold plunge tub for post-workout recovery.",
+        images: gi(pools.bathroom)
+      },
+      {
+        name: "Hydration & Towel Bar",
+        description: "Built-in joinery with water dispenser, chilled towel fridge, and audio controls.",
+        images: gi(pools.bar)
+      }
     ]
   }
 ];
@@ -281,119 +550,134 @@ const luxuryApartmentsSegments: ServiceSegment[] = [
 // --- Villa Estates Segments ---
 const villaEstatesSegments: ServiceSegment[] = [
   {
-    id:"ve-foyer", name:"Entrance & Foyer", description:"A commanding arrival sequence: soaring double-height ceilings, book-matched marble floors, and statement chandeliers announce the estate's character from the very first step.",
-    image: pools.foyer[0], productIds:["ch4","rm1","am1","gm2","light-0-3-0"],
-    subcategories:[
-      {name:"Soaring Ceiling Foyers",description:"Double and triple-height entrance halls that set the tone for the entire estate.",images:gi(pools.foyer)},
-      {name:"Statement Staircases",description:"Grand curved and straight staircases crafted in marble, bronze, and exotic hardwood.",images:gi(pools.stairs)},
-      {name:"Rare Marble Flooring & Walls",description:"Book-matched Calacatta, Nero Marquina, and Verde Alpi stone throughout the entrance.",images:gi(pools.marble)},
-      {name:"Ornate to Modern Chandeliers",description:"Statement overhead lighting from hand-cut crystal classics to contemporary sculptural pieces.",images:gi(pools.chandelier)},
-      {name:"Bespoke Mirrors & Console Tables",description:"Hand-silvered Venetian mirrors and gilded console tables as focal entry pieces.",images:gi(pools.mirror)},
-      {name:"Curated Artwork & Sculptures",description:"Gallery-quality sculptures and oil paintings that establish the estate's artistic identity.",images:gi(pools.gallery)},
+    id: "ve-foyer",
+    name: "Entrance & Foyer",
+    description: "A commanding arrival sequence: soaring double-height ceilings, book-matched marble floors, and statement chandeliers announce the estate's character from the very first step.",
+    image: pools.foyer[0],
+    productIds: ["ch4", "rm1", "am1", "gm2", "light-0-3-0"],
+    subcategories: [
+      { name: "Grand Staircases", description: "Grand curved and straight staircases crafted in marble, bronze, and exotic hardwood.", images: gi(pools.stairs) },
+      { name: "Console Tables", description: "Hand-silvered Venetian mirrors and gilded console tables as focal entry pieces.", images: gi(pools.foyer) },
+      { name: "Statement Chandeliers", description: "Statement overhead lighting from hand-cut crystal classics to contemporary sculptural pieces.", images: gi(pools.chandelier) },
+      { name: "Marble Flooring", description: "Book-matched Calacatta, Nero Marquina, and Verde Alpi stone throughout the entrance.", images: gi(pools.marble) },
+      { name: "Wall Mirrors", description: "Bespoke floor-to-ceiling and antiqued Venetian entry mirrors.", images: gi(pools.mirror) },
+      { name: "Sculptures & Art", description: "Gallery-quality sculptures and oil paintings that establish the estate's artistic identity.", images: gi(pools.gallery) }
     ]
   },
   {
-    id:"ve-living", name:"Living Room", description:"High-ceilinged principal rooms orchestrated around feature fireplaces, bespoke upholstery, and floor-to-ceiling apertures that frame the estate grounds.",
-    image: pools.living[0], productIds:["rm2","sg2","ht2","light-6-2-0","mi1"],
-    subcategories:[
-      {name:"High Ceiling Living Designs",description:"Architectural living volumes with coffered ceilings and dramatic proportions.",images:gi(pools.living)},
-      {name:"Luxury Seating Arrangements",description:"Custom sectionals, chaises, and club chairs in heritage silks and velvets.",images:gi(pools.textile)},
-      {name:"Feature Fireplaces",description:"Marble-surround fireplaces as sculptural focal anchors in the principal room.",images:gi(pools.marble)},
-      {name:"Statement Lighting & Art",description:"Oversized pendants, gallery lighting, and commissioned artwork for the living space.",images:gi(pools.chandelier)},
-      {name:"Floor-to-Ceiling Windows",description:"Full-height glazing connecting interior volumes to landscaped gardens and vistas.",images:gi(pools.outdoor)},
-      {name:"Heritage Textiles & Upholstery",description:"Aubusson rugs, Venetian damasks, and hand-loomed silks layered for depth.",images:gi(pools.textile)},
+    id: "ve-living",
+    name: "Living Room",
+    description: "High-ceilinged principal rooms orchestrated around feature fireplaces, bespoke upholstery, and floor-to-ceiling apertures that frame the estate grounds.",
+    image: pools.living[0],
+    productIds: ["rm2", "sg2", "ht2", "light-6-2-0", "mi1"],
+    subcategories: [
+      { name: "High-Ceiling Sofas", description: "Custom sectionals, chaises, and club chairs in heritage silks and velvets.", images: gi(pools.living) },
+      { name: "Accent Chairs", description: "Hand-crafted armchairs and reader loungers in premium European fabrics.", images: gi(pools.living) },
+      { name: "Feature Fireplaces", description: "Marble-surround fireplaces as sculptural focal anchors in the principal room.", images: gi(pools.marble) },
+      { name: "Overhead Chandeliers", description: "Oversized pendants, gallery lighting, and commissioned artwork for the living space.", images: gi(pools.chandelier) },
+      { name: "Panoramic Windows", description: "Full-height glazing connecting interior volumes to landscaped gardens and vistas.", images: gi(pools.outdoor) },
+      { name: "Heritage Rugs", description: "Aubusson rugs, Venetian damasks, and hand-loomed silks layered for depth.", images: gi(pools.textile) }
     ]
   },
   {
-    id:"ve-dining", name:"Dining Room", description:"Formal dining rooms conceived for grand entertaining — crystal chandeliers cascading above bespoke dining tables set in richly panelled chambers.",
-    image: pools.dining[0], productIds:["ch4","eh2","gm2","am2","rm1"],
-    subcategories:[
-      {name:"Large-Scale Dining Tables",description:"Custom stone-top and exotic hardwood dining tables scaled for twelve to twenty guests.",images:gi(pools.dining)},
-      {name:"Crystal Chandeliers",description:"Cascading Bohemian crystal and Murano glass chandeliers centred above the dining table.",images:gi(pools.chandelier)},
-      {name:"Built-in Wine Displays",description:"Integrated wine storage in architectural joinery with ambient bottle lighting.",images:gi(pools.wine)},
-      {name:"Hardwood & Marble Accents",description:"Wainscotting, parquet flooring, and marble insets that elevate the dining environment.",images:gi(pools.marble)},
-      {name:"Formal Place Settings",description:"Silver, crystal, and hand-painted porcelain curated for formal entertaining.",images:gi(pools.gallery)},
-      {name:"Custom Upholstered Chairs",description:"Bespoke dining chairs in heritage velvet, silk damask, and hand-stitched leather.",images:gi(pools.textile)},
+    id: "ve-dining",
+    name: "Dining Room",
+    description: "Formal dining rooms conceived for grand entertaining — crystal chandeliers cascading above bespoke dining tables set in richly panelled chambers.",
+    image: pools.dining[0],
+    productIds: ["ch4", "eh2", "gm2", "am2", "rm1"],
+    subcategories: [
+      { name: "Dining Tables", description: "Custom stone-top and exotic hardwood dining tables scaled for twelve to twenty guests.", images: gi(pools.dining) },
+      { name: "Upholstered Chairs", description: "Bespoke dining chairs in heritage velvet, silk damask, and hand-stitched leather.", images: gi(pools.textile) },
+      { name: "Crystal Chandeliers", description: "Cascading Bohemian crystal and Murano glass chandeliers centred above the dining table.", images: gi(pools.chandelier) },
+      { name: "Wine Storage", description: "Integrated wine storage in architectural joinery with ambient bottle lighting.", images: gi(pools.wine) },
+      { name: "Sideboards & Credenzas", description: "Hardwood and marble inlaid buffets for formal dining service.", images: gi(pools.dining) },
+      { name: "Wall Paneling & Art", description: "Wainscotting, parquet flooring, and marble insets that elevate the dining environment.", images: gi(pools.gallery) }
     ]
   },
   {
-    id:"ve-kitchen", name:"Contemporary Kitchen", description:"A culinary centrepiece where professional-grade appliances meet waterfall-edge stone islands and bespoke cabinetry in rare materials.",
-    image: pools.kitchen[0], productIds:["rm3","sh2","light-2-0-0","ds1","eh3"],
-    subcategories:[
-      {name:"Island with Waterfall Countertops",description:"Dramatic stone islands with continuous waterfall edges in Calacatta Oro and quartzite.",images:gi(pools.kitchen)},
-      {name:"Premium Appliances",description:"Professional sub-zero refrigeration, La Cornue ranges, and integrated steam ovens.",images:gi(pools.kitchen)},
-      {name:"Marble & Exotic Stone Surfaces",description:"Rare stone backsplashes, countertops, and flooring throughout the kitchen suite.",images:gi(pools.marble)},
-      {name:"Hidden Storage & Pantry",description:"Full-height integrated pantries with concealed appliance garages and bespoke organisation.",images:gi(pools.closet)},
-      {name:"Professional Ventilation",description:"Architecturally integrated range hoods and climate-controlled cooking environments.",images:gi(pools.kitchen)},
-      {name:"Island Pendant Lighting",description:"Sculptural pendant clusters above the island — blown glass, beaten brass, and crystal.",images:gi(pools.chandelier)},
-      {name:"Custom Cabinetry & Hardware",description:"Hand-painted lacquered cabinetry with unlacquered brass and burnished gold hardware.",images:gi(pools.mirror)},
+    id: "ve-kitchen",
+    name: "Contemporary Kitchen",
+    description: "A culinary centrepiece where professional-grade appliances meet waterfall-edge stone islands and bespoke cabinetry in rare materials.",
+    image: pools.kitchen[0],
+    productIds: ["rm3", "sh2", "light-2-0-0", "ds1", "eh3"],
+    subcategories: [
+      { name: "Waterfall Stone Islands", description: "Dramatic stone islands with continuous waterfall edges in Calacatta Oro and quartzite.", images: gi(pools.kitchen) },
+      { name: "Kitchen Cabinets", description: "Hand-painted lacquered cabinetry with unlacquered brass and burnished gold hardware.", images: gi(pools.kitchen) },
+      { name: "Premium Appliances", description: "Professional sub-zero refrigeration, La Cornue ranges, and integrated steam ovens.", images: gi(pools.kitchen) },
+      { name: "Island Bar Stools", description: "Bespoke leather and timber bar stools for kitchen counter seating.", images: gi(pools.bar) },
+      { name: "Island Pendant Lights", description: "Sculptural pendant clusters above the island — blown glass, beaten brass, and crystal.", images: gi(pools.chandelier) },
+      { name: "Stone Backsplashes", description: "Rare stone backsplashes, countertops, and flooring throughout the kitchen suite.", images: gi(pools.marble) },
+      { name: "Pantry Storage", description: "Full-height integrated pantries with concealed appliance garages and bespoke organisation.", images: gi(pools.closet) }
     ]
   },
   {
-    id:"ve-bar", name:"Home Bar & Lounge", description:"A private lounge conceived as a destination — hand-crafted bar counters in marble and brass, premium bottle displays, and ambient lighting for intimate gatherings.",
-    image: pools.bar[0], productIds:["ds2","gm2","sh3","light-7-2-0","ht1"],
-    subcategories:[
-      {name:"Custom Bar Counters",description:"Bespoke bar counters with stone tops, brass rail, and integrated bottle wells.",images:gi(pools.bar)},
-      {name:"Brass & Marble Bar Details",description:"Hand-hammered brass fixtures, marble backsplashes, and onyx backlit shelving.",images:gi(pools.marble)},
-      {name:"Wine Cellar & Beverage Coolers",description:"Temperature-controlled wine storage integrated into the lounge architecture.",images:gi(pools.wine)},
-      {name:"Premium Liquor Displays",description:"Backlit glass shelving and curated bottle arrangements as visual focal points.",images:gi(pools.bar)},
-      {name:"Upholstered Bar Seating",description:"Bespoke bar stools and banquette seating in plush velvets and leathers.",images:gi(pools.textile)},
-      {name:"Ambient Bar Lighting",description:"Warm dimmed pendants, backlit onyx panels, and neon accents for evening atmosphere.",images:gi(pools.chandelier)},
-      {name:"Sound System Integration",description:"Concealed architectural speaker systems and acoustic treatment panels.",images:gi(pools.theater)},
+    id: "ve-bar",
+    name: "Home Bar & Lounge",
+    description: "A private lounge conceived as a destination — hand-crafted bar counters in marble and brass, premium bottle displays, and ambient lighting for intimate gatherings.",
+    image: pools.bar[0],
+    productIds: ["ds2", "gm2", "sh3", "light-7-2-0", "ht1"],
+    subcategories: [
+      { name: "Bar Counters", description: "Bespoke bar counters with stone tops, brass rail, and integrated bottle wells.", images: gi(pools.bar) },
+      { name: "Bar Stools", description: "Bespoke bar stools and banquette seating in plush velvets and leathers.", images: gi(pools.textile) },
+      { name: "Wine Cellars", description: "Temperature-controlled wine storage integrated into the lounge architecture.", images: gi(pools.wine) },
+      { name: "Liquor Displays", description: "Backlit glass shelving and curated bottle arrangements as visual focal points.", images: gi(pools.bar) },
+      { name: "Ambient Lighting", description: "Warm dimmed pendants, backlit onyx panels, and neon accents for evening atmosphere.", images: gi(pools.chandelier) }
     ]
   },
   {
-    id:"ve-master", name:"Master Suite", description:"A sovereign private retreat — a layered sanctuary of upholstered walls, panoramic windows, soft ambient lighting, and the finest heritage bedding.",
-    image: pools.bedroom[0], productIds:["ht3","eh1","am3","light-1-0-2","rm2"],
-    subcategories:[
-      {name:"Luxury King Beds",description:"Statement beds with carved hardwood frames, upholstered headboards, and gilded detailing.",images:gi(pools.bedroom)},
-      {name:"Upholstered Headboards",description:"Floor-to-ceiling fabric headboards in heritage silk, velvet, and brocade.",images:gi(pools.textile)},
-      {name:"Separate Seating Areas",description:"Intimate sitting rooms within the master suite for private reading and relaxation.",images:gi(pools.living)},
-      {name:"Floor-to-Ceiling Windows",description:"Full-height glazing with motorised sheer and blackout drapery for estate views.",images:gi(pools.outdoor)},
-      {name:"Warm Ambient Lighting",description:"Layered bedside pendants, cove lighting, and architectural accent illumination.",images:gi(pools.chandelier)},
-      {name:"Layered Textiles & Rugs",description:"Hand-knotted Persian rugs, cashmere throws, and embroidered silk bedcovers.",images:gi(pools.textile)},
-      {name:"Premium Bedding",description:"Egyptian cotton, silk-filled duvets, and hand-embroidered pillow collections.",images:gi(pools.bedroom)},
-      {name:"Personal Art & Mirrors",description:"Curated gallery wall, statement mirrors, and bespoke sculptures in the master.",images:gi(pools.gallery)},
+    id: "ve-master",
+    name: "Master Suite",
+    description: "A sovereign private retreat — a layered sanctuary of upholstered walls, panoramic windows, soft ambient lighting, and the finest heritage bedding.",
+    image: pools.bedroom[0],
+    productIds: ["ht3", "eh1", "am3", "light-1-0-2", "rm2"],
+    subcategories: [
+      { name: "Luxury Beds", description: "Statement beds with carved hardwood frames, upholstered headboards, and gilded detailing.", images: gi(pools.bedroom) },
+      { name: "Upholstered Headboards", description: "Floor-to-ceiling fabric headboards in heritage silk, velvet, and brocade.", images: gi(pools.textile) },
+      { name: "Sitting Nooks & Armchairs", description: "Intimate sitting rooms within the master suite for private reading and relaxation.", images: gi(pools.living) },
+      { name: "Bedside Lamps & Pendants", description: "Layered bedside pendants, cove lighting, and architectural accent illumination.", images: gi(pools.chandelier) },
+      { name: "Dressing Tables & Mirrors", description: "Curated gallery wall, statement mirrors, and bespoke vanity tables in the master.", images: gi(pools.mirror) }
     ]
   },
   {
-    id:"ve-closet", name:"Walk-in Closet & Dressing Room", description:"A couture dressing room with island jewellery drawers, velvet-lined shoe displays, and a vanity mirror lit like a Parisian atelier.",
-    image: pools.closet[0], productIds:["eh4","sh2","light-2-1-0","am4"],
-    subcategories:[
-      {name:"Custom Cabinetry & Shelving",description:"Hand-crafted wardrobes in lacquered oak, walnut, and ebony with velvet-lined interiors.",images:gi(pools.closet)},
-      {name:"Jewelry & Shoe Lighting",description:"Pin-spot and LED strip lighting for display cases, shoe shelves, and jewellery drawers.",images:gi(pools.chandelier)},
-      {name:"Vanity with Dramatic Mirror",description:"Hollywood-style and backlit vanity mirrors with integrated storage and seating.",images:gi(pools.mirror)},
-      {name:"Upholstered Seating",description:"Tufted ottomans, chaises, and pouffes in silk and velvet for dressing comfort.",images:gi(pools.textile)},
-      {name:"Premium Hardware Details",description:"Burnished gold, polished nickel, and unlacquered brass pulls and rail systems.",images:gi(pools.mirror)},
-      {name:"Organized Compartments",description:"Bespoke tie racks, belt drawers, watch winders, and fold-out accessories storage.",images:gi(pools.closet)},
-      {name:"Full-Length & Accent Mirrors",description:"Antique-silvered and contemporary full-length mirrors for the complete dressing ritual.",images:gi(pools.mirror)},
+    id: "ve-closet",
+    name: "Walk-in Closet & Dressing Room",
+    description: "A couture dressing room with island jewellery drawers, velvet-lined shoe displays, and a vanity mirror lit like a Parisian atelier.",
+    image: pools.closet[0],
+    productIds: ["eh4", "sh2", "light-2-1-0", "am4"],
+    subcategories: [
+      { name: "Glass-Front Wardrobes", description: "Hand-crafted wardrobes in lacquered oak, walnut, and ebony with velvet-lined interiors.", images: gi(pools.closet) },
+      { name: "Jewelry & Watch Islands", description: "Central islands with glass display tops, watch winders, and velvet drawers.", images: gi(pools.closet) },
+      { name: "Vanity Mirrors", description: "Hollywood-style and backlit vanity mirrors with integrated storage and seating.", images: gi(pools.mirror) },
+      { name: "Dressing Benches", description: "Tufted ottomans, chaises, and pouffes in silk and velvet for dressing comfort.", images: gi(pools.textile) },
+      { name: "Shoe & Accessory Racks", description: "Dedicated shelving bays with warm LED strip lighting and angled mirror backings.", images: gi(pools.closet) }
     ]
   },
   {
-    id:"ve-bathroom", name:"Spa Bathroom Suite", description:"A private wellness sanctuary featuring freestanding soaking tubs, steam showers, heated stone floors, and dual vanities in rare natural stone.",
-    image: pools.bathroom[0], productIds:["ds3","sh3","hct1","gm3","light-3-0-0"],
-    subcategories:[
-      {name:"Freestanding Soaking Tubs",description:"Sculptural stone-resin and cast-iron freestanding baths as bathroom centrepieces.",images:gi(pools.bathroom)},
-      {name:"Large Walk-In Showers",description:"Frameless glass rain showers with body jets, natural stone tiles, and teak detailing.",images:gi(pools.bathroom)},
-      {name:"Heated Floors & Towel Racks",description:"Hydronic underfloor heating and electric heated chrome and gold towel rails.",images:gi(pools.marble)},
-      {name:"Dual Vanities with Fixtures",description:"Bespoke vanity units with book-matched stone tops and unlacquered brass fixtures.",images:gi(pools.marble)},
-      {name:"Natural Stone Surfaces",description:"Travertine, Bianco Dolomiti, and Calacatta marble enveloping floors and walls.",images:gi(pools.marble)},
-      {name:"Ambient & Task Lighting",description:"Layered mirror lighting, ceiling pendants, and cove illumination for spa ambience.",images:gi(pools.chandelier)},
-      {name:"Steam Rooms & Saunas",description:"Finnish dry saunas and steam rooms in cedar, teak, and marble finishes.",images:gi(pools.gym)},
-      {name:"Wellness Features",description:"Chromotherapy showers, salt walls, and biophilic design elements for holistic wellness.",images:gi(pools.outdoor)},
+    id: "ve-bathroom",
+    name: "Spa Bathroom Suite",
+    description: "A private wellness sanctuary featuring freestanding soaking tubs, steam showers, heated stone floors, and dual vanities in rare natural stone.",
+    image: pools.bathroom[0],
+    productIds: ["ds3", "sh3", "hct1", "gm3", "light-3-0-0"],
+    subcategories: [
+      { name: "Freestanding Soaking Tubs", description: "Sculptural stone-resin and cast-iron freestanding baths as bathroom centrepieces.", images: gi(pools.bathroom) },
+      { name: "Walk-In Rain Showers", description: "Frameless glass rain showers with body jets, natural stone tiles, and teak detailing.", images: gi(pools.bathroom) },
+      { name: "Dual Stone Vanities", description: "Bespoke vanity units with book-matched stone tops and unlacquered brass fixtures.", images: gi(pools.marble) },
+      { name: "Heated Marble Floors", description: "Hydronic underfloor heating and electric heated chrome and gold towel rails.", images: gi(pools.marble) },
+      { name: "Backlit Mirrors", description: "Layered mirror lighting, ceiling pendants, and cove illumination for spa ambience.", images: gi(pools.mirror) }
     ]
   },
   {
-    id:"ve-gym", name:"Home Gym & Wellness", description:"A professional fitness studio designed for performance and serenity — mirrored walls, studio-grade equipment, yoga zones, and recovery rooms.",
-    image: pools.gym[0], productIds:["light-4-2-0","ds3","sh3"],
-    subcategories:[
-      {name:"State-of-the-Art Equipment",description:"Technogym and Life Fitness equipment integrated into a refined architectural setting.",images:gi(pools.gym)},
-      {name:"Mirrored Walls & Studio Lighting",description:"Full-wall mirror panels with LED studio lighting for optimal training visibility.",images:gi(pools.gym)},
-      {name:"Yoga & Meditation Areas",description:"Serene zones with natural materials, cantilevered platforms, and acoustic ceilings.",images:gi(pools.outdoor)},
-      {name:"Steam Rooms & Saunas",description:"Aromatic steam rooms and Harvia Finnish saunas adjacent to the fitness studio.",images:gi(pools.bathroom)},
-      {name:"Massage & Treatment Areas",description:"Private treatment rooms with hydraulic massage tables and spa-quality fixtures.",images:gi(pools.bathroom)},
-      {name:"Ventilation & Climate Control",description:"HEPA-filtered air systems and radiant cooling for optimal athletic performance.",images:gi(pools.gym)},
-      {name:"Motivational Design Elements",description:"Curated sports photography, trophies, and bespoke motivational installations.",images:gi(pools.gallery)},
+    id: "ve-gym",
+    name: "Home Gym & Wellness",
+    description: "A professional fitness studio designed for performance and serenity — mirrored walls, studio-grade equipment, yoga zones, and recovery rooms.",
+    image: pools.gym[0],
+    productIds: ["light-4-2-0", "ds3", "sh3"],
+    subcategories: [
+      { name: "Fitness Equipment", description: "Technogym and Life Fitness equipment integrated into a refined architectural setting.", images: gi(pools.gym) },
+      { name: "Mirrored Workout Walls", description: "Full-wall mirror panels with LED studio lighting for optimal training visibility.", images: gi(pools.gym) },
+      { name: "Yoga & Meditation Mats", description: "Serene zones with natural materials, cantilevered platforms, and acoustic ceilings.", images: gi(pools.outdoor) },
+      { name: "Steam Rooms & Saunas", description: "Aromatic steam rooms and Harvia Finnish saunas adjacent to the fitness studio.", images: gi(pools.bathroom) },
+      { name: "Hydration & Towel Bar", description: "Private treatment rooms with hydraulic massage tables and spa-quality fixtures.", images: gi(pools.bar) }
     ]
   },
   {
