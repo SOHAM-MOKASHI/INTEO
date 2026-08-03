@@ -3929,25 +3929,32 @@ function ServiceRequirementsView({
                                 alt={activeSegment.name}
                                 className="w-full h-full object-cover"
                               />
-                              <div className="absolute inset-0 bg-gradient-to-t from-[#0d0a07] via-transparent to-transparent opacity-90" />
+                              <div className="absolute inset-0 bg-gradient-to-t from-[#0d0a07] via-[#0d0a07]/30 to-transparent opacity-90" />
+                              <div className="absolute top-6 left-6 px-3 py-1.5 rounded-full" style={{ background: "rgba(13,10,7,0.75)", backdropFilter: "blur(8px)", border: "1px solid rgba(200,170,110,0.3)" }}>
+                                <span style={{ fontFamily: "'Jost', sans-serif", fontSize: "9px", letterSpacing: "0.25em", textTransform: "uppercase", color: "#c8a96e" }}>
+                                  ✦ Curated Sanctuary
+                                </span>
+                              </div>
                               <h2
-                                className="absolute bottom-8 left-8"
+                                className="absolute bottom-8 left-8 max-w-[calc(100%-240px)]"
                                 style={{
                                   fontFamily: "'Cinzel', serif",
                                   fontSize: "32px",
                                   letterSpacing: "0.1em",
                                   color: "#c8a96e",
-                                  textShadow: "0 4px 20px rgba(0,0,0,0.8)"
+                                  textShadow: "0 4px 20px rgba(0,0,0,0.9)",
+                                  lineHeight: 1.25,
                                 }}
                               >
                                 {activeSegment.name}
                               </h2>
                             </div>
-                            {/* AI Decorator Button — outside overflow-hidden so it's never clipped */}
-                            <div className="absolute bottom-6 right-6" style={{ zIndex: 20 }}>
+
+                            {/* AI Decorator Button — high z-index, guaranteed visible */}
+                            <div className="absolute bottom-6 right-6" style={{ zIndex: 30 }}>
                               <motion.button
                                 onClick={() => openAIDecorator(activeSegment)}
-                                className="flex items-center gap-2 px-5 py-3"
+                                className="flex items-center gap-2.5 px-6 py-3.5"
                                 style={{
                                   fontFamily: "'Jost', sans-serif",
                                   fontSize: "11px",
@@ -3958,10 +3965,10 @@ function ServiceRequirementsView({
                                   borderRadius: "4px",
                                   background: "linear-gradient(135deg, #c8a96e 0%, #e8c98a 50%, #b8914a 100%)",
                                   border: "none",
-                                  boxShadow: "0 4px 24px rgba(200,170,110,0.55), 0 0 0 1px rgba(200,170,110,0.4)",
+                                  boxShadow: "0 4px 24px rgba(200,170,110,0.6), 0 0 0 1px rgba(200,170,110,0.4)",
                                   fontWeight: 700,
                                 }}
-                                whileHover={{ scale: 1.06, boxShadow: "0 8px 32px rgba(200,170,110,0.75)" }}
+                                whileHover={{ scale: 1.06, boxShadow: "0 8px 32px rgba(200,170,110,0.8)" }}
                                 whileTap={{ scale: 0.97 }}
                               >
                                 <motion.span
@@ -3975,18 +3982,39 @@ function ServiceRequirementsView({
                               </motion.button>
                             </div>
                           </div>
-                          <p
-                            style={{
-                              fontFamily: "'Cormorant Garamond', serif",
-                              fontSize: "18px",
-                              color: "rgba(200,170,110,0.65)",
-                              fontStyle: "italic",
-                              lineHeight: 1.6,
-                              maxWidth: "800px",
-                            }}
-                          >
-                            {activeSegment.description}
-                          </p>
+
+                          <div className="flex flex-col md:flex-row md:items-center justify-between gap-6">
+                            <p
+                              style={{
+                                fontFamily: "'Cormorant Garamond', serif",
+                                fontSize: "18px",
+                                color: "rgba(200,170,110,0.65)",
+                                fontStyle: "italic",
+                                lineHeight: 1.6,
+                                maxWidth: "750px",
+                              }}
+                            >
+                              {activeSegment.description}
+                            </p>
+                            <motion.button
+                              onClick={() => openAIDecorator(activeSegment)}
+                              className="shrink-0 flex items-center gap-2 px-5 py-2.5 rounded transition-all"
+                              style={{
+                                fontFamily: "'Jost', sans-serif",
+                                fontSize: "10px",
+                                letterSpacing: "0.2em",
+                                textTransform: "uppercase",
+                                color: "#c8a96e",
+                                cursor: "pointer",
+                                background: "rgba(200,170,110,0.08)",
+                                border: "1px solid rgba(200,170,110,0.3)",
+                              }}
+                              whileHover={{ background: "rgba(200,170,110,0.18)", borderColor: "rgba(200,170,110,0.6)" }}
+                              whileTap={{ scale: 0.96 }}
+                            >
+                              <span>✦</span> Analyze {activeSegment.name}
+                            </motion.button>
+                          </div>
                         </div>
                         
                         {activeSegment.subcategories && activeSegment.subcategories.length > 0 ? (
