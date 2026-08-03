@@ -2661,26 +2661,7 @@ function SegmentGallery({
                       >
                         Place in Room
                       </motion.button>
-                      <motion.button
-                        onClick={() => onAddToCart(tempProduct)}
-                        className="flex-1 px-3 py-1.5 border-none transition-all"
-                        style={{
-                          fontFamily: "'Jost', sans-serif",
-                          fontSize: "9px",
-                          letterSpacing: "0.2em",
-                          textTransform: "uppercase",
-                          color: "#0d0a07",
-                          cursor: "pointer",
-                          borderRadius: "2px",
-                          background: "linear-gradient(135deg, #c8a96e 0%, #e8c98a 50%, #b8914a 100%)",
-                        }}
-                        whileHover={{
-                          opacity: 0.9,
-                        }}
-                        whileTap={{ scale: 0.95 }}
-                      >
-                        Add to Cart
-                      </motion.button>
+                      <AddToCartButton onAdd={() => onAddToCart(tempProduct)} />
                     </div>
                   </div>
                 </motion.div>
