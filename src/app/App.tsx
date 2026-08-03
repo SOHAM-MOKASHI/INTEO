@@ -59,6 +59,190 @@ type ServiceSegment = {
   subcategories?: ServiceSubcategory[];
 };
 
+// --- Luxury Apartments Segments ---
+const luxuryApartmentsSegments: ServiceSegment[] = [
+  {
+    id: "la-foyer",
+    name: "Entrance & Foyer",
+    description: "A commanding arrival sequence tailored for high-rise living: private elevator lobby access, book-matched marble portals, custom console niches, and statement chandeliers that establish urban elegance.",
+    image: pools.foyer[1] || pools.foyer[0],
+    productIds: ["ch1", "rm1", "am1", "light-0-3-0", "gm3"],
+    subcategories: [
+      { name: "Private Elevator Foyer", description: "Exclusive lift lobby entries with book-matched marble portals, gilded accents, and smart security integration.", images: gi(pools.foyer) },
+      { name: "Statement Chandeliers & Pendants", description: "Custom sculptural lighting suspended from coffered entrance ceilings to welcome guests.", images: gi(pools.chandelier) },
+      { name: "Rare Marble & Inlaid Stone Floors", description: "Calacatta Gold, Nero Marquina, and onyx medallion floor inlays crafted for grand arrivals.", images: gi(pools.marble) },
+      { name: "Bespoke Mirrors & Console Tables", description: "Antiqued Venetian mirrors, floating marble consoles, and burnished brass architectural trim.", images: gi(pools.mirror) },
+      { name: "Curated Gallery Alcoves", description: "Recessed artwork niches with precision pin-spot lighting and bespoke display plinths.", images: gi(pools.gallery) },
+      { name: "Smart Entry Controls & Joinery", description: "Concealed coat closets, integrated home automation touchscreens, and bespoke leather-wrapped doors.", images: gi(pools.closet) },
+    ]
+  },
+  {
+    id: "la-living",
+    name: "Urban Luxury Living Room",
+    description: "High-floor principal living volumes framed by floor-to-ceiling city skyline views, bespoke upholstery, architectural media walls, and feature linear fireplaces.",
+    image: pools.living[1] || pools.living[0],
+    productIds: ["rm2", "mi1", "sg2", "light-6-2-0", "ht2"],
+    subcategories: [
+      { name: "Skyline Glazing & Window Treatments", description: "Full-height panoramic glazing with automated motorised sheer and blackout drapery systems.", images: gi(pools.cityview) },
+      { name: "Luxury Modular Seating", description: "Custom deep-seat sectionals, chaises, and swivel armchairs in Italian velvet and bouclé.", images: gi(pools.living) },
+      { name: "Feature Fireplace & Media Walls", description: "Integrated bioethanol fireplaces housed in book-matched quartzite feature walls.", images: gi(pools.marble) },
+      { name: "Statement Designer Pendants", description: "Oversized contemporary chandeliers and linear LED installations scaling the living space.", images: gi(pools.chandelier) },
+      { name: "Heritage Textiles & Custom Rugs", description: "Hand-knotted silk-wool area rugs, custom cushions, and layered acoustic drapery.", images: gi(pools.textile) },
+      { name: "Architectural Partitions & Screens", description: "Slatted bronze, fluted glass, and macassar ebony room dividers for open-plan living flow.", images: gi(pools.gallery) },
+    ]
+  },
+  {
+    id: "la-dining",
+    name: "Formal Dining Room",
+    description: "An opulent setting for hosting intimate suppers or formal dinner parties — cascading crystal chandeliers above bespoke dining tables set against panoramic urban views.",
+    image: pools.dining[1] || pools.dining[0],
+    productIds: ["ch4", "eh2", "gm2", "am2", "rm1"],
+    subcategories: [
+      { name: "Custom Sculptural Dining Tables", description: "Extendable marble-top and smoked eucalyptus dining tables scaled for ten to fourteen guests.", images: gi(pools.dining) },
+      { name: "Cascading Crystal Lighting", description: "Bohemian crystal clusters and modern brass branch chandeliers suspended over the table.", images: gi(pools.chandelier) },
+      { name: "Integrated Wine & Bar Cabinets", description: "Backlit bronze-and-glass wine display cabinets with temperature-controlled cellaring.", images: gi(pools.wine) },
+      { name: "Hardwood & Marble Flooring", description: "Herringbone parquet flooring with brass inlay borders and marble threshold transitions.", images: gi(pools.marble) },
+      { name: "Bespoke Dining Chairs", description: "Hand-stitched leather and mohair velvet dining chairs engineered for maximum dining comfort.", images: gi(pools.textile) },
+      { name: "Atmospheric Wall Paneling", description: "Fluted timber panelling, Venetian plaster finish, and hand-painted silk wallcoverings.", images: gi(pools.gallery) },
+    ]
+  },
+  {
+    id: "la-kitchen",
+    name: "Chef's Kitchen & Island Suite",
+    description: "A culinary showcase where professional Gaggenau and Sub-Zero appliances pair with continuous waterfall quartzite islands, fluted joinery, and concealed pantry suites.",
+    image: pools.kitchen[1] || pools.kitchen[0],
+    productIds: ["eh3", "rm3", "sh2", "light-2-0-0", "ds1"],
+    subcategories: [
+      { name: "Waterfall Stone Islands", description: "Double-depth quartzite and Calacatta Viola islands with continuous mitered waterfall edges.", images: gi(pools.kitchen) },
+      { name: "Integrated Sub-Zero & Gaggenau Appliances", description: "Concealed refrigeration, induction cooktops, dual ovens, and sommelier wine preservation.", images: gi(pools.kitchen) },
+      { name: "Hidden Butler's Pantry & Storage", description: "Full-height pocket-door pantries equipped with secondary prep sinks and coffee stations.", images: gi(pools.closet) },
+      { name: "Designer Island Pendant Lighting", description: "Hand-blown glass pendants and brushed brass tube clusters highlighting the island workstation.", images: gi(pools.chandelier) },
+      { name: "Rare Stone Backsplashes", description: "Book-matched slab stone backsplashes with integrated LED task lighting and brass shelving.", images: gi(pools.marble) },
+      { name: "Custom Lacquered Cabinetry", description: "Matte lacquered cabinet fronts with solid brass, gunmetal, or knurled hardware.", images: gi(pools.mirror) },
+    ]
+  },
+  {
+    id: "la-bar",
+    name: "Private Bar & Lounge",
+    description: "A sophisticated cocktail lounge designed for evening entertaining — hand-crafted marble bar counters, backlit onyx shelving, and plush velvet lounge seating.",
+    image: pools.bar[1] || pools.bar[0],
+    productIds: ["ds2", "gm2", "sh3", "light-7-2-0", "ht1"],
+    subcategories: [
+      { name: "Bespoke Marble & Brass Bar", description: "Custom curved bar counter with fluted wood base, marble top, and integrated brass footrail.", images: gi(pools.bar) },
+      { name: "Backlit Onyx Display Shelving", description: "Translucent onyx panels with addressable LED backlighting for premium bottle display.", images: gi(pools.bar) },
+      { name: "Sommelier Wine Vault", description: "Glass-enclosed, climate-controlled wine cellars integrated into the lounge architecture.", images: gi(pools.wine) },
+      { name: "Velvet Lounge Seating", description: "Low-slung cocktail sofas, tufted banquettes, and leather bar stools.", images: gi(pools.textile) },
+      { name: "Mood Lighting & Sound Integration", description: "Dimmable architectural sconces, cove LEDs, and invisible acoustic sound ceiling panels.", images: gi(pools.theater) },
+      { name: "Artisan Glassware & Accessories", description: "Crystal decanters, ice wells, and unlacquered brass barware accessories.", images: gi(pools.mirror) },
+    ]
+  },
+  {
+    id: "la-master",
+    name: "Master Sanctuary Suite",
+    description: "A tranquil sanctuary set high above the city — featuring floor-to-ceiling headboard upholstery, panoramic views, motorized blackout drapery, and fine cashmere textiles.",
+    image: pools.bedroom[1] || pools.bedroom[0],
+    productIds: ["ht3", "eh1", "am3", "light-1-0-2", "rm2"],
+    subcategories: [
+      { name: "Custom King Bed & Headboard Walls", description: "Floor-to-ceiling velvet or silk padded wall panels integrated with floating bedside tables.", images: gi(pools.bedroom) },
+      { name: "Skyline Sitting Alcove", description: "Private master lounge nook with swivel armchairs positioned for sunrise/sunset views.", images: gi(pools.cityview) },
+      { name: "Automated Climate & Shades", description: "Whisper-quiet motorized sheer and blackout curtains integrated with Lutron smart scenes.", images: gi(pools.living) },
+      { name: "Warm Layered Ambient Lighting", description: "Soft cove illumination, bedside crystal drop pendants, and warm reading sconces.", images: gi(pools.chandelier) },
+      { name: "Luxe Bedding & Textiles", description: "1000-thread-count Egyptian cotton, cashmere bed throws, and hand-tufted silk carpets.", images: gi(pools.textile) },
+      { name: "Personal Gallery & Vanity Nook", description: "Discreet dressing table with illuminated vanity mirror and curated art walls.", images: gi(pools.gallery) },
+    ]
+  },
+  {
+    id: "la-closet",
+    name: "Couture Dressing Room & Walk-in Closet",
+    description: "A boutique-inspired dressing room featuring glass-front wardrobes, island jewelry drawers, velvet shoe displays, and an atelier vanity mirror.",
+    image: pools.closet[1] || pools.closet[0],
+    productIds: ["eh4", "sh2", "light-2-1-0", "am4"],
+    subcategories: [
+      { name: "Custom Glass-Front Wardrobes", description: "Smoked glass and macassar ebony wardrobe doors with integrated internal sensor lighting.", images: gi(pools.closet) },
+      { name: "Central Jewelry & Watch Island", description: "Leather-wrapped island dresser with glass display top, watch winders, and velvet drawers.", images: gi(pools.closet) },
+      { name: "Illuminated Shoe & Handbag Display", description: "Dedicated shelving bays with warm LED strip lighting and angled mirror backings.", images: gi(pools.mirror) },
+      { name: "Atelier Vanity Mirror", description: "Dimmable halo-lit vanity mirror with integrated touch controls and velvet stool.", images: gi(pools.mirror) },
+      { name: "Dressing Seating & Poufs", description: "Tufted silk ottomans and circular plush seating for complete dressing comfort.", images: gi(pools.textile) },
+      { name: "Full-Height Antiqued Mirrors", description: "Floor-to-ceiling mirror panels amplifying spatial depth and natural light.", images: gi(pools.mirror) },
+    ]
+  },
+  {
+    id: "la-bathroom",
+    name: "Spa En-suite Bathroom",
+    description: "A high-rise wellness sanctuary wrapped in rare natural stone — featuring freestanding soaking tubs overlooking the skyline, glass rain showers, and heated floors.",
+    image: pools.bathroom[1] || pools.bathroom[0],
+    productIds: ["ds3", "sh3", "hct1", "gm3", "light-3-0-0"],
+    subcategories: [
+      { name: "Freestanding Soaking Tub with Views", description: "Sculptural marble or cast-stone soaking tub positioned against panoramic window vistas.", images: gi(pools.bathroom) },
+      { name: "Frameless Glass Rain Shower Suite", description: "Overhead rain showerheads, body jets, steam function, and book-matched marble slabs.", images: gi(pools.bathroom) },
+      { name: "Dual Stone Vanities & Fixtures", description: "Floating vanity units with cantilevered stone sinks and polished nickel or gold tapware.", images: gi(pools.marble) },
+      { name: "Heated Marble Floors & Rails", description: "Radiant underfloor heating and wall-mounted heated towel bars in brushed brass.", images: gi(pools.marble) },
+      { name: "Backlit Mirrors & Cove Lighting", description: "Architectural LED cove lighting and anti-fog backlit vanity mirrors.", images: gi(pools.chandelier) },
+      { name: "Steam Room & Hydrotherapy", description: "Integrated glass-enclosed steam shower with aromatherapy and chromotherapy lighting.", images: gi(pools.gym) },
+    ]
+  },
+  {
+    id: "la-office",
+    name: "Executive Home Office & Study",
+    description: "A commanding workspace designed for focus and authority — full-height walnut library walls, leather executive desk, acoustic panelling, and integrated smart technology.",
+    image: pools.library[1] || pools.library[0],
+    productIds: ["eh2", "gm3", "sh4", "light-1-2-0", "am3"],
+    subcategories: [
+      { name: "Full-Height Library Joinery", description: "Custom walnut or stained oak shelving walls with concealed LED strip accent lighting.", images: gi(pools.library) },
+      { name: "Bespoke Executive Desk", description: "Leather-inset hardwood desk with integrated wireless charging and wire management.", images: gi(pools.library) },
+      { name: "Ergonomic & Club Seating", description: "Hand-stitched leather executive chairs and comfortable reader armchairs.", images: gi(pools.textile) },
+      { name: "Acoustic Wall Paneling", description: "Upholstered fabric or timber slat acoustic wall coverings for video conferencing privacy.", images: gi(pools.theater) },
+      { name: "Task & Architectural Lighting", description: "Precision LED desk task lighting, recessed spots, and indirect ceiling washes.", images: gi(pools.chandelier) },
+      { name: "Art & Award Display Niches", description: "Illuminated display niches for trophy collections, fine art, and rare editions.", images: gi(pools.gallery) },
+    ]
+  },
+  {
+    id: "la-cinema",
+    name: "Private Home Cinema & Media Room",
+    description: "An immersive entertainment haven — custom tiered leather recliners, acoustic velvet wall coverings, Dolby Atmos surround sound, and dimmable starry ceiling panels.",
+    image: pools.theater[1] || pools.theater[0],
+    productIds: ["ht1", "light-4-0-0", "eh3"],
+    subcategories: [
+      { name: "Tiered Leather Cinema Seating", description: "Motorized recliners with cup holders, USB ports, and lumbar support on raised tiers.", images: gi(pools.theater) },
+      { name: "Acoustic Fabric & Diffuser Walls", description: "Bespoke acoustic wall padding in deep charcoal and navy mohair velvet.", images: gi(pools.theater) },
+      { name: "4K Laser Projection & Atmos Sound", description: "Micro-perforated acoustic screens paired with 9.2.4 Dolby Atmos speaker systems.", images: gi(pools.theater) },
+      { name: "Starry Ceiling & Cove Lighting", description: "Fiber-optic star ceiling effects and automated step and aisle safety lighting.", images: gi(pools.chandelier) },
+      { name: "Wet Bar & Refreshment Station", description: "Integrated popcorn maker, beverage fridge, and snack drawers built into joinery.", images: gi(pools.bar) },
+      { name: "Sound Isolation Construction", description: "Floating acoustic floor and double-stud soundproof wall construction.", images: gi(pools.theater) },
+    ]
+  },
+  {
+    id: "la-terrace",
+    name: "Sky Terrace & Outdoor Lounge",
+    description: "An elevated outdoor haven — weather-resistant luxury sofas, outdoor kitchen, bioethanol fire table, and vertical gardens overlooking the city skyline.",
+    image: pools.outdoor[1] || pools.outdoor[0],
+    productIds: ["hct4", "light-8-0-0", "sh1", "rm3", "ds3"],
+    subcategories: [
+      { name: "Panoramic Cityline Views", description: "Low-iron glass balustrades framing unobstructed skyline and sunset vistas.", images: gi(pools.cityview) },
+      { name: "Weatherproof Luxury Seating", description: "Teak, powder-coated aluminum, and quick-dry outdoor cushion seating.", images: gi(pools.outdoor) },
+      { name: "Sky Bar & Outdoor Kitchen", description: "Stainless steel grill, stone counter bar, and outdoor refrigeration.", images: gi(pools.bar) },
+      { name: "Bioethanol Fire Tables", description: "Sculptural fire pits and linear gas fire tables providing warmth and ambience.", images: gi(pools.outdoor) },
+      { name: "Vertical Gardens & Greenery", description: "Irrigated living plant walls and architectural ceramic planters for outdoor tranquility.", images: gi(pools.outdoor) },
+      { name: "Architectural Landscape Lighting", description: "Low-voltage accent uplighting for plants and soft step lighting for night use.", images: gi(pools.chandelier) },
+    ]
+  },
+  {
+    id: "la-wellness",
+    name: "In-Residence Wellness & Fitness Studio",
+    description: "A private high-floor fitness studio — floor-to-ceiling mirrored walls, Technogym equipment facing skyline views, yoga zone, and hydrotherapy recovery room.",
+    image: pools.gym[1] || pools.gym[0],
+    productIds: ["light-4-2-0", "ds3", "sh3", "rm2"],
+    subcategories: [
+      { name: "Technogym Equipment Suite", description: "State-of-the-art cardio and strength equipment positioned toward skyline views.", images: gi(pools.gym) },
+      { name: "Mirrored Walls & LED Lighting", description: "Full-wall mirror panels with integrated LED strip lighting for technique alignment.", images: gi(pools.gym) },
+      { name: "Yoga & Meditation Corner", description: "Quiet padded floor area with acoustic ceiling treatment and serene lighting.", images: gi(pools.outdoor) },
+      { name: "Sauna & Cold Plunge Suite", description: "Custom infrared cedar sauna and compact cold plunge tub for post-workout recovery.", images: gi(pools.bathroom) },
+      { name: "HEPA Air Purification & Climate", description: "Dedicated HVAC with HEPA filtration and rapid climate adjustment for workout sessions.", images: gi(pools.gym) },
+      { name: "Towel & Hydration Bar", description: "Built-in joinery with water dispenser, chilled towel fridge, and audio controls.", images: gi(pools.bar) },
+    ]
+  }
+];
+
 // --- Villa Estates Segments ---
 const villaEstatesSegments: ServiceSegment[] = [
   {
@@ -854,6 +1038,7 @@ const serviceRequirements: Record<string, string[]> = {
 };
 
 const serviceSegments: Record<string, ServiceSegment[]> = {
+  "Luxury Apartments": luxuryApartmentsSegments,
   "Villa Estates": villaEstatesSegments,
   "Grand Mansions": grandMansionsSegments,
   "Penthouses": penthouseSegments,
@@ -864,78 +1049,6 @@ const serviceSegments: Record<string, ServiceSegment[]> = {
   "Private Yachts": privateYachtsSegments,
   "Restaurants": restaurantsSegments,
   "Stores": storesSegments,
-  "Luxury Apartments": [
-    {
-      id: "la-foyer",
-      name: "Grand Foyer",
-      description: "A breathtaking entrance featuring dramatic crystal lighting, striking rare marbles, and antique mirrors to amplify spatial grandeur.",
-      image: "https://images.unsplash.com/photo-1630587148265-761cbd139043?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080",
-      productIds: ["ch1", "rm1", "am1", "light-0-3-0", "gm3"]
-    },
-    {
-      id: "la-living",
-      name: "Formal Living Room",
-      description: "A sophisticated gathering space centered around artistic feature lighting, plush textiles, and bespoke mosaic art.",
-      image: "https://images.unsplash.com/photo-1564078516393-cf04bd966897?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080",
-      productIds: ["rm2", "mi1", "sg2", "light-6-2-0", "ht2"]
-    },
-    {
-      id: "la-kitchen",
-      name: "Chef's Kitchen",
-      description: "State-of-the-art culinary space adorned with exotic hardwoods, brushed hardware, and seamless marble countertops.",
-      image: "https://images.unsplash.com/photo-1502005097973-6a7082348e28?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080",
-      productIds: ["eh3", "rm3", "sh2", "light-2-0-0", "ds1"]
-    },
-    {
-      id: "la-dining",
-      name: "Formal Dining Room",
-      description: "An elegant setting for hosting, illuminated by cascading crystal masterpieces and anchored by rich, exotic wood flooring.",
-      image: "https://images.unsplash.com/photo-1616048056617-93b94a339009?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080",
-      productIds: ["ch4", "eh2", "gm2", "am2"]
-    },
-    {
-      id: "la-bedroom",
-      name: "Master Suite",
-      description: "An intimate sanctuary draped in heritage textiles and warm wood tones, anchored by elegant pendant lighting.",
-      image: "https://images.unsplash.com/photo-1616594039964-ae9021a400a0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080",
-      productIds: ["ht3", "eh1", "am3", "light-1-0-2"]
-    },
-    {
-      id: "la-closet",
-      name: "Walk-in Closet",
-      description: "A meticulously organized dressing room featuring custom wenge paneling, ambient flush mounts, and statement pulls.",
-      image: "https://images.unsplash.com/photo-1649361811423-a55616f7ab11?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080",
-      productIds: ["eh4", "sh2", "light-2-1-0", "am4"]
-    },
-    {
-      id: "la-bathroom",
-      name: "En-suite Bathroom",
-      description: "A spa-like retreat crafted with expansive travertine panels, bespoke metallic fixtures, and mosaic detailing.",
-      image: "https://images.unsplash.com/photo-1576698483491-8c43f0862543?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080",
-      productIds: ["ds3", "sh3", "hct1", "gm3", "light-3-0-0"]
-    },
-    {
-      id: "la-office",
-      name: "Home Office",
-      description: "A commanding workspace wrapped in rich dark wood, accented with oxidized bronze and focused linear lighting.",
-      image: "https://images.unsplash.com/photo-1767277680055-34f1eeec0c26?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080",
-      productIds: ["eh2", "gm3", "sh4", "light-1-2-0"]
-    },
-    {
-      id: "la-cinema",
-      name: "Home Cinema",
-      description: "The ultimate entertainment space optimized with acoustic tapestries, subdued cove lighting, and immersive comfort.",
-      image: "https://images.unsplash.com/photo-1710131459450-7c384b8be18f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080",
-      productIds: ["ht1", "light-4-0-0", "eh3"]
-    },
-    {
-      id: "la-terrace",
-      name: "Private Terrace",
-      description: "A seamless transition to the outdoors, featuring historic terracotta tiles and architectural outdoor lighting.",
-      image: "https://images.unsplash.com/photo-1560448205-d82bf18b9bcf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080",
-      productIds: ["hct4", "light-8-0-0", "sh1"]
-    }
-  ]
 };
 
 function ARViewer({
@@ -1529,29 +1642,422 @@ function CartSidebar({
   );
 }
 
+// ─── Room Visualizer ────────────────────────────────────────────────────────
+type PlacedItem = {
+  id: string;
+  image: string;
+  name: string;
+  x: number;   // % of container width
+  y: number;   // % of container height
+  scale: number;
+  opacity: number;
+  rotation: number;
+};
+
+function RoomVisualizer({
+  isOpen,
+  onClose,
+  roomImage,
+  roomName,
+}: {
+  isOpen: boolean;
+  onClose: () => void;
+  roomImage: string;
+  roomName: string;
+}) {
+  const [placedItems, setPlacedItems] = useState<PlacedItem[]>([]);
+  const [selectedId, setSelectedId] = useState<string | null>(null);
+  const [draggingId, setDraggingId] = useState<string | null>(null);
+  const [dragOffset, setDragOffset] = useState({ x: 0, y: 0 });
+  const [itemScale, setItemScale] = useState(30);
+  const [itemOpacity, setItemOpacity] = useState(85);
+  const [itemRotation, setItemRotation] = useState(0);
+  const [mode, setMode] = useState<"place" | "select">("select");
+  const [pendingImage, setPendingImage] = useState<string | null>(null);
+  const [pendingName, setPendingName] = useState<string>("");
+  const containerRef = useRef<HTMLDivElement>(null);
+
+  // Reset when closed
+  useEffect(() => {
+    if (!isOpen) {
+      setPlacedItems([]);
+      setSelectedId(null);
+      setMode("select");
+      setPendingImage(null);
+    }
+  }, [isOpen]);
+
+  // Sync controls to selected item
+  useEffect(() => {
+    const sel = placedItems.find(i => i.id === selectedId);
+    if (sel) {
+      setItemScale(Math.round(sel.scale * 100));
+      setItemOpacity(Math.round(sel.opacity * 100));
+      setItemRotation(Math.round(sel.rotation));
+    }
+  }, [selectedId]);
+
+  // Update selected item on slider change
+  useEffect(() => {
+    if (!selectedId) return;
+    setPlacedItems(prev =>
+      prev.map(i =>
+        i.id === selectedId
+          ? { ...i, scale: itemScale / 100, opacity: itemOpacity / 100, rotation: itemRotation }
+          : i
+      )
+    );
+  }, [itemScale, itemOpacity, itemRotation]);
+
+  const handleContainerClick = (e: React.MouseEvent<HTMLDivElement>) => {
+    if (mode !== "place" || !pendingImage || !containerRef.current) return;
+    const rect = containerRef.current.getBoundingClientRect();
+    const x = ((e.clientX - rect.left) / rect.width) * 100;
+    const y = ((e.clientY - rect.top) / rect.height) * 100;
+    const newItem: PlacedItem = {
+      id: `item-${Date.now()}`,
+      image: pendingImage,
+      name: pendingName,
+      x, y,
+      scale: itemScale / 100,
+      opacity: itemOpacity / 100,
+      rotation: itemRotation,
+    };
+    setPlacedItems(prev => [...prev, newItem]);
+    setSelectedId(newItem.id);
+    setMode("select");
+    setPendingImage(null);
+  };
+
+  const handleItemMouseDown = (e: React.MouseEvent, id: string) => {
+    e.stopPropagation();
+    setSelectedId(id);
+    setDraggingId(id);
+    const item = placedItems.find(i => i.id === id);
+    if (item && containerRef.current) {
+      const rect = containerRef.current.getBoundingClientRect();
+      setDragOffset({
+        x: e.clientX - rect.left - (item.x / 100) * rect.width,
+        y: e.clientY - rect.top - (item.y / 100) * rect.height,
+      });
+    }
+  };
+
+  const handleMouseMove = (e: React.MouseEvent<HTMLDivElement>) => {
+    if (!draggingId || !containerRef.current) return;
+    const rect = containerRef.current.getBoundingClientRect();
+    const x = Math.max(0, Math.min(100, ((e.clientX - rect.left - dragOffset.x) / rect.width) * 100));
+    const y = Math.max(0, Math.min(100, ((e.clientY - rect.top - dragOffset.y) / rect.height) * 100));
+    setPlacedItems(prev => prev.map(i => i.id === draggingId ? { ...i, x, y } : i));
+  };
+
+  const handleMouseUp = () => setDraggingId(null);
+
+  const removeSelected = () => {
+    setPlacedItems(prev => prev.filter(i => i.id !== selectedId));
+    setSelectedId(null);
+  };
+
+  const selectedItem = placedItems.find(i => i.id === selectedId);
+
+  if (!isOpen) return null;
+
+  return (
+    <AnimatePresence>
+      {isOpen && (
+        <motion.div
+          className="fixed inset-0 z-[70] flex flex-col"
+          style={{ background: "#080604" }}
+          initial={{ opacity: 0 }}
+          animate={{ opacity: 1 }}
+          exit={{ opacity: 0 }}
+        >
+          {/* Top Bar */}
+          <div
+            className="flex items-center justify-between px-8 py-4 border-b border-[rgba(200,170,110,0.15)] shrink-0"
+            style={{ background: "rgba(13,10,7,0.95)", backdropFilter: "blur(12px)" }}
+          >
+            <div>
+              <p style={{ fontFamily: "'Jost', sans-serif", fontSize: "10px", letterSpacing: "0.3em", textTransform: "uppercase", color: "rgba(200,170,110,0.45)" }}>
+                Room Visualizer
+              </p>
+              <h2 style={{ fontFamily: "'Cinzel', serif", fontSize: "18px", letterSpacing: "0.12em", color: "#c8a96e" }}>
+                {roomName}
+              </h2>
+            </div>
+
+            <div className="flex items-center gap-4">
+              {/* Mode indicator */}
+              <div className="flex items-center gap-2 px-4 py-2 rounded" style={{ background: "rgba(200,170,110,0.06)", border: "1px solid rgba(200,170,110,0.15)" }}>
+                <div className="w-1.5 h-1.5 rounded-full" style={{ background: mode === "place" ? "#c8a96e" : "rgba(200,170,110,0.3)", transition: "background 0.3s" }} />
+                <span style={{ fontFamily: "'Jost', sans-serif", fontSize: "9px", letterSpacing: "0.25em", textTransform: "uppercase", color: mode === "place" ? "#c8a96e" : "rgba(200,170,110,0.4)" }}>
+                  {mode === "place" ? `Click to place — ${pendingName}` : "Select & drag items"}
+                </span>
+              </div>
+
+              <button
+                onClick={onClose}
+                className="w-9 h-9 rounded-full flex items-center justify-center"
+                style={{ border: "1px solid rgba(200,170,110,0.3)", color: "rgba(200,170,110,0.6)", fontSize: "20px", cursor: "pointer", background: "transparent" }}
+              >
+                ×
+              </button>
+            </div>
+          </div>
+
+          {/* Main area */}
+          <div className="flex flex-1 overflow-hidden">
+            {/* Canvas */}
+            <div
+              ref={containerRef}
+              className="relative flex-1 overflow-hidden"
+              style={{ cursor: mode === "place" ? "crosshair" : draggingId ? "grabbing" : "default" }}
+              onClick={handleContainerClick}
+              onMouseMove={handleMouseMove}
+              onMouseUp={handleMouseUp}
+              onMouseLeave={handleMouseUp}
+            >
+              {/* Room background */}
+              <img
+                src={roomImage}
+                alt={roomName}
+                className="absolute inset-0 w-full h-full object-cover"
+                draggable={false}
+              />
+              <div className="absolute inset-0" style={{ background: "rgba(0,0,0,0.08)" }} />
+
+              {/* Grid overlay when in place mode */}
+              {mode === "place" && (
+                <div
+                  className="absolute inset-0 pointer-events-none"
+                  style={{
+                    backgroundImage: "linear-gradient(rgba(200,170,110,0.06) 1px, transparent 1px), linear-gradient(90deg, rgba(200,170,110,0.06) 1px, transparent 1px)",
+                    backgroundSize: "5% 5%",
+                  }}
+                />
+              )}
+
+              {/* Placed items */}
+              {placedItems.map(item => (
+                <div
+                  key={item.id}
+                  onMouseDown={e => handleItemMouseDown(e, item.id)}
+                  style={{
+                    position: "absolute",
+                    left: `${item.x}%`,
+                    top: `${item.y}%`,
+                    transform: `translate(-50%, -50%) scale(${item.scale}) rotate(${item.rotation}deg)`,
+                    opacity: item.opacity,
+                    cursor: "grab",
+                    userSelect: "none",
+                    width: "200px",
+                    height: "200px",
+                    transition: draggingId === item.id ? "none" : "opacity 0.2s",
+                    zIndex: selectedId === item.id ? 20 : 10,
+                  }}
+                >
+                  <img
+                    src={item.image}
+                    alt={item.name}
+                    style={{ width: "100%", height: "100%", objectFit: "contain", pointerEvents: "none", filter: "drop-shadow(0 8px 24px rgba(0,0,0,0.6))" }}
+                    draggable={false}
+                  />
+                  {/* Selection ring */}
+                  {selectedId === item.id && (
+                    <div
+                      className="absolute inset-0 rounded-lg pointer-events-none"
+                      style={{ border: "2px solid rgba(200,170,110,0.8)", boxShadow: "0 0 0 1px rgba(200,170,110,0.2), inset 0 0 0 1px rgba(200,170,110,0.1)" }}
+                    />
+                  )}
+                </div>
+              ))}
+
+              {/* Empty state */}
+              {placedItems.length === 0 && mode !== "place" && (
+                <div className="absolute inset-0 flex items-center justify-center pointer-events-none">
+                  <div className="text-center" style={{ background: "rgba(13,10,7,0.7)", backdropFilter: "blur(8px)", borderRadius: "12px", padding: "32px 48px", border: "1px solid rgba(200,170,110,0.15)" }}>
+                    <p style={{ fontFamily: "'Cormorant Garamond', serif", fontSize: "20px", fontStyle: "italic", color: "rgba(200,170,110,0.5)", marginBottom: "8px" }}>
+                      Select an item from the right panel
+                    </p>
+                    <p style={{ fontFamily: "'Jost', sans-serif", fontSize: "10px", letterSpacing: "0.2em", textTransform: "uppercase", color: "rgba(200,170,110,0.3)" }}>
+                      Then click anywhere on the room to place it
+                    </p>
+                  </div>
+                </div>
+              )}
+            </div>
+
+            {/* Right panel */}
+            <div
+              className="w-80 shrink-0 flex flex-col overflow-hidden"
+              style={{ background: "rgba(13,10,7,0.97)", borderLeft: "1px solid rgba(200,170,110,0.12)" }}
+            >
+              {/* Controls for selected item */}
+              {selectedItem ? (
+                <div className="p-6 border-b border-[rgba(200,170,110,0.1)]">
+                  <div className="flex items-center gap-3 mb-5">
+                    <img src={selectedItem.image} alt={selectedItem.name} className="w-12 h-12 object-cover rounded" style={{ border: "1px solid rgba(200,170,110,0.2)" }} />
+                    <div>
+                      <p style={{ fontFamily: "'Cinzel', serif", fontSize: "11px", letterSpacing: "0.08em", color: "#c8a96e" }}>{selectedItem.name}</p>
+                      <p style={{ fontFamily: "'Jost', sans-serif", fontSize: "9px", letterSpacing: "0.15em", textTransform: "uppercase", color: "rgba(200,170,110,0.35)", marginTop: "2px" }}>Selected</p>
+                    </div>
+                  </div>
+
+                  {/* Size slider */}
+                  <div className="mb-4">
+                    <div className="flex justify-between mb-2">
+                      <span style={{ fontFamily: "'Jost', sans-serif", fontSize: "9px", letterSpacing: "0.2em", textTransform: "uppercase", color: "rgba(200,170,110,0.5)" }}>Size</span>
+                      <span style={{ fontFamily: "'Jost', sans-serif", fontSize: "9px", color: "rgba(200,170,110,0.7)" }}>{itemScale}%</span>
+                    </div>
+                    <input type="range" min={10} max={200} value={itemScale} onChange={e => setItemScale(+e.target.value)}
+                      className="w-full h-0.5 appearance-none cursor-pointer"
+                      style={{ accentColor: "#c8a96e", background: `linear-gradient(to right, #c8a96e ${(itemScale - 10) / 1.9}%, rgba(200,170,110,0.15) ${(itemScale - 10) / 1.9}%)` }}
+                    />
+                  </div>
+
+                  {/* Opacity slider */}
+                  <div className="mb-4">
+                    <div className="flex justify-between mb-2">
+                      <span style={{ fontFamily: "'Jost', sans-serif", fontSize: "9px", letterSpacing: "0.2em", textTransform: "uppercase", color: "rgba(200,170,110,0.5)" }}>Opacity</span>
+                      <span style={{ fontFamily: "'Jost', sans-serif", fontSize: "9px", color: "rgba(200,170,110,0.7)" }}>{itemOpacity}%</span>
+                    </div>
+                    <input type="range" min={10} max={100} value={itemOpacity} onChange={e => setItemOpacity(+e.target.value)}
+                      className="w-full h-0.5 appearance-none cursor-pointer"
+                      style={{ accentColor: "#c8a96e", background: `linear-gradient(to right, #c8a96e ${itemOpacity - 10}%, rgba(200,170,110,0.15) ${itemOpacity - 10}%)` }}
+                    />
+                  </div>
+
+                  {/* Rotation slider */}
+                  <div className="mb-5">
+                    <div className="flex justify-between mb-2">
+                      <span style={{ fontFamily: "'Jost', sans-serif", fontSize: "9px", letterSpacing: "0.2em", textTransform: "uppercase", color: "rgba(200,170,110,0.5)" }}>Rotation</span>
+                      <span style={{ fontFamily: "'Jost', sans-serif", fontSize: "9px", color: "rgba(200,170,110,0.7)" }}>{itemRotation}°</span>
+                    </div>
+                    <input type="range" min={-180} max={180} value={itemRotation} onChange={e => setItemRotation(+e.target.value)}
+                      className="w-full h-0.5 appearance-none cursor-pointer"
+                      style={{ accentColor: "#c8a96e", background: `linear-gradient(to right, #c8a96e ${(itemRotation + 180) / 3.6}%, rgba(200,170,110,0.15) ${(itemRotation + 180) / 3.6}%)` }}
+                    />
+                  </div>
+
+                  <button
+                    onClick={removeSelected}
+                    className="w-full py-2 transition-all"
+                    style={{ fontFamily: "'Jost', sans-serif", fontSize: "9px", letterSpacing: "0.2em", textTransform: "uppercase", color: "rgba(200,80,80,0.7)", cursor: "pointer", border: "1px solid rgba(200,80,80,0.2)", borderRadius: "2px", background: "transparent" }}
+                  >
+                    Remove Item
+                  </button>
+                </div>
+              ) : (
+                <div className="p-6 border-b border-[rgba(200,170,110,0.1)]">
+                  <p style={{ fontFamily: "'Cormorant Garamond', serif", fontSize: "14px", fontStyle: "italic", color: "rgba(200,170,110,0.4)", textAlign: "center" }}>
+                    Select a placed item to adjust it
+                  </p>
+                </div>
+              )}
+
+              {/* Placed items list */}
+              <div className="flex-1 overflow-y-auto p-6" style={{ scrollbarWidth: "none" }}>
+                <p className="mb-4" style={{ fontFamily: "'Jost', sans-serif", fontSize: "9px", letterSpacing: "0.25em", textTransform: "uppercase", color: "rgba(200,170,110,0.4)" }}>
+                  Placed Items ({placedItems.length})
+                </p>
+                {placedItems.length === 0 ? (
+                  <p style={{ fontFamily: "'Cormorant Garamond', serif", fontSize: "13px", fontStyle: "italic", color: "rgba(200,170,110,0.25)" }}>
+                    No items placed yet. Click "Place in Room" on any concept card below.
+                  </p>
+                ) : (
+                  <div className="flex flex-col gap-3">
+                    {placedItems.map(item => (
+                      <motion.div
+                        key={item.id}
+                        whileHover={{ borderColor: "rgba(200,170,110,0.4)" }}
+                        onClick={() => setSelectedId(item.id)}
+                        className="flex items-center gap-3 p-3 cursor-pointer rounded transition-all"
+                        style={{
+                          border: item.id === selectedId ? "1px solid rgba(200,170,110,0.6)" : "1px solid rgba(200,170,110,0.15)",
+                          background: item.id === selectedId ? "rgba(200,170,110,0.05)" : "transparent",
+                        }}
+                      >
+                        <img src={item.image} alt={item.name} className="w-10 h-10 object-cover rounded" />
+                        <div className="flex-1 min-w-0">
+                          <p className="truncate" style={{ fontFamily: "'Cinzel', serif", fontSize: "10px", letterSpacing: "0.06em", color: "#c8a96e" }}>{item.name}</p>
+                          <p style={{ fontFamily: "'Jost', sans-serif", fontSize: "8px", letterSpacing: "0.15em", textTransform: "uppercase", color: "rgba(200,170,110,0.35)", marginTop: "2px" }}>
+                            {Math.round(item.scale * 100)}% · {Math.round(item.opacity * 100)}% opacity
+                          </p>
+                        </div>
+                      </motion.div>
+                    ))}
+                  </div>
+                )}
+              </div>
+
+              {/* Bottom actions */}
+              <div className="p-6 border-t border-[rgba(200,170,110,0.1)]">
+                {placedItems.length > 0 && (
+                  <button
+                    onClick={() => { setPlacedItems([]); setSelectedId(null); }}
+                    className="w-full py-2 mb-3 transition-all"
+                    style={{ fontFamily: "'Jost', sans-serif", fontSize: "9px", letterSpacing: "0.2em", textTransform: "uppercase", color: "rgba(200,100,80,0.6)", cursor: "pointer", border: "1px solid rgba(200,80,80,0.15)", borderRadius: "2px", background: "transparent" }}
+                  >
+                    Clear All
+                  </button>
+                )}
+                <button
+                  onClick={onClose}
+                  className="w-full py-2.5 transition-all"
+                  style={{ fontFamily: "'Jost', sans-serif", fontSize: "10px", letterSpacing: "0.2em", textTransform: "uppercase", color: "#0d0a07", cursor: "pointer", borderRadius: "2px", background: "linear-gradient(135deg, #c8a96e 0%, #e8c98a 50%, #b8914a 100%)", border: "none" }}
+                >
+                  Done
+                </button>
+              </div>
+            </div>
+          </div>
+        </motion.div>
+      )}
+    </AnimatePresence>
+  );
+}
+
 function SegmentGallery({
   subcategories,
   activeSegmentId,
   activeSegmentName,
+  roomImage,
   onAddToCart,
   onViewInAR,
 }: {
   subcategories: ServiceSubcategory[];
   activeSegmentId: string;
   activeSegmentName: string;
+  roomImage: string;
   onAddToCart: (product: any) => void;
   onViewInAR: (product: any) => void;
 }) {
   const [activeSubcat, setActiveSubcat] = useState(0);
   const [visibleCount, setVisibleCount] = useState(20);
+  const [visualizerOpen, setVisualizerOpen] = useState(false);
+  const [visualizerItem, setVisualizerItem] = useState<{ image: string; name: string } | null>(null);
   const current = subcategories[activeSubcat];
 
   useEffect(() => {
     setVisibleCount(20);
   }, [activeSubcat]);
 
+  const openVisualizer = (img: string, name: string) => {
+    setVisualizerItem({ image: img, name });
+    setVisualizerOpen(true);
+  };
+
   return (
     <div>
+      {/* Room Visualizer Modal */}
+      <RoomVisualizerWithItem
+        isOpen={visualizerOpen}
+        onClose={() => setVisualizerOpen(false)}
+        roomImage={roomImage}
+        roomName={activeSegmentName}
+        initialItem={visualizerItem}
+      />
+
       {/* Subcategory tab strip */}
       <div className="mb-8 overflow-x-auto pb-2" style={{ scrollbarWidth: "none" }}>
         <div className="flex gap-2 min-w-max">
@@ -1649,7 +2155,7 @@ function SegmentGallery({
                   transition={{ delay: (idx % 20) * 0.03, duration: 0.4 }}
                   className="group bg-[#0d0a07] border border-[rgba(200,170,110,0.2)] rounded-lg overflow-hidden hover:border-[rgba(200,170,110,0.5)] transition-all flex flex-col h-full"
                 >
-                  <div className="aspect-[4/3] overflow-hidden shrink-0 bg-[#1a1208]">
+                  <div className="aspect-[4/3] overflow-hidden shrink-0 bg-[#1a1208] relative">
                     <motion.div whileHover={{ scale: 1.05 }} transition={{ duration: 0.4 }} className="h-full">
                       <ImageWithFallback
                         src={tempProduct.image}
@@ -1657,6 +2163,28 @@ function SegmentGallery({
                         className="w-full h-full object-cover"
                       />
                     </motion.div>
+                    {/* Place in Room hover badge */}
+                    <motion.button
+                      initial={{ opacity: 0, y: 6 }}
+                      whileHover={{ opacity: 1, y: 0 }}
+                      onClick={() => openVisualizer(tempProduct.image, tempProduct.name)}
+                      className="absolute bottom-3 left-1/2 -translate-x-1/2 px-4 py-1.5 flex items-center gap-2 opacity-0 group-hover:opacity-100 transition-all"
+                      style={{
+                        fontFamily: "'Jost', sans-serif",
+                        fontSize: "9px",
+                        letterSpacing: "0.2em",
+                        textTransform: "uppercase",
+                        color: "#0d0a07",
+                        cursor: "pointer",
+                        borderRadius: "2px",
+                        background: "linear-gradient(135deg, #c8a96e 0%, #e8c98a 50%, #b8914a 100%)",
+                        border: "none",
+                        whiteSpace: "nowrap",
+                        boxShadow: "0 4px 16px rgba(0,0,0,0.5)",
+                      }}
+                    >
+                      🏠 Place in Room
+                    </motion.button>
                   </div>
                   <div className="p-6 flex flex-col flex-1">
                     <p
@@ -1707,7 +2235,7 @@ function SegmentGallery({
                     </div>
                     <div className="flex gap-2 mt-auto">
                       <motion.button
-                        onClick={() => onViewInAR(tempProduct)}
+                        onClick={() => openVisualizer(tempProduct.image, tempProduct.name)}
                         className="flex-1 px-3 py-1.5 border border-[rgba(200,170,110,0.4)] transition-all"
                         style={{
                           fontFamily: "'Jost', sans-serif",
@@ -1725,7 +2253,7 @@ function SegmentGallery({
                         }}
                         whileTap={{ scale: 0.95 }}
                       >
-                        View in AR
+                        Place in Room
                       </motion.button>
                       <motion.button
                         onClick={() => onAddToCart(tempProduct)}
@@ -1782,7 +2310,1021 @@ function SegmentGallery({
   );
 }
 
+// Wrapper that pre-places the initial item when opening
+function RoomVisualizerWithItem({
+  isOpen,
+  onClose,
+  roomImage,
+  roomName,
+  initialItem,
+}: {
+  isOpen: boolean;
+  onClose: () => void;
+  roomImage: string;
+  roomName: string;
+  initialItem: { image: string; name: string } | null;
+}) {
+  const [placedItems, setPlacedItems] = useState<PlacedItem[]>([]);
+  const [selectedId, setSelectedId] = useState<string | null>(null);
+  const [draggingId, setDraggingId] = useState<string | null>(null);
+  const [dragOffset, setDragOffset] = useState({ x: 0, y: 0 });
+  const [itemScale, setItemScale] = useState(30);
+  const [itemOpacity, setItemOpacity] = useState(85);
+  const [itemRotation, setItemRotation] = useState(0);
+  const [mode, setMode] = useState<"place" | "select">("place");
+  const containerRef = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    if (isOpen && initialItem) {
+      setPlacedItems([]);
+      setSelectedId(null);
+      setMode("place");
+      setItemScale(30);
+      setItemOpacity(85);
+      setItemRotation(0);
+    }
+  }, [isOpen, initialItem]);
+
+  useEffect(() => {
+    const sel = placedItems.find(i => i.id === selectedId);
+    if (sel) {
+      setItemScale(Math.round(sel.scale * 100));
+      setItemOpacity(Math.round(sel.opacity * 100));
+      setItemRotation(Math.round(sel.rotation));
+    }
+  }, [selectedId]);
+
+  useEffect(() => {
+    if (!selectedId) return;
+    setPlacedItems(prev =>
+      prev.map(i =>
+        i.id === selectedId
+          ? { ...i, scale: itemScale / 100, opacity: itemOpacity / 100, rotation: itemRotation }
+          : i
+      )
+    );
+  }, [itemScale, itemOpacity, itemRotation]);
+
+  const handleContainerClick = (e: React.MouseEvent<HTMLDivElement>) => {
+    if (mode !== "place" || !initialItem || !containerRef.current) return;
+    const rect = containerRef.current.getBoundingClientRect();
+    const x = ((e.clientX - rect.left) / rect.width) * 100;
+    const y = ((e.clientY - rect.top) / rect.height) * 100;
+    const newItem: PlacedItem = {
+      id: `item-${Date.now()}`,
+      image: initialItem.image,
+      name: initialItem.name,
+      x, y,
+      scale: itemScale / 100,
+      opacity: itemOpacity / 100,
+      rotation: itemRotation,
+    };
+    setPlacedItems(prev => [...prev, newItem]);
+    setSelectedId(newItem.id);
+    setMode("select");
+  };
+
+  const handleItemMouseDown = (e: React.MouseEvent, id: string) => {
+    e.stopPropagation();
+    setSelectedId(id);
+    setDraggingId(id);
+    const item = placedItems.find(i => i.id === id);
+    if (item && containerRef.current) {
+      const rect = containerRef.current.getBoundingClientRect();
+      setDragOffset({
+        x: e.clientX - rect.left - (item.x / 100) * rect.width,
+        y: e.clientY - rect.top - (item.y / 100) * rect.height,
+      });
+    }
+  };
+
+  const handleMouseMove = (e: React.MouseEvent<HTMLDivElement>) => {
+    if (!draggingId || !containerRef.current) return;
+    const rect = containerRef.current.getBoundingClientRect();
+    const x = Math.max(0, Math.min(100, ((e.clientX - rect.left - dragOffset.x) / rect.width) * 100));
+    const y = Math.max(0, Math.min(100, ((e.clientY - rect.top - dragOffset.y) / rect.height) * 100));
+    setPlacedItems(prev => prev.map(i => i.id === draggingId ? { ...i, x, y } : i));
+  };
+
+  const handleMouseUp = () => setDraggingId(null);
+
+  const removeSelected = () => {
+    setPlacedItems(prev => prev.filter(i => i.id !== selectedId));
+    setSelectedId(null);
+  };
+
+  const selectedItem = placedItems.find(i => i.id === selectedId);
+
+  if (!isOpen || !initialItem) return null;
+
+  return (
+    <AnimatePresence>
+      <motion.div
+        className="fixed inset-0 z-[70] flex flex-col"
+        style={{ background: "#080604" }}
+        initial={{ opacity: 0 }}
+        animate={{ opacity: 1 }}
+        exit={{ opacity: 0 }}
+      >
+        {/* Top Bar */}
+        <div className="flex items-center justify-between px-8 py-4 border-b border-[rgba(200,170,110,0.15)] shrink-0"
+          style={{ background: "rgba(13,10,7,0.95)", backdropFilter: "blur(12px)" }}>
+          <div>
+            <p style={{ fontFamily: "'Jost', sans-serif", fontSize: "10px", letterSpacing: "0.3em", textTransform: "uppercase", color: "rgba(200,170,110,0.45)" }}>
+              Room Visualizer
+            </p>
+            <h2 style={{ fontFamily: "'Cinzel', serif", fontSize: "18px", letterSpacing: "0.12em", color: "#c8a96e" }}>
+              {roomName}
+            </h2>
+          </div>
+          <div className="flex items-center gap-4">
+            <div className="flex items-center gap-2 px-4 py-2 rounded" style={{ background: "rgba(200,170,110,0.06)", border: "1px solid rgba(200,170,110,0.15)" }}>
+              <div className="w-1.5 h-1.5 rounded-full" style={{ background: mode === "place" ? "#c8a96e" : "rgba(200,170,110,0.3)", transition: "background 0.3s" }} />
+              <span style={{ fontFamily: "'Jost', sans-serif", fontSize: "9px", letterSpacing: "0.25em", textTransform: "uppercase", color: mode === "place" ? "#c8a96e" : "rgba(200,170,110,0.4)" }}>
+                {mode === "place" ? `Click room to place — ${initialItem.name}` : "Drag to reposition · Use sliders to adjust"}
+              </span>
+            </div>
+            {mode === "select" && (
+              <motion.button
+                whileHover={{ borderColor: "rgba(200,170,110,0.6)", color: "#c8a96e" }}
+                onClick={() => setMode("place")}
+                className="px-4 py-2 transition-all"
+                style={{ fontFamily: "'Jost', sans-serif", fontSize: "9px", letterSpacing: "0.2em", textTransform: "uppercase", color: "rgba(200,170,110,0.5)", cursor: "pointer", border: "1px solid rgba(200,170,110,0.25)", borderRadius: "2px", background: "transparent" }}
+              >
+                + Place Another
+              </motion.button>
+            )}
+            <button onClick={onClose} className="w-9 h-9 rounded-full flex items-center justify-center"
+              style={{ border: "1px solid rgba(200,170,110,0.3)", color: "rgba(200,170,110,0.6)", fontSize: "20px", cursor: "pointer", background: "transparent" }}>
+              ×
+            </button>
+          </div>
+        </div>
+
+        {/* Main area */}
+        <div className="flex flex-1 overflow-hidden">
+          {/* Canvas */}
+          <div
+            ref={containerRef}
+            className="relative flex-1 overflow-hidden"
+            style={{ cursor: mode === "place" ? "crosshair" : draggingId ? "grabbing" : "default" }}
+            onClick={handleContainerClick}
+            onMouseMove={handleMouseMove}
+            onMouseUp={handleMouseUp}
+            onMouseLeave={handleMouseUp}
+          >
+            <img src={roomImage} alt={roomName} className="absolute inset-0 w-full h-full object-cover" draggable={false} />
+            <div className="absolute inset-0" style={{ background: "rgba(0,0,0,0.05)" }} />
+
+            {/* Grid overlay when placing */}
+            {mode === "place" && (
+              <motion.div
+                className="absolute inset-0 pointer-events-none"
+                initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }}
+                style={{
+                  backgroundImage: "linear-gradient(rgba(200,170,110,0.07) 1px, transparent 1px), linear-gradient(90deg, rgba(200,170,110,0.07) 1px, transparent 1px)",
+                  backgroundSize: "5% 5%",
+                }}
+              />
+            )}
+
+            {/* Placed items */}
+            {placedItems.map(item => (
+              <div
+                key={item.id}
+                onMouseDown={e => handleItemMouseDown(e, item.id)}
+                style={{
+                  position: "absolute",
+                  left: `${item.x}%`,
+                  top: `${item.y}%`,
+                  transform: `translate(-50%, -50%) scale(${item.scale}) rotate(${item.rotation}deg)`,
+                  opacity: item.opacity,
+                  cursor: draggingId === item.id ? "grabbing" : "grab",
+                  userSelect: "none",
+                  width: "200px",
+                  height: "200px",
+                  zIndex: selectedId === item.id ? 20 : 10,
+                  transition: draggingId === item.id ? "none" : "opacity 0.2s",
+                }}
+              >
+                <img src={item.image} alt={item.name} style={{ width: "100%", height: "100%", objectFit: "contain", pointerEvents: "none", filter: "drop-shadow(0 8px 32px rgba(0,0,0,0.7))" }} draggable={false} />
+                {selectedId === item.id && (
+                  <div className="absolute inset-0 rounded-lg pointer-events-none" style={{ border: "2px solid rgba(200,170,110,0.8)", boxShadow: "0 0 0 4px rgba(200,170,110,0.1)" }} />
+                )}
+              </div>
+            ))}
+
+            {/* Place prompt */}
+            {mode === "place" && placedItems.length === 0 && (
+              <motion.div
+                className="absolute inset-0 flex items-center justify-center pointer-events-none"
+                initial={{ opacity: 0 }} animate={{ opacity: 1 }}
+              >
+                <div className="text-center px-12 py-8 rounded-xl" style={{ background: "rgba(13,10,7,0.75)", backdropFilter: "blur(12px)", border: "1px solid rgba(200,170,110,0.2)" }}>
+                  <div className="text-4xl mb-4">🏠</div>
+                  <p style={{ fontFamily: "'Cinzel', serif", fontSize: "16px", letterSpacing: "0.12em", color: "#c8a96e", marginBottom: "8px" }}>
+                    Click anywhere to place
+                  </p>
+                  <p style={{ fontFamily: "'Cormorant Garamond', serif", fontSize: "15px", fontStyle: "italic", color: "rgba(200,170,110,0.5)", marginBottom: "4px" }}>
+                    {initialItem.name}
+                  </p>
+                  <p style={{ fontFamily: "'Jost', sans-serif", fontSize: "9px", letterSpacing: "0.2em", textTransform: "uppercase", color: "rgba(200,170,110,0.3)" }}>
+                    Drag to reposition · Adjust size & opacity on the right
+                  </p>
+                </div>
+              </motion.div>
+            )}
+          </div>
+
+          {/* Right panel */}
+          <div className="w-80 shrink-0 flex flex-col overflow-hidden" style={{ background: "rgba(13,10,7,0.97)", borderLeft: "1px solid rgba(200,170,110,0.12)" }}>
+            {/* Item preview */}
+            <div className="p-6 border-b border-[rgba(200,170,110,0.1)]">
+              <div className="flex items-center gap-3 mb-5">
+                <img src={initialItem.image} alt={initialItem.name} className="w-14 h-14 object-cover rounded" style={{ border: "1px solid rgba(200,170,110,0.25)" }} />
+                <div>
+                  <p style={{ fontFamily: "'Cinzel', serif", fontSize: "11px", letterSpacing: "0.08em", color: "#c8a96e" }}>{initialItem.name}</p>
+                  <p style={{ fontFamily: "'Jost', sans-serif", fontSize: "9px", letterSpacing: "0.15em", textTransform: "uppercase", color: "rgba(200,170,110,0.35)", marginTop: "3px" }}>
+                    {mode === "place" ? "Click room to place" : "Placed in room"}
+                  </p>
+                </div>
+              </div>
+
+              {/* Default size for placement */}
+              <div className="mb-4">
+                <div className="flex justify-between mb-2">
+                  <span style={{ fontFamily: "'Jost', sans-serif", fontSize: "9px", letterSpacing: "0.2em", textTransform: "uppercase", color: "rgba(200,170,110,0.5)" }}>Default Size</span>
+                  <span style={{ fontFamily: "'Jost', sans-serif", fontSize: "9px", color: "rgba(200,170,110,0.7)" }}>{itemScale}%</span>
+                </div>
+                <input type="range" min={10} max={200} value={itemScale} onChange={e => setItemScale(+e.target.value)}
+                  className="w-full h-0.5 appearance-none cursor-pointer"
+                  style={{ accentColor: "#c8a96e" }}
+                />
+              </div>
+              <div className="mb-4">
+                <div className="flex justify-between mb-2">
+                  <span style={{ fontFamily: "'Jost', sans-serif", fontSize: "9px", letterSpacing: "0.2em", textTransform: "uppercase", color: "rgba(200,170,110,0.5)" }}>Default Opacity</span>
+                  <span style={{ fontFamily: "'Jost', sans-serif", fontSize: "9px", color: "rgba(200,170,110,0.7)" }}>{itemOpacity}%</span>
+                </div>
+                <input type="range" min={10} max={100} value={itemOpacity} onChange={e => setItemOpacity(+e.target.value)}
+                  className="w-full h-0.5 appearance-none cursor-pointer"
+                  style={{ accentColor: "#c8a96e" }}
+                />
+              </div>
+            </div>
+
+            {/* Selected item controls */}
+            {selectedItem && (
+              <div className="p-6 border-b border-[rgba(200,170,110,0.1)]">
+                <p className="mb-4" style={{ fontFamily: "'Jost', sans-serif", fontSize: "9px", letterSpacing: "0.25em", textTransform: "uppercase", color: "rgba(200,170,110,0.5)" }}>Adjust Selected</p>
+                <div className="mb-4">
+                  <div className="flex justify-between mb-2">
+                    <span style={{ fontFamily: "'Jost', sans-serif", fontSize: "9px", letterSpacing: "0.2em", textTransform: "uppercase", color: "rgba(200,170,110,0.5)" }}>Size</span>
+                    <span style={{ fontFamily: "'Jost', sans-serif", fontSize: "9px", color: "rgba(200,170,110,0.7)" }}>{itemScale}%</span>
+                  </div>
+                  <input type="range" min={10} max={200} value={itemScale} onChange={e => setItemScale(+e.target.value)} className="w-full h-0.5 appearance-none cursor-pointer" style={{ accentColor: "#c8a96e" }} />
+                </div>
+                <div className="mb-4">
+                  <div className="flex justify-between mb-2">
+                    <span style={{ fontFamily: "'Jost', sans-serif", fontSize: "9px", letterSpacing: "0.2em", textTransform: "uppercase", color: "rgba(200,170,110,0.5)" }}>Opacity</span>
+                    <span style={{ fontFamily: "'Jost', sans-serif", fontSize: "9px", color: "rgba(200,170,110,0.7)" }}>{itemOpacity}%</span>
+                  </div>
+                  <input type="range" min={10} max={100} value={itemOpacity} onChange={e => setItemOpacity(+e.target.value)} className="w-full h-0.5 appearance-none cursor-pointer" style={{ accentColor: "#c8a96e" }} />
+                </div>
+                <div className="mb-5">
+                  <div className="flex justify-between mb-2">
+                    <span style={{ fontFamily: "'Jost', sans-serif", fontSize: "9px", letterSpacing: "0.2em", textTransform: "uppercase", color: "rgba(200,170,110,0.5)" }}>Rotation</span>
+                    <span style={{ fontFamily: "'Jost', sans-serif", fontSize: "9px", color: "rgba(200,170,110,0.7)" }}>{itemRotation}°</span>
+                  </div>
+                  <input type="range" min={-180} max={180} value={itemRotation} onChange={e => setItemRotation(+e.target.value)} className="w-full h-0.5 appearance-none cursor-pointer" style={{ accentColor: "#c8a96e" }} />
+                </div>
+                <button onClick={removeSelected} className="w-full py-2 transition-all" style={{ fontFamily: "'Jost', sans-serif", fontSize: "9px", letterSpacing: "0.2em", textTransform: "uppercase", color: "rgba(200,80,80,0.7)", cursor: "pointer", border: "1px solid rgba(200,80,80,0.2)", borderRadius: "2px", background: "transparent" }}>
+                  Remove
+                </button>
+              </div>
+            )}
+
+            {/* Placed items list */}
+            <div className="flex-1 overflow-y-auto p-6" style={{ scrollbarWidth: "none" }}>
+              <p className="mb-4" style={{ fontFamily: "'Jost', sans-serif", fontSize: "9px", letterSpacing: "0.25em", textTransform: "uppercase", color: "rgba(200,170,110,0.4)" }}>
+                Placed ({placedItems.length})
+              </p>
+              <div className="flex flex-col gap-2">
+                {placedItems.map(item => (
+                  <motion.div key={item.id} whileHover={{ borderColor: "rgba(200,170,110,0.4)" }} onClick={() => { setSelectedId(item.id); setMode("select"); }}
+                    className="flex items-center gap-3 p-3 cursor-pointer rounded"
+                    style={{ border: item.id === selectedId ? "1px solid rgba(200,170,110,0.6)" : "1px solid rgba(200,170,110,0.12)", background: item.id === selectedId ? "rgba(200,170,110,0.05)" : "transparent" }}>
+                    <img src={item.image} alt={item.name} className="w-9 h-9 object-cover rounded" />
+                    <p className="truncate flex-1" style={{ fontFamily: "'Cinzel', serif", fontSize: "10px", letterSpacing: "0.06em", color: "#c8a96e" }}>{item.name.split("Concept")[1] ? `Concept${item.name.split("Concept")[1]}` : item.name}</p>
+                  </motion.div>
+                ))}
+              </div>
+            </div>
+
+            {/* Bottom actions */}
+            <div className="p-6 border-t border-[rgba(200,170,110,0.1)] flex flex-col gap-3">
+              {placedItems.length > 0 && (
+                <button onClick={() => { setPlacedItems([]); setSelectedId(null); setMode("place"); }}
+                  className="w-full py-2 transition-all"
+                  style={{ fontFamily: "'Jost', sans-serif", fontSize: "9px", letterSpacing: "0.2em", textTransform: "uppercase", color: "rgba(200,100,80,0.6)", cursor: "pointer", border: "1px solid rgba(200,80,80,0.15)", borderRadius: "2px", background: "transparent" }}>
+                  Clear All
+                </button>
+              )}
+              <button onClick={onClose} className="w-full py-2.5 transition-all"
+                style={{ fontFamily: "'Jost', sans-serif", fontSize: "10px", letterSpacing: "0.2em", textTransform: "uppercase", color: "#0d0a07", cursor: "pointer", borderRadius: "2px", background: "linear-gradient(135deg, #c8a96e 0%, #e8c98a 50%, #b8914a 100%)", border: "none" }}>
+                Done
+              </button>
+            </div>
+          </div>
+        </div>
+      </motion.div>
+    </AnimatePresence>
+  );
+}
+
+
+// ─── AI Decorator ────────────────────────────────────────────────────────────
+type AIRecommendation = {
+  subcategoryName: string;
+  priority: "Essential" | "Recommended" | "Optional";
+  reason: string;
+  designTip: string;
+};
+
+type AIDecoratorResult = {
+  overallAssessment: string;
+  styleProfile: string;
+  colorPalette: string;
+  recommendations: AIRecommendation[];
+};
+
+const LOADING_PHRASES = [
+  "Analyzing spatial composition…",
+  "Consulting Vitruvian proportions…",
+  "Evaluating light & shadow dynamics…",
+  "Curating bespoke recommendations…",
+  "Aligning with luxury design principles…",
+  "Finalizing your design brief…",
+];
+
+function AIDecoratorModal({
+  isOpen,
+  onClose,
+  segmentName,
+  segmentDescription,
+  segmentImage,
+  subcategories,
+}: {
+  isOpen: boolean;
+  onClose: () => void;
+  segmentName: string;
+  segmentDescription: string;
+  segmentImage: string;
+  subcategories: ServiceSubcategory[];
+}) {
+  const [step, setStep] = useState<"setup" | "upload" | "analyzing" | "results">("upload");
+  const [apiKey, setApiKey] = useState(() => localStorage.getItem("gemini_api_key") || "");
+  const [apiKeyInput, setApiKeyInput] = useState("");
+  const [showKeySetup, setShowKeySetup] = useState(false);
+  const [uploadedImage, setUploadedImage] = useState<string | null>(null);
+  const [uploadedFile, setUploadedFile] = useState<File | null>(null);
+  const [isDragging, setIsDragging] = useState(false);
+  const [loadingPhrase, setLoadingPhrase] = useState(0);
+  const [loadingProgress, setLoadingProgress] = useState(0);
+  const [result, setResult] = useState<AIDecoratorResult | null>(null);
+  const [error, setError] = useState<string | null>(null);
+  const fileInputRef = useRef<HTMLInputElement>(null);
+  const loadingIntervalRef = useRef<number | null>(null);
+
+  useEffect(() => {
+    if (!isOpen) {
+      setStep("upload");
+      setUploadedImage(null);
+      setUploadedFile(null);
+      setResult(null);
+      setError(null);
+      setLoadingProgress(0);
+      setLoadingPhrase(0);
+      setShowKeySetup(false);
+    }
+  }, [isOpen]);
+
+  useEffect(() => {
+    if (step === "analyzing") {
+      let phraseIdx = 0;
+      let progress = 0;
+      loadingIntervalRef.current = window.setInterval(() => {
+        progress = Math.min(progress + Math.random() * 12 + 3, 92);
+        setLoadingProgress(progress);
+        phraseIdx = (phraseIdx + 1) % LOADING_PHRASES.length;
+        setLoadingPhrase(phraseIdx);
+      }, 900);
+    } else {
+      if (loadingIntervalRef.current) {
+        clearInterval(loadingIntervalRef.current);
+      }
+    }
+    return () => {
+      if (loadingIntervalRef.current) clearInterval(loadingIntervalRef.current);
+    };
+  }, [step]);
+
+  const handleFile = (file: File) => {
+    if (!file.type.startsWith("image/")) return;
+    setUploadedFile(file);
+    const reader = new FileReader();
+    reader.onload = e => setUploadedImage(e.target?.result as string);
+    reader.readAsDataURL(file);
+  };
+
+  const handleDrop = (e: React.DragEvent) => {
+    e.preventDefault();
+    setIsDragging(false);
+    const file = e.dataTransfer.files[0];
+    if (file) handleFile(file);
+  };
+
+  const useDefaultImage = async () => {
+    try {
+      const response = await fetch(segmentImage);
+      const blob = await response.blob();
+      const file = new File([blob], "room.jpg", { type: blob.type });
+      handleFile(file);
+    } catch {
+      // If cross-origin, just set the URL directly and use URL method
+      setUploadedImage(segmentImage);
+    }
+  };
+
+  const saveApiKey = () => {
+    localStorage.setItem("gemini_api_key", apiKeyInput);
+    setApiKey(apiKeyInput);
+    setShowKeySetup(false);
+  };
+
+  const imageToBase64 = (dataUrl: string): string => {
+    return dataUrl.split(",")[1];
+  };
+
+  const analyzeRoom = async () => {
+    const effectiveKey = apiKey || localStorage.getItem("gemini_api_key");
+    if (!effectiveKey) {
+      setShowKeySetup(true);
+      return;
+    }
+    if (!uploadedImage) return;
+
+    setStep("analyzing");
+    setError(null);
+
+    const subcatList = subcategories
+      .map((s, i) => `${i + 1}. ${s.name}: ${s.description}`)
+      .join("\n");
+
+    const prompt = `You are a world-class luxury interior designer with expertise in high-end residential spaces. 
+
+A client has shared a photo of their ${segmentName} and wants your professional recommendations.
+
+Context about this space: ${segmentDescription}
+
+Available design elements for this space:
+${subcatList}
+
+Please analyze the uploaded room photo and provide:
+1. A concise overall assessment of the current space (2-3 sentences)
+2. The style profile you detect (e.g., "Contemporary Minimalist", "Classic European", "Modern Transitional")
+3. The dominant color palette you observe
+4. Specific recommendations from the available design elements above
+
+IMPORTANT: Respond ONLY with a valid JSON object in exactly this format (no markdown, no extra text):
+{
+  "overallAssessment": "2-3 sentence assessment of the current space",
+  "styleProfile": "detected style name",
+  "colorPalette": "brief description of colors observed",
+  "recommendations": [
+    {
+      "subcategoryName": "exact name from the list above",
+      "priority": "Essential",
+      "reason": "1-2 sentences explaining why this element suits this specific room",
+      "designTip": "1 actionable design tip for implementing this element"
+    }
+  ]
+}
+
+Priority must be one of: "Essential", "Recommended", or "Optional".
+Include 3-5 recommendations ordered by priority. Only use subcategory names exactly as listed above.`;
+
+    try {
+      // Convert image to base64 if it's a data URL
+      let imageData: string;
+      let mimeType = "image/jpeg";
+
+      if (uploadedImage.startsWith("data:")) {
+        imageData = imageToBase64(uploadedImage);
+        mimeType = uploadedImage.split(";")[0].split(":")[1] || "image/jpeg";
+      } else {
+        // It's a URL - fetch it
+        const res = await fetch(uploadedImage);
+        const blob = await res.blob();
+        mimeType = blob.type || "image/jpeg";
+        const arrayBuffer = await blob.arrayBuffer();
+        const uint8Array = new Uint8Array(arrayBuffer);
+        let binary = "";
+        uint8Array.forEach(byte => binary += String.fromCharCode(byte));
+        imageData = btoa(binary);
+      }
+
+      const response = await fetch(
+        `https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent?key=${effectiveKey}`,
+        {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({
+            contents: [{
+              parts: [
+                { text: prompt },
+                { inline_data: { mime_type: mimeType, data: imageData } },
+              ],
+            }],
+            generationConfig: {
+              temperature: 0.7,
+              maxOutputTokens: 1500,
+            },
+          }),
+        }
+      );
+
+      if (!response.ok) {
+        const errData = await response.json().catch(() => ({}));
+        throw new Error(errData?.error?.message || `API error ${response.status}`);
+      }
+
+      const data = await response.json();
+      const text = data?.candidates?.[0]?.content?.parts?.[0]?.text || "";
+
+      // Extract JSON from the response
+      const jsonMatch = text.match(/\{[\s\S]*\}/);
+      if (!jsonMatch) throw new Error("Could not parse AI response");
+
+      const parsed: AIDecoratorResult = JSON.parse(jsonMatch[0]);
+      setLoadingProgress(100);
+      setTimeout(() => {
+        setResult(parsed);
+        setStep("results");
+      }, 600);
+    } catch (err: any) {
+      setError(err.message || "Something went wrong. Please check your API key and try again.");
+      setStep("upload");
+    }
+  };
+
+  const priorityColor = (p: string) => {
+    if (p === "Essential") return { bg: "rgba(200,170,110,0.12)", border: "rgba(200,170,110,0.6)", badge: "#c8a96e", text: "#c8a96e" };
+    if (p === "Recommended") return { bg: "rgba(200,170,110,0.06)", border: "rgba(200,170,110,0.35)", badge: "rgba(200,170,110,0.7)", text: "rgba(200,170,110,0.85)" };
+    return { bg: "transparent", border: "rgba(200,170,110,0.2)", badge: "rgba(200,170,110,0.4)", text: "rgba(200,170,110,0.65)" };
+  };
+
+  if (!isOpen) return null;
+
+  return (
+    <AnimatePresence>
+      <motion.div
+        className="fixed inset-0 z-[80] flex items-center justify-center"
+        style={{ background: "rgba(0,0,0,0.85)", backdropFilter: "blur(8px)" }}
+        initial={{ opacity: 0 }}
+        animate={{ opacity: 1 }}
+        exit={{ opacity: 0 }}
+        onClick={e => { if (e.target === e.currentTarget) onClose(); }}
+      >
+        <motion.div
+          className="relative flex flex-col w-full max-w-5xl mx-4 overflow-hidden"
+          style={{
+            background: "#0d0a07",
+            border: "1px solid rgba(200,170,110,0.2)",
+            borderRadius: "16px",
+            maxHeight: "90vh",
+            boxShadow: "0 40px 80px rgba(0,0,0,0.8), 0 0 0 1px rgba(200,170,110,0.08)",
+          }}
+          initial={{ opacity: 0, y: 40, scale: 0.97 }}
+          animate={{ opacity: 1, y: 0, scale: 1 }}
+          exit={{ opacity: 0, y: 20 }}
+          transition={{ duration: 0.4, ease: [0.25, 0.46, 0.45, 0.94] }}
+        >
+          {/* Decorative top bar */}
+          <div style={{ height: "2px", background: "linear-gradient(90deg, transparent, #c8a96e 40%, #e8c98a 60%, transparent)", opacity: 0.8 }} />
+
+          {/* Header */}
+          <div className="flex items-start justify-between px-8 pt-6 pb-4 shrink-0">
+            <div className="flex items-center gap-4">
+              {/* AI Icon */}
+              <div className="relative w-12 h-12 shrink-0">
+                <div className="absolute inset-0 rounded-full" style={{ background: "linear-gradient(135deg, rgba(200,170,110,0.15), rgba(200,170,110,0.05))", border: "1px solid rgba(200,170,110,0.3)" }} />
+                <div className="absolute inset-0 flex items-center justify-center text-xl">✦</div>
+                <motion.div
+                  className="absolute inset-0 rounded-full"
+                  style={{ border: "1px solid rgba(200,170,110,0.4)" }}
+                  animate={{ scale: [1, 1.3, 1], opacity: [0.4, 0, 0.4] }}
+                  transition={{ duration: 2.5, repeat: Infinity }}
+                />
+              </div>
+              <div>
+                <div className="flex items-center gap-3 mb-1">
+                  <p style={{ fontFamily: "'Jost', sans-serif", fontSize: "9px", letterSpacing: "0.3em", textTransform: "uppercase", color: "rgba(200,170,110,0.5)" }}>
+                    AI-Powered
+                  </p>
+                  <div style={{ height: "1px", width: "24px", background: "rgba(200,170,110,0.25)" }} />
+                  <p style={{ fontFamily: "'Jost', sans-serif", fontSize: "9px", letterSpacing: "0.3em", textTransform: "uppercase", color: "rgba(200,170,110,0.5)" }}>
+                    Gemini Vision
+                  </p>
+                </div>
+                <h2 style={{ fontFamily: "'Cinzel', serif", fontSize: "22px", letterSpacing: "0.15em", color: "#c8a96e", textTransform: "uppercase" }}>
+                  AI Decorator
+                </h2>
+                <p style={{ fontFamily: "'Cormorant Garamond', serif", fontSize: "14px", fontStyle: "italic", color: "rgba(200,170,110,0.5)", marginTop: "2px" }}>
+                  {segmentName} — Bespoke Design Intelligence
+                </p>
+              </div>
+            </div>
+
+            <div className="flex items-center gap-3">
+              <motion.button
+                whileHover={{ color: "rgba(200,170,110,0.7)" }}
+                onClick={() => setShowKeySetup(v => !v)}
+                className="flex items-center gap-2 px-3 py-1.5 transition-all"
+                style={{ fontFamily: "'Jost', sans-serif", fontSize: "9px", letterSpacing: "0.2em", textTransform: "uppercase", color: apiKey ? "rgba(200,170,110,0.45)" : "rgba(200,100,80,0.7)", cursor: "pointer", border: `1px solid ${apiKey ? "rgba(200,170,110,0.2)" : "rgba(200,100,80,0.3)"}`, borderRadius: "2px", background: "transparent" }}
+              >
+                {apiKey ? "✓ API Key Set" : "⚠ Set API Key"}
+              </motion.button>
+              <button onClick={onClose} className="w-8 h-8 flex items-center justify-center rounded-full transition-all"
+                style={{ border: "1px solid rgba(200,170,110,0.25)", color: "rgba(200,170,110,0.5)", fontSize: "18px", cursor: "pointer", background: "transparent" }}>
+                ×
+              </button>
+            </div>
+          </div>
+
+          {/* API Key Setup Panel */}
+          <AnimatePresence>
+            {showKeySetup && (
+              <motion.div
+                initial={{ height: 0, opacity: 0 }}
+                animate={{ height: "auto", opacity: 1 }}
+                exit={{ height: 0, opacity: 0 }}
+                className="overflow-hidden shrink-0"
+              >
+                <div className="mx-8 mb-4 p-4 rounded-lg" style={{ background: "rgba(200,170,110,0.05)", border: "1px solid rgba(200,170,110,0.2)" }}>
+                  <p className="mb-3" style={{ fontFamily: "'Jost', sans-serif", fontSize: "10px", letterSpacing: "0.15em", color: "rgba(200,170,110,0.7)" }}>
+                    Enter your Google Gemini API key to unlock AI analysis. Get one free at{" "}
+                    <span style={{ color: "#c8a96e", textDecoration: "underline", cursor: "pointer" }} onClick={() => window.open("https://aistudio.google.com/app/apikey", "_blank")}>
+                      aistudio.google.com
+                    </span>
+                  </p>
+                  <div className="flex gap-3">
+                    <input
+                      type="password"
+                      value={apiKeyInput}
+                      onChange={e => setApiKeyInput(e.target.value)}
+                      placeholder="AIza..."
+                      className="flex-1 px-3 py-2 outline-none"
+                      style={{
+                        fontFamily: "'Jost', sans-serif", fontSize: "12px", letterSpacing: "0.05em",
+                        background: "rgba(0,0,0,0.3)", border: "1px solid rgba(200,170,110,0.25)",
+                        borderRadius: "4px", color: "#c8a96e",
+                      }}
+                      onKeyDown={e => e.key === "Enter" && saveApiKey()}
+                    />
+                    <button onClick={saveApiKey} className="px-4 py-2 transition-all"
+                      style={{ fontFamily: "'Jost', sans-serif", fontSize: "10px", letterSpacing: "0.15em", textTransform: "uppercase", color: "#0d0a07", cursor: "pointer", borderRadius: "4px", background: "linear-gradient(135deg, #c8a96e, #e8c98a)", border: "none" }}>
+                      Save
+                    </button>
+                  </div>
+                </div>
+              </motion.div>
+            )}
+          </AnimatePresence>
+
+          <div style={{ height: "1px", background: "rgba(200,170,110,0.1)", margin: "0 32px" }} />
+
+          {/* Main Content */}
+          <div className="flex-1 overflow-y-auto" style={{ scrollbarWidth: "none" }}>
+            <AnimatePresence mode="wait">
+
+              {/* ── UPLOAD STEP ── */}
+              {step === "upload" && (
+                <motion.div key="upload" initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }} className="p-8">
+                  {error && (
+                    <motion.div initial={{ opacity: 0, y: -8 }} animate={{ opacity: 1, y: 0 }} className="mb-6 p-4 rounded-lg flex items-start gap-3"
+                      style={{ background: "rgba(200,60,60,0.08)", border: "1px solid rgba(200,60,60,0.25)" }}>
+                      <span style={{ color: "rgba(220,80,80,0.9)", fontSize: "16px" }}>⚠</span>
+                      <p style={{ fontFamily: "'Jost', sans-serif", fontSize: "12px", letterSpacing: "0.05em", color: "rgba(220,100,100,0.85)", lineHeight: 1.5 }}>{error}</p>
+                    </motion.div>
+                  )}
+
+                  <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                    {/* Upload Area */}
+                    <div>
+                      <p className="mb-4" style={{ fontFamily: "'Jost', sans-serif", fontSize: "10px", letterSpacing: "0.25em", textTransform: "uppercase", color: "rgba(200,170,110,0.5)" }}>
+                        Upload Your Room Photo
+                      </p>
+                      <motion.div
+                        className="relative flex flex-col items-center justify-center rounded-xl cursor-pointer transition-all"
+                        style={{
+                          height: "240px",
+                          border: isDragging ? "2px dashed rgba(200,170,110,0.7)" : "2px dashed rgba(200,170,110,0.25)",
+                          background: isDragging ? "rgba(200,170,110,0.05)" : "rgba(0,0,0,0.2)",
+                          borderRadius: "12px",
+                        }}
+                        onDragOver={e => { e.preventDefault(); setIsDragging(true); }}
+                        onDragLeave={() => setIsDragging(false)}
+                        onDrop={handleDrop}
+                        onClick={() => fileInputRef.current?.click()}
+                        whileHover={{ borderColor: "rgba(200,170,110,0.5)", background: "rgba(200,170,110,0.03)" }}
+                      >
+                        {uploadedImage ? (
+                          <>
+                            <img src={uploadedImage} alt="Uploaded room" className="absolute inset-0 w-full h-full object-cover rounded-xl" style={{ opacity: 0.85 }} />
+                            <div className="absolute inset-0 rounded-xl" style={{ background: "rgba(13,10,7,0.4)", backdropFilter: "blur(2px)" }} />
+                            <div className="relative z-10 text-center">
+                              <div className="text-3xl mb-2">✓</div>
+                              <p style={{ fontFamily: "'Cinzel', serif", fontSize: "13px", letterSpacing: "0.1em", color: "#c8a96e" }}>Photo Ready</p>
+                              <p style={{ fontFamily: "'Jost', sans-serif", fontSize: "9px", letterSpacing: "0.2em", textTransform: "uppercase", color: "rgba(200,170,110,0.6)", marginTop: "4px" }}>Click to change</p>
+                            </div>
+                          </>
+                        ) : (
+                          <div className="text-center px-8">
+                            <motion.div className="text-4xl mb-4" animate={{ y: [0, -6, 0] }} transition={{ duration: 2, repeat: Infinity }}>
+                              📷
+                            </motion.div>
+                            <p style={{ fontFamily: "'Cinzel', serif", fontSize: "15px", letterSpacing: "0.1em", color: "rgba(200,170,110,0.7)", marginBottom: "8px" }}>
+                              Drop Your Photo Here
+                            </p>
+                            <p style={{ fontFamily: "'Jost', sans-serif", fontSize: "9px", letterSpacing: "0.2em", textTransform: "uppercase", color: "rgba(200,170,110,0.35)" }}>
+                              or click to browse
+                            </p>
+                          </div>
+                        )}
+                        <input ref={fileInputRef} type="file" accept="image/*" className="hidden" onChange={e => e.target.files?.[0] && handleFile(e.target.files[0])} />
+                      </motion.div>
+                    </div>
+
+                    {/* Default Room Preview */}
+                    <div>
+                      <p className="mb-4" style={{ fontFamily: "'Jost', sans-serif", fontSize: "10px", letterSpacing: "0.25em", textTransform: "uppercase", color: "rgba(200,170,110,0.5)" }}>
+                        Or Analyze This Space
+                      </p>
+                      <div className="relative h-[240px] rounded-xl overflow-hidden cursor-pointer group" style={{ border: "1px solid rgba(200,170,110,0.2)" }} onClick={useDefaultImage}>
+                        <img src={segmentImage} alt={segmentName} className="absolute inset-0 w-full h-full object-cover" />
+                        <div className="absolute inset-0" style={{ background: "rgba(13,10,7,0.3)" }} />
+                        <motion.div
+                          className="absolute inset-0 flex items-center justify-center"
+                          initial={{ opacity: 0 }}
+                          whileHover={{ opacity: 1 }}
+                          style={{ background: "rgba(13,10,7,0.6)", backdropFilter: "blur(4px)" }}
+                        >
+                          <div className="text-center">
+                            <p style={{ fontFamily: "'Cinzel', serif", fontSize: "14px", letterSpacing: "0.1em", color: "#c8a96e", marginBottom: "4px" }}>
+                              Use This Image
+                            </p>
+                            <p style={{ fontFamily: "'Jost', sans-serif", fontSize: "9px", letterSpacing: "0.2em", textTransform: "uppercase", color: "rgba(200,170,110,0.6)" }}>
+                              Analyze the reference space
+                            </p>
+                          </div>
+                        </motion.div>
+                        <div className="absolute bottom-4 left-4">
+                          <p style={{ fontFamily: "'Cinzel', serif", fontSize: "13px", letterSpacing: "0.1em", color: "#c8a96e", textShadow: "0 2px 8px rgba(0,0,0,0.8)" }}>{segmentName}</p>
+                          <p style={{ fontFamily: "'Jost', sans-serif", fontSize: "8px", letterSpacing: "0.2em", textTransform: "uppercase", color: "rgba(200,170,110,0.5)" }}>Reference Photo</p>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+
+                  {/* What AI will do */}
+                  <div className="mt-8 p-6 rounded-xl" style={{ background: "rgba(200,170,110,0.04)", border: "1px solid rgba(200,170,110,0.1)" }}>
+                    <p className="mb-4" style={{ fontFamily: "'Jost', sans-serif", fontSize: "9px", letterSpacing: "0.25em", textTransform: "uppercase", color: "rgba(200,170,110,0.5)" }}>
+                      What AI Will Analyze
+                    </p>
+                    <div className="grid grid-cols-3 gap-4">
+                      {["Space & Proportions", "Color Palette", "Style DNA"].map((item, i) => (
+                        <div key={i} className="flex items-center gap-3">
+                          <div className="w-1.5 h-1.5 rounded-full shrink-0" style={{ background: "rgba(200,170,110,0.5)" }} />
+                          <p style={{ fontFamily: "'Cormorant Garamond', serif", fontSize: "14px", fontStyle: "italic", color: "rgba(200,170,110,0.65)" }}>{item}</p>
+                        </div>
+                      ))}
+                    </div>
+                  </div>
+
+                  {/* Analyze Button */}
+                  <div className="mt-8 flex justify-end">
+                    <motion.button
+                      onClick={analyzeRoom}
+                      disabled={!uploadedImage}
+                      className="px-10 py-3.5 flex items-center gap-3 transition-all"
+                      style={{
+                        fontFamily: "'Jost', sans-serif", fontSize: "11px", letterSpacing: "0.25em", textTransform: "uppercase",
+                        color: uploadedImage ? "#0d0a07" : "rgba(200,170,110,0.3)",
+                        cursor: uploadedImage ? "pointer" : "not-allowed",
+                        borderRadius: "4px",
+                        background: uploadedImage ? "linear-gradient(135deg, #c8a96e 0%, #e8c98a 50%, #b8914a 100%)" : "rgba(200,170,110,0.08)",
+                        border: uploadedImage ? "none" : "1px solid rgba(200,170,110,0.2)",
+                      }}
+                      whileHover={uploadedImage ? { opacity: 0.9, scale: 1.02 } : {}}
+                      whileTap={uploadedImage ? { scale: 0.97 } : {}}
+                    >
+                      <span>✦</span>
+                      Analyze with AI
+                    </motion.button>
+                  </div>
+                </motion.div>
+              )}
+
+              {/* ── ANALYZING STEP ── */}
+              {step === "analyzing" && (
+                <motion.div key="analyzing" initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }} className="p-8 flex flex-col items-center justify-center" style={{ minHeight: "400px" }}>
+                  {/* Room preview */}
+                  {uploadedImage && (
+                    <div className="relative w-full max-w-md h-48 rounded-xl overflow-hidden mb-10" style={{ border: "1px solid rgba(200,170,110,0.2)" }}>
+                      <img src={uploadedImage} alt="Room" className="w-full h-full object-cover" style={{ filter: "brightness(0.6) saturate(0.8)" }} />
+                      <motion.div
+                        className="absolute inset-0"
+                        style={{ background: "linear-gradient(135deg, transparent 40%, rgba(200,170,110,0.12))" }}
+                        animate={{ opacity: [0.4, 0.8, 0.4] }}
+                        transition={{ duration: 1.5, repeat: Infinity }}
+                      />
+                      {/* Scanning line */}
+                      <motion.div
+                        className="absolute left-0 right-0 h-0.5"
+                        style={{ background: "linear-gradient(90deg, transparent, rgba(200,170,110,0.8), transparent)" }}
+                        animate={{ top: ["0%", "100%", "0%"] }}
+                        transition={{ duration: 2, repeat: Infinity, ease: "linear" }}
+                      />
+                      <div className="absolute inset-0 flex items-center justify-center">
+                        <p style={{ fontFamily: "'Cinzel', serif", fontSize: "14px", letterSpacing: "0.15em", color: "#c8a96e", textShadow: "0 2px 8px rgba(0,0,0,0.8)" }}>
+                          Analyzing…
+                        </p>
+                      </div>
+                    </div>
+                  )}
+
+                  {/* Loading phrase */}
+                  <AnimatePresence mode="wait">
+                    <motion.p
+                      key={loadingPhrase}
+                      initial={{ opacity: 0, y: 8 }}
+                      animate={{ opacity: 1, y: 0 }}
+                      exit={{ opacity: 0, y: -8 }}
+                      style={{ fontFamily: "'Cormorant Garamond', serif", fontSize: "20px", fontStyle: "italic", color: "rgba(200,170,110,0.7)", marginBottom: "24px", textAlign: "center" }}
+                    >
+                      {LOADING_PHRASES[loadingPhrase]}
+                    </motion.p>
+                  </AnimatePresence>
+
+                  {/* Progress bar */}
+                  <div className="w-full max-w-md">
+                    <div className="flex justify-between mb-2">
+                      <p style={{ fontFamily: "'Jost', sans-serif", fontSize: "9px", letterSpacing: "0.2em", textTransform: "uppercase", color: "rgba(200,170,110,0.4)" }}>Progress</p>
+                      <p style={{ fontFamily: "'Jost', sans-serif", fontSize: "9px", color: "rgba(200,170,110,0.5)" }}>{Math.round(loadingProgress)}%</p>
+                    </div>
+                    <div className="w-full h-0.5 rounded-full" style={{ background: "rgba(200,170,110,0.1)" }}>
+                      <motion.div
+                        className="h-full rounded-full"
+                        style={{ background: "linear-gradient(90deg, #c8a96e, #e8c98a)" }}
+                        animate={{ width: `${loadingProgress}%` }}
+                        transition={{ duration: 0.5 }}
+                      />
+                    </div>
+                  </div>
+                </motion.div>
+              )}
+
+              {/* ── RESULTS STEP ── */}
+              {step === "results" && result && (
+                <motion.div key="results" initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }} className="p-8">
+                  {/* Top: photo + assessment */}
+                  <div className="grid grid-cols-1 lg:grid-cols-5 gap-8 mb-8">
+                    {/* Photo */}
+                    <div className="lg:col-span-2">
+                      {uploadedImage && (
+                        <div className="relative h-56 rounded-xl overflow-hidden" style={{ border: "1px solid rgba(200,170,110,0.2)" }}>
+                          <img src={uploadedImage} alt="Analyzed room" className="w-full h-full object-cover" />
+                          <div className="absolute top-3 left-3 px-3 py-1 rounded" style={{ background: "rgba(13,10,7,0.85)", backdropFilter: "blur(8px)", border: "1px solid rgba(200,170,110,0.25)" }}>
+                            <p style={{ fontFamily: "'Jost', sans-serif", fontSize: "8px", letterSpacing: "0.2em", textTransform: "uppercase", color: "#c8a96e" }}>AI Analyzed ✦</p>
+                          </div>
+                        </div>
+                      )}
+                    </div>
+
+                    {/* Assessment */}
+                    <div className="lg:col-span-3 flex flex-col justify-between">
+                      <div>
+                        <p className="mb-3" style={{ fontFamily: "'Jost', sans-serif", fontSize: "9px", letterSpacing: "0.3em", textTransform: "uppercase", color: "rgba(200,170,110,0.45)" }}>
+                          AI Assessment
+                        </p>
+                        <p style={{ fontFamily: "'Cormorant Garamond', serif", fontSize: "17px", color: "rgba(200,170,110,0.8)", fontStyle: "italic", lineHeight: 1.7 }}>
+                          {result.overallAssessment}
+                        </p>
+                      </div>
+
+                      <div className="grid grid-cols-2 gap-4 mt-5">
+                        <div className="p-4 rounded-lg" style={{ background: "rgba(200,170,110,0.05)", border: "1px solid rgba(200,170,110,0.12)" }}>
+                          <p style={{ fontFamily: "'Jost', sans-serif", fontSize: "8px", letterSpacing: "0.25em", textTransform: "uppercase", color: "rgba(200,170,110,0.4)", marginBottom: "6px" }}>Style Profile</p>
+                          <p style={{ fontFamily: "'Cinzel', serif", fontSize: "13px", letterSpacing: "0.06em", color: "#c8a96e" }}>{result.styleProfile}</p>
+                        </div>
+                        <div className="p-4 rounded-lg" style={{ background: "rgba(200,170,110,0.05)", border: "1px solid rgba(200,170,110,0.12)" }}>
+                          <p style={{ fontFamily: "'Jost', sans-serif", fontSize: "8px", letterSpacing: "0.25em", textTransform: "uppercase", color: "rgba(200,170,110,0.4)", marginBottom: "6px" }}>Color Palette</p>
+                          <p style={{ fontFamily: "'Cormorant Garamond', serif", fontSize: "13px", fontStyle: "italic", color: "rgba(200,170,110,0.75)" }}>{result.colorPalette}</p>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+
+                  {/* Separator */}
+                  <div className="flex items-center gap-4 mb-6">
+                    <div className="flex-1 h-[1px]" style={{ background: "rgba(200,170,110,0.12)" }} />
+                    <p style={{ fontFamily: "'Jost', sans-serif", fontSize: "9px", letterSpacing: "0.3em", textTransform: "uppercase", color: "rgba(200,170,110,0.4)" }}>
+                      Designer Recommendations
+                    </p>
+                    <div className="flex-1 h-[1px]" style={{ background: "rgba(200,170,110,0.12)" }} />
+                  </div>
+
+                  {/* Recommendations */}
+                  <div className="flex flex-col gap-4">
+                    {result.recommendations.map((rec, i) => {
+                      const colors = priorityColor(rec.priority);
+                      return (
+                        <motion.div
+                          key={i}
+                          initial={{ opacity: 0, y: 16 }}
+                          animate={{ opacity: 1, y: 0 }}
+                          transition={{ delay: i * 0.08 }}
+                          className="p-5 rounded-xl"
+                          style={{ background: colors.bg, border: `1px solid ${colors.border}` }}
+                        >
+                          <div className="flex items-start justify-between gap-4 mb-3">
+                            <div className="flex items-center gap-3">
+                              <span style={{ fontFamily: "'Cinzel', serif", fontSize: "11px", letterSpacing: "0.08em", color: colors.text, lineHeight: 1 }}>
+                                {String(i + 1).padStart(2, "0")}
+                              </span>
+                              <h4 style={{ fontFamily: "'Cinzel', serif", fontSize: "14px", letterSpacing: "0.08em", color: colors.text }}>
+                                {rec.subcategoryName}
+                              </h4>
+                            </div>
+                            <span
+                              className="shrink-0 px-3 py-1 rounded-sm"
+                              style={{
+                                fontFamily: "'Jost', sans-serif", fontSize: "8px", letterSpacing: "0.2em", textTransform: "uppercase",
+                                color: colors.badge,
+                                border: `1px solid ${colors.badge}`,
+                                background: "transparent",
+                              }}
+                            >
+                              {rec.priority}
+                            </span>
+                          </div>
+                          <p style={{ fontFamily: "'Cormorant Garamond', serif", fontSize: "15px", fontStyle: "italic", color: "rgba(200,170,110,0.7)", lineHeight: 1.6, marginBottom: "10px" }}>
+                            {rec.reason}
+                          </p>
+                          <div className="flex items-start gap-2">
+                            <span style={{ color: "rgba(200,170,110,0.5)", fontSize: "12px", lineHeight: 1.5 }}>✦</span>
+                            <p style={{ fontFamily: "'Jost', sans-serif", fontSize: "11px", letterSpacing: "0.03em", color: "rgba(200,170,110,0.55)", lineHeight: 1.5 }}>
+                              {rec.designTip}
+                            </p>
+                          </div>
+                        </motion.div>
+                      );
+                    })}
+                  </div>
+
+                  {/* Actions */}
+                  <div className="flex gap-4 mt-8">
+                    <motion.button
+                      onClick={() => { setStep("upload"); setResult(null); }}
+                      className="flex-1 py-3 transition-all"
+                      style={{ fontFamily: "'Jost', sans-serif", fontSize: "10px", letterSpacing: "0.2em", textTransform: "uppercase", color: "rgba(200,170,110,0.6)", cursor: "pointer", border: "1px solid rgba(200,170,110,0.25)", borderRadius: "4px", background: "transparent" }}
+                      whileHover={{ borderColor: "rgba(200,170,110,0.5)", color: "#c8a96e" }}
+                    >
+                      Analyze Another Photo
+                    </motion.button>
+                    <motion.button
+                      onClick={onClose}
+                      className="flex-1 py-3 transition-all"
+                      style={{ fontFamily: "'Jost', sans-serif", fontSize: "10px", letterSpacing: "0.2em", textTransform: "uppercase", color: "#0d0a07", cursor: "pointer", borderRadius: "4px", background: "linear-gradient(135deg, #c8a96e 0%, #e8c98a 50%, #b8914a 100%)", border: "none" }}
+                      whileHover={{ opacity: 0.9 }}
+                      whileTap={{ scale: 0.97 }}
+                    >
+                      Apply Suggestions
+                    </motion.button>
+                  </div>
+                </motion.div>
+              )}
+            </AnimatePresence>
+          </div>
+        </motion.div>
+      </motion.div>
+    </AnimatePresence>
+  );
+}
+
 function ServiceRequirementsView({
+
   service,
   onBack,
   onAddToCart,
@@ -1795,9 +3337,16 @@ function ServiceRequirementsView({
 }) {
   const segments = serviceSegments[service.title];
   const [activeSegmentId, setActiveSegmentId] = useState<string | null>(segments ? segments[0].id : null);
+  const [aiDecoratorOpen, setAiDecoratorOpen] = useState(false);
+  const [aiDecoratorSegment, setAiDecoratorSegment] = useState<typeof segments[0] | null>(null);
   
   const requiredProductIds = serviceRequirements[service.title] || [];
   const requiredProducts = products.filter((p) => requiredProductIds.includes(p.id));
+
+  const openAIDecorator = (seg: typeof segments[0]) => {
+    setAiDecoratorSegment(seg);
+    setAiDecoratorOpen(true);
+  };
 
   const ProductCard = ({ product, index }: { product: Product; index: number }) => (
     <motion.div
@@ -1917,6 +3466,18 @@ function ServiceRequirementsView({
       exit={{ opacity: 0 }}
       className="min-h-screen pb-24"
     >
+      {/* AI Decorator Modal */}
+      {aiDecoratorSegment && (
+        <AIDecoratorModal
+          isOpen={aiDecoratorOpen}
+          onClose={() => setAiDecoratorOpen(false)}
+          segmentName={aiDecoratorSegment.name}
+          segmentDescription={aiDecoratorSegment.description}
+          segmentImage={aiDecoratorSegment.image}
+          subcategories={aiDecoratorSegment.subcategories || []}
+        />
+      )}
+
       <div className="px-13 py-12">
         <button
           onClick={onBack}
@@ -2037,6 +3598,37 @@ function ServiceRequirementsView({
                             >
                               {activeSegment.name}
                             </h2>
+                            {/* AI Decorator Button */}
+                            <motion.button
+                              onClick={() => openAIDecorator(activeSegment)}
+                              className="absolute bottom-8 right-8 flex items-center gap-2 px-5 py-2.5"
+                              style={{
+                                fontFamily: "'Jost', sans-serif",
+                                fontSize: "10px",
+                                letterSpacing: "0.2em",
+                                textTransform: "uppercase",
+                                color: "#0d0a07",
+                                cursor: "pointer",
+                                borderRadius: "4px",
+                                background: "linear-gradient(135deg, #c8a96e 0%, #e8c98a 50%, #b8914a 100%)",
+                                border: "none",
+                                boxShadow: "0 4px 20px rgba(200,170,110,0.4), 0 0 0 1px rgba(200,170,110,0.3)",
+                              }}
+                              initial={{ opacity: 0, y: 8 }}
+                              animate={{ opacity: 1, y: 0 }}
+                              transition={{ delay: 0.3 }}
+                              whileHover={{ scale: 1.05, boxShadow: "0 6px 28px rgba(200,170,110,0.6)" }}
+                              whileTap={{ scale: 0.97 }}
+                            >
+                              <motion.span
+                                animate={{ rotate: [0, 360] }}
+                                transition={{ duration: 4, repeat: Infinity, ease: "linear" }}
+                                style={{ display: "inline-block", fontSize: "12px" }}
+                              >
+                                ✦
+                              </motion.span>
+                              AI Decorator
+                            </motion.button>
                           </div>
                           <p
                             style={{
@@ -2057,6 +3649,7 @@ function ServiceRequirementsView({
                             subcategories={activeSegment.subcategories}
                             activeSegmentId={activeSegment.id}
                             activeSegmentName={activeSegment.name}
+                            roomImage={activeSegment.image}
                             onAddToCart={onAddToCart}
                             onViewInAR={onViewInAR}
                           />
