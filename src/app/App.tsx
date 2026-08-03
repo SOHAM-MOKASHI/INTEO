@@ -3868,26 +3868,7 @@ function ServiceRequirementsView({
           >
             View in AR
           </motion.button>
-          <motion.button
-            onClick={() => onAddToCart(product)}
-            className="flex-1 px-4 py-2 border-none transition-all"
-            style={{
-              fontFamily: "'Jost', sans-serif",
-              fontSize: "10px",
-              letterSpacing: "0.2em",
-              textTransform: "uppercase",
-              color: "#0d0a07",
-              cursor: "pointer",
-              borderRadius: "2px",
-              background: "linear-gradient(135deg, #c8a96e 0%, #e8c98a 50%, #b8914a 100%)",
-            }}
-            whileHover={{
-              opacity: 0.9,
-            }}
-            whileTap={{ scale: 0.95 }}
-          >
-            Add to Cart
-          </motion.button>
+          <AddToCartButton onAdd={() => onAddToCart(product)} />
         </div>
       </div>
     </motion.div>
@@ -4411,26 +4392,7 @@ function ProductListing({
                       >
                         View in AR
                       </motion.button>
-                      <motion.button
-                        onClick={() => onAddToCart(product)}
-                        className="flex-1 px-4 py-2 border-none transition-all"
-                        style={{
-                          fontFamily: "'Jost', sans-serif",
-                          fontSize: "10px",
-                          letterSpacing: "0.2em",
-                          textTransform: "uppercase",
-                          color: "#0d0a07",
-                          cursor: "pointer",
-                          borderRadius: "2px",
-                          background: "linear-gradient(135deg, #c8a96e 0%, #e8c98a 50%, #b8914a 100%)",
-                        }}
-                        whileHover={{
-                          opacity: 0.9,
-                        }}
-                        whileTap={{ scale: 0.95 }}
-                      >
-                        Add to Cart
-                      </motion.button>
+                      <AddToCartButton onAdd={() => onAddToCart(product)} />
                     </div>
                   </div>
                 </motion.div>
@@ -4570,6 +4532,63 @@ function CategoryCard({ category, index, onClick }: { category: typeof categorie
         </motion.div>
       </div>
     </motion.div>
+  );
+}
+
+function AddToCartButton({ onAdd }: { onAdd: () => void }) {
+  const [isAdded, setIsAdded] = useState(false);
+
+  const handleClick = (e: React.MouseEvent) => {
+    e.stopPropagation();
+    if (isAdded) return;
+    onAdd();
+    setIsAdded(true);
+    setTimeout(() => setIsAdded(false), 2000);
+  };
+
+  return (
+    <motion.button
+      onClick={handleClick}
+      className="flex-1 px-4 py-2 transition-all relative overflow-hidden flex items-center justify-center"
+      style={{
+        fontFamily: "'Jost', sans-serif",
+        fontSize: "10px",
+        letterSpacing: "0.2em",
+        textTransform: "uppercase",
+        color: isAdded ? "#c8a96e" : "#0d0a07",
+        cursor: isAdded ? "default" : "pointer",
+        borderRadius: "2px",
+        background: isAdded ? "rgba(200,170,110,0.15)" : "linear-gradient(135deg, #c8a96e 0%, #e8c98a 50%, #b8914a 100%)",
+        border: isAdded ? "1px solid rgba(200,170,110,0.5)" : "1px solid transparent",
+      }}
+      whileHover={!isAdded ? { opacity: 0.9 } : {}}
+      whileTap={!isAdded ? { scale: 0.95 } : {}}
+      animate={isAdded ? { scale: [1, 1.05, 1] } : {}}
+      transition={{ duration: 0.3 }}
+    >
+      <AnimatePresence mode="wait">
+        {isAdded ? (
+          <motion.span
+            key="added"
+            initial={{ opacity: 0, y: 10 }}
+            animate={{ opacity: 1, y: 0 }}
+            exit={{ opacity: 0, y: -10 }}
+            className="flex items-center justify-center gap-2"
+          >
+            <span style={{ fontSize: "12px" }}>✓</span> Added
+          </motion.span>
+        ) : (
+          <motion.span
+            key="add"
+            initial={{ opacity: 0, y: 10 }}
+            animate={{ opacity: 1, y: 0 }}
+            exit={{ opacity: 0, y: -10 }}
+          >
+            Add to Cart
+          </motion.span>
+        )}
+      </AnimatePresence>
+    </motion.button>
   );
 }
 
