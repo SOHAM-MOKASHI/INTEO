@@ -1037,6 +1037,83 @@ const penthouseSegments: ServiceSegment[] = [
   },
 ];
 
+export const marbleHierarchy = [
+  { title: "Italian Whites", subcategories: ["Calacatta", "Statuario", "Carrara"] },
+  { title: "Dark Exotics", subcategories: ["Nero Marquina", "Portoro", "Black Gold"] },
+  { title: "Colored & Veined", subcategories: ["Verde Alpi", "Rosso Levanto", "Breccia"] }
+];
+
+export const mosaicHierarchy = [
+  { title: "Pietra Dura", subcategories: ["Florentine", "Floral", "Geometric"] },
+  { title: "Zellige", subcategories: ["Moroccan", "Star", "Hexagon"] },
+  { title: "Glass & Shell", subcategories: ["Byzantine Glass", "Mother of Pearl", "Gold Leaf"] }
+];
+
+export const glassHierarchy = [
+  { title: "Gothic Tracery", subcategories: ["Rose Window", "Lancet", "Cathedral"] },
+  { title: "Art Nouveau", subcategories: ["Floral", "Tiffany Style", "Leaded"] },
+  { title: "Lattices", subcategories: ["Mughal Jali", "Islamic Geometric", "Modernist"] }
+];
+
+export const woodHierarchy = [
+  { title: "African Timbers", subcategories: ["Wenge", "Zebrawood", "Mahogany"] },
+  { title: "South American", subcategories: ["Rosewood", "Purpleheart", "Bocote"] },
+  { title: "Asian Exotics", subcategories: ["Teak", "Macassar Ebony", "Bamboo"] }
+];
+
+export const metalHierarchy = [
+  { title: "Leaf & Gilding", subcategories: ["24K Gold Leaf", "Silver Leaf", "Copper"] },
+  { title: "Brass & Bronze", subcategories: ["Repoussé Brass", "Patinated Bronze", "Oxidised"] },
+  { title: "Architectural", subcategories: ["Cast Iron", "Brushed Steel", "Wrought Iron"] }
+];
+
+export const textileHierarchy = [
+  { title: "Silks & Brocades", subcategories: ["Kanchipuram", "Damask", "Ikat"] },
+  { title: "Tapestries", subcategories: ["Aubusson", "Gobelin", "Flemish"] },
+  { title: "Rugs", subcategories: ["Hand-Knotted", "Persian", "Modern Wool"] }
+];
+
+export const stoneHierarchy = [
+  { title: "Translucent", subcategories: ["Backlit Onyx", "Alabaster", "Quartz"] },
+  { title: "Semi-Precious", subcategories: ["Lapis Lazuli", "Malachite", "Amethyst"] },
+  { title: "Earthy", subcategories: ["Travertine", "Limestone", "Sandstone"] }
+];
+
+export const hardwareHierarchy = [
+  { title: "Door Furniture", subcategories: ["Lever Handles", "Knockers", "Hinges"] },
+  { title: "Cabinetry", subcategories: ["Pulls", "Knobs", "Backplates"] },
+  { title: "Bathroom", subcategories: ["Faucets", "Showerheads", "Towel Bars"] }
+];
+
+export const mirrorHierarchy = [
+  { title: "Antiqued", subcategories: ["Foxed", "Mercury Glass", "Distressed"] },
+  { title: "Decorative", subcategories: ["Convex", "Venetian Elaborate", "Etched"] },
+  { title: "Modern", subcategories: ["Smoked", "Tinted", "Frameless"] }
+];
+
+export const tileHierarchy = [
+  { title: "Cement & Clay", subcategories: ["Encaustic", "Terracotta", "Saltillo"] },
+  { title: "Painted Ceramic", subcategories: ["Talavera", "Iznik", "Delft"] },
+  { title: "Porcelain", subcategories: ["Large Format", "Textured", "Wood-Look"] }
+];
+
+const generateProducts = (hierarchy: any[], categoryTitle: string, baseId: string, imagePool: string[], basePrice: number): Product[] => {
+  return hierarchy.flatMap((mainCat, i) => 
+    mainCat.subcategories.flatMap((sub: string, j: number) => 
+      Array.from({ length: 15 }).map((_, k) => ({
+        id: `${baseId}-${i}-${j}-${k}`,
+        name: `${sub} Premium ${categoryTitle.split(" ")[0]} ${String(k + 1).padStart(2, '0')}`,
+        description: `Exquisite ${sub.toLowerCase()} craftsmanship for sophisticated spaces. Features high-end materials and finish.`,
+        price: basePrice + (i * 2500) + (j * 1500) + (k * 450),
+        image: imagePool[(i + j + k) % imagePool.length],
+        category: categoryTitle,
+        subCategory: sub,
+        parentCategory: mainCat.title
+      }))
+    )
+  );
+};
+
 export const lightingHierarchy = [
   {
     title: "Chandeliers",
@@ -1184,6 +1261,16 @@ const categories = [
 
 const products: Product[] = [
   ...generatedLightingProducts,
+  ...generateProducts(marbleHierarchy, "Rare Marbles", "rm-gen", pools.marble, 15000),
+  ...generateProducts(mosaicHierarchy, "Mosaic & Inlay Art", "mi-gen", pools.marble, 8000),
+  ...generateProducts(glassHierarchy, "Stained Glass & Lattices", "sg-gen", pools.foyer, 12000),
+  ...generateProducts(woodHierarchy, "Exotic Hardwoods", "eh-gen", pools.library, 9000),
+  ...generateProducts(metalHierarchy, "Gilded & Metalwork", "gm-gen", pools.chandelier, 25000),
+  ...generateProducts(textileHierarchy, "Heritage Textiles", "ht-gen", pools.textile, 5000),
+  ...generateProducts(stoneHierarchy, "Decorative Stone & Onyx", "ds-gen", pools.marble, 18000),
+  ...generateProducts(hardwareHierarchy, "Statement Hardware", "sh-gen", pools.kitchen, 1200),
+  ...generateProducts(mirrorHierarchy, "Antique Mirrors & Glass", "am-gen", pools.mirror, 6000),
+  ...generateProducts(tileHierarchy, "Handcrafted Tiles", "hct-gen", pools.bathroom, 2000),
   // Original Chandeliers (retained for backward compatibility with Service Requirements)
   { id: "ch1", name: "Versailles Crystal Chandelier", description: "Hand-cut Bohemian crystal with 24k gold plating, 48 lights", price: 145000, image: "https://images.unsplash.com/photo-1565538810643-b5bdb714032a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=800", category: "Chandeliers", parentCategory: "Chandeliers", subCategory: "Crystal" },
   { id: "ch2", name: "Murano Glass Teardrop", description: "Venetian mouth-blown glass in amber and gold tones", price: 89500, image: "https://images.unsplash.com/photo-1513506003901-1e6a229e2d15?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=800", category: "Chandeliers", parentCategory: "Chandeliers", subCategory: "Classic" },
@@ -4066,6 +4153,23 @@ function ServiceRequirementsView({
   );
 }
 
+const getCategoryHierarchy = (title: string) => {
+  switch (title) {
+    case "Chandeliers": return { title: "Lighting Collections", hierarchy: lightingHierarchy };
+    case "Rare Marbles": return { title: "Marble Collections", hierarchy: marbleHierarchy };
+    case "Mosaic & Inlay Art": return { title: "Mosaic Collections", hierarchy: mosaicHierarchy };
+    case "Stained Glass & Lattices": return { title: "Glass Collections", hierarchy: glassHierarchy };
+    case "Exotic Hardwoods": return { title: "Wood Collections", hierarchy: woodHierarchy };
+    case "Gilded & Metalwork": return { title: "Metal Collections", hierarchy: metalHierarchy };
+    case "Heritage Textiles": return { title: "Textile Collections", hierarchy: textileHierarchy };
+    case "Decorative Stone & Onyx": return { title: "Stone Collections", hierarchy: stoneHierarchy };
+    case "Statement Hardware": return { title: "Hardware Collections", hierarchy: hardwareHierarchy };
+    case "Antique Mirrors & Glass": return { title: "Mirror Collections", hierarchy: mirrorHierarchy };
+    case "Handcrafted Tiles": return { title: "Tile Collections", hierarchy: tileHierarchy };
+    default: return null;
+  }
+};
+
 function ProductListing({
   category,
   onBack,
@@ -4078,10 +4182,11 @@ function ProductListing({
   onViewInAR: (product: Product) => void;
 }) {
   const [selectedSubCategory, setSelectedSubCategory] = useState<string | null>(null);
+  const categoryData = getCategoryHierarchy(category.title);
 
   const categoryProducts = products.filter((p) => {
     if (p.category !== category.title) return false;
-    if (category.title === "Chandeliers" && selectedSubCategory) {
+    if (categoryData && selectedSubCategory) {
       return p.subCategory === selectedSubCategory || p.parentCategory === selectedSubCategory;
     }
     return true;
@@ -4138,7 +4243,7 @@ function ProductListing({
         </div>
 
         <div className="flex flex-col lg:flex-row gap-12">
-          {category.title === "Chandeliers" && (
+          {categoryData && (
             <div className="w-full lg:w-64 shrink-0">
               <h3
                 className="mb-6"
@@ -4152,7 +4257,7 @@ function ProductListing({
                   paddingBottom: "12px"
                 }}
               >
-                Lighting Collections
+                {categoryData.title}
               </h3>
               <div className="space-y-6">
                 <button
@@ -4167,9 +4272,9 @@ function ProductListing({
                      marginBottom: "16px"
                    }}
                 >
-                  All Lighting
+                  All {category.title}
                 </button>
-                {lightingHierarchy.map((mainCat) => (
+                {categoryData.hierarchy.map((mainCat) => (
                   <div key={mainCat.title} className="mb-4">
                     <button
                       onClick={() => setSelectedSubCategory(mainCat.title)}
@@ -4184,7 +4289,7 @@ function ProductListing({
                       {mainCat.title}
                     </button>
                     <div className="flex flex-col gap-2 pl-4 border-l border-[rgba(200,170,110,0.15)]">
-                      {mainCat.subcategories.map((sub) => (
+                      {mainCat.subcategories.map((sub: string) => (
                         <button
                           key={sub}
                           onClick={() => setSelectedSubCategory(sub)}
