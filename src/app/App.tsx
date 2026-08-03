@@ -4563,6 +4563,55 @@ function CategoryCard({ category, index, onClick }: { category: typeof categorie
   );
 }
 
+function AboutUs({ onBack }: { onBack: () => void }) {
+  return (
+    <motion.div
+      initial={{ opacity: 0 }}
+      animate={{ opacity: 1 }}
+      exit={{ opacity: 0 }}
+      className="min-h-screen"
+    >
+      <div className="px-13 py-12">
+        <button
+          onClick={onBack}
+          className="mb-8 flex items-center gap-2 text-[rgba(200,170,110,0.6)] hover:text-[rgba(200,170,110,0.9)] transition-colors"
+          style={{ fontFamily: "'Jost', sans-serif", fontSize: "11px", letterSpacing: "0.2em", textTransform: "uppercase" }}
+        >
+          ← Back to Home
+        </button>
+
+        <div className="mb-16 text-center max-w-4xl mx-auto">
+          <span className="block mb-6 text-4xl filter sepia saturate-50 brightness-75">
+            🏛
+          </span>
+          <h1
+            className="mb-8"
+            style={{ fontFamily: "'Cinzel', serif", fontSize: "42px", letterSpacing: "0.15em", color: "#c8a96e", textTransform: "uppercase" }}
+          >
+            Our Legacy
+          </h1>
+          <div className="relative w-full h-[400px] mb-12 rounded-xl overflow-hidden border border-[rgba(200,170,110,0.2)]">
+            <ImageWithFallback src={pools.gallery[0]} alt="Inteo Architecture" className="w-full h-full object-cover" />
+            <div className="absolute inset-0 bg-gradient-to-t from-[#0d0a07] via-[#0d0a07]/30 to-transparent opacity-90" />
+          </div>
+          
+          <div className="space-y-8 text-left max-w-3xl mx-auto">
+            <p style={{ fontFamily: "'Cormorant Garamond', serif", fontSize: "20px", color: "rgba(225, 200, 150, 0.95)", fontStyle: "italic", lineHeight: 1.8 }}>
+              At Inteo, we believe that true luxury resides in the intersection of architectural heritage and uncompromising craftsmanship. For over two decades, our maison has been dedicated to curating the most extraordinary materials and furnishings from across the globe.
+            </p>
+            <p style={{ fontFamily: "'Cormorant Garamond', serif", fontSize: "20px", color: "rgba(225, 200, 150, 0.95)", fontStyle: "italic", lineHeight: 1.8 }}>
+              Whether it is the rare Italian calacatta marble sourced from the storied quarries of Carrara, or bespoke hand-forged bronze fixtures from Parisian ateliers, every element in our collection is selected to command reverence and stand the test of time.
+            </p>
+            <p style={{ fontFamily: "'Cormorant Garamond', serif", fontSize: "20px", color: "rgba(225, 200, 150, 0.95)", fontStyle: "italic", lineHeight: 1.8 }}>
+              We do not merely design spaces; we craft enduring legacies. Welcome to Inteo.
+            </p>
+          </div>
+        </div>
+      </div>
+    </motion.div>
+  );
+}
+
 export default function App() {
   const [isLoginOpen, setIsLoginOpen] = useState(false);
   const [isStoreOpen, setIsStoreOpen] = useState(false);
@@ -4572,6 +4621,7 @@ export default function App() {
   const [isCartOpen, setIsCartOpen] = useState(false);
   const [isAROpen, setIsAROpen] = useState(false);
   const [arProduct, setArProduct] = useState<Product | null>(null);
+  const [isAboutOpen, setIsAboutOpen] = useState(false);
 
   const heroRef = useRef<HTMLDivElement>(null);
   const { scrollYProgress } = useScroll({
@@ -4638,6 +4688,17 @@ export default function App() {
     setIsAROpen(true);
   };
 
+  const handleAboutClick = () => {
+    setIsAboutOpen(true);
+    setIsStoreOpen(false);
+    setSelectedCategory(null);
+    setSelectedService(null);
+  };
+
+  const handleBackFromAbout = () => {
+    setIsAboutOpen(false);
+  };
+
   return (
     <div
       className="min-h-screen relative overflow-x-hidden"
@@ -4689,17 +4750,23 @@ export default function App() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6 }}
         >
-          <div
+          <button
+            onClick={handleAboutClick}
+            className="transition-colors hover:text-[#e8c98a]"
             style={{
               fontFamily: "'Cinzel', serif",
               fontSize: "13px",
               letterSpacing: "0.35em",
               color: "rgba(200,170,110,0.5)",
-              textTransform: "uppercase"
+              textTransform: "uppercase",
+              background: "transparent",
+              border: "none",
+              cursor: "pointer",
+              padding: 0
             }}
           >
             Inteo &nbsp;·&nbsp; Maison de Luxe
-          </div>
+          </button>
           <div className="flex items-center gap-3">
             {/* Cart Button */}
             <button
@@ -4773,8 +4840,13 @@ export default function App() {
           </div>
         </motion.nav>
 
+        {/* About Us View */}
+        {isAboutOpen && (
+          <AboutUs onBack={handleBackFromAbout} />
+        )}
+
         {/* Hero */}
-        {!isStoreOpen && !selectedCategory && !selectedService && (
+        {!isAboutOpen && !isStoreOpen && !selectedCategory && !selectedService && (
           <motion.div
             ref={heroRef}
             className="text-center px-10 py-18"
@@ -4849,7 +4921,7 @@ export default function App() {
         )}
 
         {/* Store Button */}
-        {!isStoreOpen && !selectedCategory && !selectedService && (
+        {!isAboutOpen && !isStoreOpen && !selectedCategory && !selectedService && (
           <motion.div
             className="flex items-center justify-center px-10 mb-24"
             initial={{ opacity: 0, y: 20 }}
@@ -4888,7 +4960,7 @@ export default function App() {
         )}
 
         {/* Store View */}
-        {isStoreOpen && !selectedCategory && (
+        {!isAboutOpen && isStoreOpen && !selectedCategory && (
           <motion.div
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
@@ -4944,7 +5016,7 @@ export default function App() {
         )}
 
         {/* Product Listing View */}
-        {selectedCategory && (
+        {!isAboutOpen && selectedCategory && (
           <ProductListing
             category={selectedCategory}
             onBack={handleBackToStore}
@@ -4954,7 +5026,7 @@ export default function App() {
         )}
 
         {/* Service Requirements View */}
-        {selectedService && (
+        {!isAboutOpen && selectedService && (
           <ServiceRequirementsView
             service={selectedService}
             onBack={handleBackToHome}
@@ -4964,7 +5036,7 @@ export default function App() {
         )}
 
         {/* Interior Design Services Section */}
-        {!isStoreOpen && !selectedCategory && !selectedService && (
+        {!isAboutOpen && !isStoreOpen && !selectedCategory && !selectedService && (
           <>
             <motion.p
               className="text-center px-10 mb-12"
