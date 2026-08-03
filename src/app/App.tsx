@@ -3779,19 +3779,24 @@ function ServiceRequirementsView({
 
   const ProductCard = ({ product, index }: { product: Product; index: number }) => (
     <motion.div
-      initial={{ opacity: 0, y: 20 }}
+      initial={{ opacity: 0, y: 30 }}
       animate={{ opacity: 1, y: 0 }}
-      exit={{ opacity: 0, scale: 0.95 }}
-      transition={{ delay: index * 0.05, duration: 0.4 }}
-      className="group bg-[#0d0a07] border border-[rgba(200,170,110,0.2)] rounded-lg overflow-hidden hover:border-[rgba(200,170,110,0.5)] transition-all flex flex-col h-full"
+      exit={{ opacity: 0, y: 20 }}
+      transition={{ duration: 0.8, delay: index * 0.05, ease: [0.16, 1, 0.3, 1] }}
+      className="group bg-[#0d0a07] border border-[rgba(200,170,110,0.15)] rounded-sm overflow-hidden hover:border-[rgba(200,170,110,0.6)] hover:shadow-[0_8px_30px_rgba(200,170,110,0.15)] transition-all duration-500 flex flex-col h-full"
     >
-      <div className="aspect-square overflow-hidden shrink-0">
-        <motion.div whileHover={{ scale: 1.05 }} transition={{ duration: 0.4 }} className="h-full">
+      <div className="aspect-[4/5] overflow-hidden shrink-0 relative">
+        <motion.div 
+          whileHover={{ scale: 1.08 }} 
+          transition={{ duration: 1.2, ease: [0.2, 0.8, 0.2, 1] }} 
+          className="h-full w-full"
+        >
           <ImageWithFallback
             src={product.image}
             alt={product.name}
             className="w-full h-full object-cover"
           />
+          <div className="absolute inset-0 bg-gradient-to-t from-[#0d0a07]/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-700" />
         </motion.div>
       </div>
       <div className="p-6 flex flex-col flex-1">
@@ -4317,19 +4322,24 @@ function ProductListing({
                 <motion.div
                   key={product.id}
                   layout
-                  initial={{ opacity: 0, scale: 0.95 }}
-                  animate={{ opacity: 1, scale: 1 }}
-                  exit={{ opacity: 0, scale: 0.95 }}
-                  transition={{ duration: 0.3 }}
-                  className="group bg-[#0d0a07] border border-[rgba(200,170,110,0.2)] rounded-lg overflow-hidden hover:border-[rgba(200,170,110,0.5)] transition-all flex flex-col h-full"
+                  initial={{ opacity: 0, y: 30 }}
+                  animate={{ opacity: 1, y: 0 }}
+                  exit={{ opacity: 0, y: 20 }}
+                  transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
+                  className="group bg-[#0d0a07] border border-[rgba(200,170,110,0.15)] rounded-sm overflow-hidden hover:border-[rgba(200,170,110,0.6)] hover:shadow-[0_8px_30px_rgba(200,170,110,0.15)] transition-all duration-500 flex flex-col h-full"
                 >
-                  <div className="aspect-square overflow-hidden shrink-0">
-                    <motion.div whileHover={{ scale: 1.05 }} transition={{ duration: 0.4 }} className="h-full">
+                  <div className="aspect-[4/5] overflow-hidden shrink-0 relative">
+                    <motion.div 
+                      whileHover={{ scale: 1.08 }} 
+                      transition={{ duration: 1.2, ease: [0.2, 0.8, 0.2, 1] }} 
+                      className="h-full w-full"
+                    >
                       <ImageWithFallback
                         src={product.image}
                         alt={product.name}
                         className="w-full h-full object-cover"
                       />
+                      <div className="absolute inset-0 bg-gradient-to-t from-[#0d0a07]/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-700" />
                     </motion.div>
                   </div>
                   <div className="p-6 flex flex-col flex-1">
@@ -4439,8 +4449,8 @@ function CategoryCard({ category, index, onClick }: { category: typeof categorie
       initial={{ opacity: 0, y: 40 }}
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, margin: "-100px" }}
-      transition={{ duration: 0.6, delay: index * 0.05 }}
-      className="group relative bg-[#0d0a07] overflow-hidden cursor-pointer rounded-2xl"
+      transition={{ duration: 0.8, delay: index * 0.05, ease: [0.16, 1, 0.3, 1] }}
+      className="group relative bg-[#0d0a07] overflow-hidden cursor-pointer rounded-sm border border-[rgba(200,170,110,0.1)] hover:border-[rgba(200,170,110,0.4)] transition-all duration-700 shadow-lg hover:shadow-[0_10px_40px_rgba(200,170,110,0.12)]"
       onClick={onClick}
     >
       {/* Image background with overlay */}
