@@ -70,74 +70,45 @@ const luxuryApartmentsSegments: ServiceSegment[] = [
     productIds: ["ch1", "rm1", "am1", "light-0-3-0", "gm3"],
     subcategories: [
       {
-        name: "Private Elevator Foyer",
-        description: "Exclusive lift lobby entries with book-matched marble portals, gilded accents, and smart security integration.",
-        images: gi(pools.foyer),
-        items: [
-          "Book-Matched Marble Portals",
-          "Fluted Bronze Elevator Panels",
-          "Gilded Lift Call Console",
-          "Acoustic Silk Runner",
-          "Portal Portiere Drapery"
-        ]
+        name: "Console Tables",
+        description: "Bespoke floating marble, fluted wood, and hand-forged brass console tables for entry surfaces.",
+        images: gi(pools.foyer)
       },
       {
-        name: "Statement Chandeliers & Pendants",
-        description: "Custom sculptural lighting suspended from coffered entrance ceilings to welcome guests.",
-        images: gi(pools.chandelier),
-        items: [
-          "Sculptural Glass Chandelier",
-          "Architectural Cove Illumination",
-          "Asymmetric Drop Pendants",
-          "Framed Wall Sconces"
-        ]
+        name: "Wall Mirrors",
+        description: "Statement antiqued Venetian, backlit bronze, and floor-to-ceiling mirror installations.",
+        images: gi(pools.mirror)
       },
       {
-        name: "Rare Marble & Inlaid Stone Floors",
-        description: "Calacatta Gold, Nero Marquina, and onyx medallion floor inlays crafted for grand arrivals.",
-        images: gi(pools.marble),
-        items: [
-          "Calacatta Gold Field Flooring",
-          "Nero Marquina Perimeter Inlay",
-          "Geometric Onyx Medallion",
-          "Bronze Transition Strips"
-        ]
+        name: "Chandeliers & Lighting",
+        description: "Sculptural crystal drop chandeliers, architectural cove illumination, and ambient wall sconces.",
+        images: gi(pools.chandelier)
       },
       {
-        name: "Bespoke Mirrors & Console Tables",
-        description: "Antiqued Venetian mirrors, floating marble consoles, and burnished brass architectural trim.",
-        images: gi(pools.mirror),
-        items: [
-          "Floating Marble Console",
-          "Antiqued Venetian Mirror",
-          "Sculptural Vessels & Floral Art",
-          "Artisan Valet Tray",
-          "Sculptural Ottoman Bench"
-        ]
+        name: "Marble Flooring",
+        description: "High-honed Calacatta Gold slabs, Nero Marquina perimeter borders, and geometric onyx floor medallions.",
+        images: gi(pools.marble)
       },
       {
-        name: "Curated Gallery Alcoves",
-        description: "Recessed artwork niches with precision pin-spot lighting and bespoke display plinths.",
-        images: gi(pools.gallery),
-        items: [
-          "Recessed Art Niches",
-          "Museum Pin-Spot Lighting",
-          "Bronze Sculpture on Plinth",
-          "Large-Format Fine Art"
-        ]
+        name: "Artwork & Sculptures",
+        description: "Curated museum-grade gallery walls, illuminated alcove niches, and pedestaled bronze sculptures.",
+        images: gi(pools.gallery)
       },
       {
-        name: "Smart Entry Controls & Joinery",
-        description: "Concealed coat closets, integrated home automation touchscreens, and bespoke leather-wrapped doors.",
-        images: gi(pools.closet),
-        items: [
-          "Flush Macassar Ebony Concealed Closets",
-          "Integrated Lutron Touchscreen Panel",
-          "Hand-Stitched Leather Door Handles",
-          "Discreet Biometric Scanner",
-          "Built-in Shoe & Bench Storage Drawer"
-        ]
+        name: "Coat Closets & Storage",
+        description: "Concealed Macassar ebony wardrobe joinery, integrated key valets, and hidden shoe storage.",
+        images: gi(pools.closet)
       },
+      {
+        name: "Elevator Portals",
+        description: "Exclusive lift lobby portals clad in book-matched marble with gilded access panels.",
+        images: gi(pools.stairs)
+      },
+      {
+        name: "Seating & Benches",
+        description: "Tufted velvet entryway benches, low-slung ottomans, and integrated leather sitting nooks.",
+        images: gi(pools.living)
+      }
     ]
   },
   {
@@ -2181,27 +2152,6 @@ function SegmentGallery({
               >
                 {current.description}
               </p>
-              {current.items && current.items.length > 0 && (
-                <div className="flex flex-wrap gap-2 mt-3">
-                  {current.items.map((item, idx) => (
-                    <span
-                      key={idx}
-                      className="px-2.5 py-1 rounded transition-all hover:border-[rgba(200,170,110,0.5)]"
-                      style={{
-                        fontFamily: "'Jost', sans-serif",
-                        fontSize: "9px",
-                        letterSpacing: "0.15em",
-                        textTransform: "uppercase",
-                        color: "#c8a96e",
-                        background: "rgba(200,170,110,0.06)",
-                        border: "1px solid rgba(200,170,110,0.2)",
-                      }}
-                    >
-                      ✦ {item}
-                    </span>
-                  ))}
-                </div>
-              )}
             </div>
             <span
               style={{
@@ -2222,18 +2172,10 @@ function SegmentGallery({
             style={{ gridTemplateColumns: "repeat(auto-fill, minmax(250px, 1fr))" }}
           >
             {current.images.slice(0, visibleCount).map((img, idx) => {
-              const specificItemName = current.items && current.items.length > 0
-                ? current.items[idx % current.items.length]
-                : null;
-              
               const tempProduct = {
                 id: `bespoke-${activeSegmentId}-${activeSubcat}-${idx}`,
-                name: specificItemName 
-                  ? `${specificItemName} (Option ${Math.floor(idx / current.items.length) + 1})`
-                  : `${current.name} Concept ${String(idx + 1).padStart(2, '0')}`,
-                description: specificItemName 
-                  ? `Custom ${specificItemName.toLowerCase()} crafted to elevate the ${activeSegmentName.toLowerCase()} environment.`
-                  : current.description,
+                name: `${current.name} Concept ${String(idx + 1).padStart(2, '0')}`,
+                description: current.description,
                 price: 35000 + ((idx * 4500) % 75000),
                 image: img,
                 category: activeSegmentName,
