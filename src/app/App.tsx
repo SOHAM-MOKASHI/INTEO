@@ -3865,7 +3865,7 @@ function ServiceRequirementsView({
         </div>
 
         {segments ? (
-          <div className="flex flex-col lg:flex-row gap-12 items-start relative">
+          <div className="flex flex-col lg:flex-row gap-8 lg:gap-12 items-start relative w-full overflow-hidden lg:overflow-visible">
             {/* Interactive Sidebar Navigation for Segments */}
             <div className="w-full lg:w-64 shrink-0 lg:sticky lg:top-24">
               <h3
@@ -3904,8 +3904,8 @@ function ServiceRequirementsView({
               </div>
             </div>
 
-            {/* Dynamic Content Area for Active Segment */}
-            <div className="flex-1 w-full min-h-[800px]">
+            {/* Dynamic Content Area for Active Segment - min-w-0 prevents right side cut off */}
+            <div className="flex-1 min-w-0 w-full min-h-[800px]">
               <AnimatePresence mode="wait">
                 {segments
                   .filter((s) => s.id === activeSegmentId)
@@ -3918,16 +3918,16 @@ function ServiceRequirementsView({
                         animate={{ opacity: 1, x: 0 }}
                         exit={{ opacity: 0, x: -20 }}
                         transition={{ duration: 0.4 }}
-                        className="w-full"
+                        className="w-full min-w-0"
                       >
                         <div className="mb-12">
-                          {/* Hero image wrapper — button sits outside overflow-hidden */}
-                          <div className="relative mb-8" style={{ height: "400px" }}>
+                          {/* Hero image wrapper — responsive aspect ratio & bounds */}
+                          <div className="relative mb-8 w-full h-[320px] sm:h-[380px] lg:h-[400px]">
                             <div className="absolute inset-0 rounded-xl overflow-hidden border border-[rgba(200,170,110,0.2)]">
                               <ImageWithFallback
                                 src={activeSegment.image}
                                 alt={activeSegment.name}
-                                className="w-full h-full object-cover"
+                                className="w-full h-full object-cover object-center"
                               />
                               <div className="absolute inset-0 bg-gradient-to-t from-[#0d0a07] via-[#0d0a07]/30 to-transparent opacity-90" />
                               <div className="absolute top-6 left-6 px-3 py-1.5 rounded-full" style={{ background: "rgba(13,10,7,0.75)", backdropFilter: "blur(8px)", border: "1px solid rgba(200,170,110,0.3)" }}>
@@ -3936,10 +3936,10 @@ function ServiceRequirementsView({
                                 </span>
                               </div>
                               <h2
-                                className="absolute bottom-8 left-8 max-w-[calc(100%-240px)]"
+                                className="absolute bottom-6 left-6 md:bottom-8 md:left-8 max-w-[calc(100%-220px)]"
                                 style={{
                                   fontFamily: "'Cinzel', serif",
-                                  fontSize: "32px",
+                                  fontSize: "28px",
                                   letterSpacing: "0.1em",
                                   color: "#c8a96e",
                                   textShadow: "0 4px 20px rgba(0,0,0,0.9)",
@@ -3950,14 +3950,14 @@ function ServiceRequirementsView({
                               </h2>
                             </div>
 
-                            {/* AI Decorator Button — high z-index, guaranteed visible */}
+                            {/* AI Decorator Button — positioned within container bounds */}
                             <div className="absolute bottom-6 right-6" style={{ zIndex: 30 }}>
                               <motion.button
                                 onClick={() => openAIDecorator(activeSegment)}
-                                className="flex items-center gap-2.5 px-6 py-3.5"
+                                className="flex items-center gap-2 px-5 py-3"
                                 style={{
                                   fontFamily: "'Jost', sans-serif",
-                                  fontSize: "11px",
+                                  fontSize: "10px",
                                   letterSpacing: "0.2em",
                                   textTransform: "uppercase",
                                   color: "#0d0a07",
@@ -3974,7 +3974,7 @@ function ServiceRequirementsView({
                                 <motion.span
                                   animate={{ rotate: [0, 360] }}
                                   transition={{ duration: 3.5, repeat: Infinity, ease: "linear" }}
-                                  style={{ display: "inline-block", fontSize: "14px" }}
+                                  style={{ display: "inline-block", fontSize: "13px" }}
                                 >
                                   ✦
                                 </motion.span>
@@ -3983,22 +3983,22 @@ function ServiceRequirementsView({
                             </div>
                           </div>
 
-                          <div className="flex flex-col md:flex-row md:items-center justify-between gap-6">
+                          <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
                             <p
+                              className="flex-1 min-w-0"
                               style={{
                                 fontFamily: "'Cormorant Garamond', serif",
                                 fontSize: "18px",
                                 color: "rgba(200,170,110,0.65)",
                                 fontStyle: "italic",
                                 lineHeight: 1.6,
-                                maxWidth: "750px",
                               }}
                             >
                               {activeSegment.description}
                             </p>
                             <motion.button
                               onClick={() => openAIDecorator(activeSegment)}
-                              className="shrink-0 flex items-center gap-2 px-5 py-2.5 rounded transition-all"
+                              className="shrink-0 flex items-center gap-2 px-4 py-2.5 rounded transition-all self-start sm:self-center"
                               style={{
                                 fontFamily: "'Jost', sans-serif",
                                 fontSize: "10px",
@@ -4012,7 +4012,7 @@ function ServiceRequirementsView({
                               whileHover={{ background: "rgba(200,170,110,0.18)", borderColor: "rgba(200,170,110,0.6)" }}
                               whileTap={{ scale: 0.96 }}
                             >
-                              <span>✦</span> Analyze {activeSegment.name}
+                              <span>✦</span> AI Decorator
                             </motion.button>
                           </div>
                         </div>
