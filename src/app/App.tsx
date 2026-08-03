@@ -48,6 +48,7 @@ type ServiceSubcategory = {
   name: string;
   description: string;
   images: string[];
+  items?: string[];
 };
 
 type ServiceSegment = {
@@ -68,12 +69,75 @@ const luxuryApartmentsSegments: ServiceSegment[] = [
     image: pools.foyer[1] || pools.foyer[0],
     productIds: ["ch1", "rm1", "am1", "light-0-3-0", "gm3"],
     subcategories: [
-      { name: "Private Elevator Foyer", description: "Exclusive lift lobby entries with book-matched marble portals, gilded accents, and smart security integration.", images: gi(pools.foyer) },
-      { name: "Statement Chandeliers & Pendants", description: "Custom sculptural lighting suspended from coffered entrance ceilings to welcome guests.", images: gi(pools.chandelier) },
-      { name: "Rare Marble & Inlaid Stone Floors", description: "Calacatta Gold, Nero Marquina, and onyx medallion floor inlays crafted for grand arrivals.", images: gi(pools.marble) },
-      { name: "Bespoke Mirrors & Console Tables", description: "Antiqued Venetian mirrors, floating marble consoles, and burnished brass architectural trim.", images: gi(pools.mirror) },
-      { name: "Curated Gallery Alcoves", description: "Recessed artwork niches with precision pin-spot lighting and bespoke display plinths.", images: gi(pools.gallery) },
-      { name: "Smart Entry Controls & Joinery", description: "Concealed coat closets, integrated home automation touchscreens, and bespoke leather-wrapped doors.", images: gi(pools.closet) },
+      {
+        name: "Private Elevator Foyer",
+        description: "Exclusive lift lobby entries with book-matched marble portals, gilded accents, and smart security integration.",
+        images: gi(pools.foyer),
+        items: [
+          "Book-Matched Marble Portals",
+          "Fluted Bronze Elevator Panels",
+          "Gilded Lift Call Console",
+          "Acoustic Silk Runner",
+          "Portal Portiere Drapery"
+        ]
+      },
+      {
+        name: "Statement Chandeliers & Pendants",
+        description: "Custom sculptural lighting suspended from coffered entrance ceilings to welcome guests.",
+        images: gi(pools.chandelier),
+        items: [
+          "Sculptural Glass Chandelier",
+          "Architectural Cove Illumination",
+          "Asymmetric Drop Pendants",
+          "Framed Wall Sconces"
+        ]
+      },
+      {
+        name: "Rare Marble & Inlaid Stone Floors",
+        description: "Calacatta Gold, Nero Marquina, and onyx medallion floor inlays crafted for grand arrivals.",
+        images: gi(pools.marble),
+        items: [
+          "Calacatta Gold Field Flooring",
+          "Nero Marquina Perimeter Inlay",
+          "Geometric Onyx Medallion",
+          "Bronze Transition Strips"
+        ]
+      },
+      {
+        name: "Bespoke Mirrors & Console Tables",
+        description: "Antiqued Venetian mirrors, floating marble consoles, and burnished brass architectural trim.",
+        images: gi(pools.mirror),
+        items: [
+          "Floating Marble Console",
+          "Antiqued Venetian Mirror",
+          "Sculptural Vessels & Floral Art",
+          "Artisan Valet Tray",
+          "Sculptural Ottoman Bench"
+        ]
+      },
+      {
+        name: "Curated Gallery Alcoves",
+        description: "Recessed artwork niches with precision pin-spot lighting and bespoke display plinths.",
+        images: gi(pools.gallery),
+        items: [
+          "Recessed Art Niches",
+          "Museum Pin-Spot Lighting",
+          "Bronze Sculpture on Plinth",
+          "Large-Format Fine Art"
+        ]
+      },
+      {
+        name: "Smart Entry Controls & Joinery",
+        description: "Concealed coat closets, integrated home automation touchscreens, and bespoke leather-wrapped doors.",
+        images: gi(pools.closet),
+        items: [
+          "Flush Macassar Ebony Concealed Closets",
+          "Integrated Lutron Touchscreen Panel",
+          "Hand-Stitched Leather Door Handles",
+          "Discreet Biometric Scanner",
+          "Built-in Shoe & Bench Storage Drawer"
+        ]
+      },
     ]
   },
   {
@@ -2117,6 +2181,27 @@ function SegmentGallery({
               >
                 {current.description}
               </p>
+              {current.items && current.items.length > 0 && (
+                <div className="flex flex-wrap gap-2 mt-3">
+                  {current.items.map((item, idx) => (
+                    <span
+                      key={idx}
+                      className="px-2.5 py-1 rounded transition-all hover:border-[rgba(200,170,110,0.5)]"
+                      style={{
+                        fontFamily: "'Jost', sans-serif",
+                        fontSize: "9px",
+                        letterSpacing: "0.15em",
+                        textTransform: "uppercase",
+                        color: "#c8a96e",
+                        background: "rgba(200,170,110,0.06)",
+                        border: "1px solid rgba(200,170,110,0.2)",
+                      }}
+                    >
+                      ✦ {item}
+                    </span>
+                  ))}
+                </div>
+              )}
             </div>
             <span
               style={{
@@ -2137,10 +2222,18 @@ function SegmentGallery({
             style={{ gridTemplateColumns: "repeat(auto-fill, minmax(250px, 1fr))" }}
           >
             {current.images.slice(0, visibleCount).map((img, idx) => {
+              const specificItemName = current.items && current.items.length > 0
+                ? current.items[idx % current.items.length]
+                : null;
+              
               const tempProduct = {
                 id: `bespoke-${activeSegmentId}-${activeSubcat}-${idx}`,
-                name: `${current.name} Concept ${String(idx + 1).padStart(2, '0')}`,
-                description: current.description,
+                name: specificItemName 
+                  ? `${specificItemName} (Option ${Math.floor(idx / current.items.length) + 1})`
+                  : `${current.name} Concept ${String(idx + 1).padStart(2, '0')}`,
+                description: specificItemName 
+                  ? `Custom ${specificItemName.toLowerCase()} crafted to elevate the ${activeSegmentName.toLowerCase()} environment.`
+                  : current.description,
                 price: 35000 + ((idx * 4500) % 75000),
                 image: img,
                 category: activeSegmentName,
@@ -3579,56 +3672,59 @@ function ServiceRequirementsView({
                         className="w-full"
                       >
                         <div className="mb-12">
-                          <div className="relative h-[400px] mb-8 rounded-xl overflow-hidden border border-[rgba(200,170,110,0.2)]">
-                            <ImageWithFallback
-                              src={activeSegment.image}
-                              alt={activeSegment.name}
-                              className="w-full h-full object-cover"
-                            />
-                            <div className="absolute inset-0 bg-gradient-to-t from-[#0d0a07] via-transparent to-transparent opacity-90" />
-                            <h2
-                              className="absolute bottom-8 left-8"
-                              style={{
-                                fontFamily: "'Cinzel', serif",
-                                fontSize: "32px",
-                                letterSpacing: "0.1em",
-                                color: "#c8a96e",
-                                textShadow: "0 4px 20px rgba(0,0,0,0.8)"
-                              }}
-                            >
-                              {activeSegment.name}
-                            </h2>
-                            {/* AI Decorator Button */}
-                            <motion.button
-                              onClick={() => openAIDecorator(activeSegment)}
-                              className="absolute bottom-8 right-8 flex items-center gap-2 px-5 py-2.5"
-                              style={{
-                                fontFamily: "'Jost', sans-serif",
-                                fontSize: "10px",
-                                letterSpacing: "0.2em",
-                                textTransform: "uppercase",
-                                color: "#0d0a07",
-                                cursor: "pointer",
-                                borderRadius: "4px",
-                                background: "linear-gradient(135deg, #c8a96e 0%, #e8c98a 50%, #b8914a 100%)",
-                                border: "none",
-                                boxShadow: "0 4px 20px rgba(200,170,110,0.4), 0 0 0 1px rgba(200,170,110,0.3)",
-                              }}
-                              initial={{ opacity: 0, y: 8 }}
-                              animate={{ opacity: 1, y: 0 }}
-                              transition={{ delay: 0.3 }}
-                              whileHover={{ scale: 1.05, boxShadow: "0 6px 28px rgba(200,170,110,0.6)" }}
-                              whileTap={{ scale: 0.97 }}
-                            >
-                              <motion.span
-                                animate={{ rotate: [0, 360] }}
-                                transition={{ duration: 4, repeat: Infinity, ease: "linear" }}
-                                style={{ display: "inline-block", fontSize: "12px" }}
+                          {/* Hero image wrapper — button sits outside overflow-hidden */}
+                          <div className="relative mb-8" style={{ height: "400px" }}>
+                            <div className="absolute inset-0 rounded-xl overflow-hidden border border-[rgba(200,170,110,0.2)]">
+                              <ImageWithFallback
+                                src={activeSegment.image}
+                                alt={activeSegment.name}
+                                className="w-full h-full object-cover"
+                              />
+                              <div className="absolute inset-0 bg-gradient-to-t from-[#0d0a07] via-transparent to-transparent opacity-90" />
+                              <h2
+                                className="absolute bottom-8 left-8"
+                                style={{
+                                  fontFamily: "'Cinzel', serif",
+                                  fontSize: "32px",
+                                  letterSpacing: "0.1em",
+                                  color: "#c8a96e",
+                                  textShadow: "0 4px 20px rgba(0,0,0,0.8)"
+                                }}
                               >
-                                ✦
-                              </motion.span>
-                              AI Decorator
-                            </motion.button>
+                                {activeSegment.name}
+                              </h2>
+                            </div>
+                            {/* AI Decorator Button — outside overflow-hidden so it's never clipped */}
+                            <div className="absolute bottom-6 right-6" style={{ zIndex: 20 }}>
+                              <motion.button
+                                onClick={() => openAIDecorator(activeSegment)}
+                                className="flex items-center gap-2 px-5 py-3"
+                                style={{
+                                  fontFamily: "'Jost', sans-serif",
+                                  fontSize: "11px",
+                                  letterSpacing: "0.2em",
+                                  textTransform: "uppercase",
+                                  color: "#0d0a07",
+                                  cursor: "pointer",
+                                  borderRadius: "4px",
+                                  background: "linear-gradient(135deg, #c8a96e 0%, #e8c98a 50%, #b8914a 100%)",
+                                  border: "none",
+                                  boxShadow: "0 4px 24px rgba(200,170,110,0.55), 0 0 0 1px rgba(200,170,110,0.4)",
+                                  fontWeight: 700,
+                                }}
+                                whileHover={{ scale: 1.06, boxShadow: "0 8px 32px rgba(200,170,110,0.75)" }}
+                                whileTap={{ scale: 0.97 }}
+                              >
+                                <motion.span
+                                  animate={{ rotate: [0, 360] }}
+                                  transition={{ duration: 3.5, repeat: Infinity, ease: "linear" }}
+                                  style={{ display: "inline-block", fontSize: "14px" }}
+                                >
+                                  ✦
+                                </motion.span>
+                                AI Decorator
+                              </motion.button>
+                            </div>
                           </div>
                           <p
                             style={{
