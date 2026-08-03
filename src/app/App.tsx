@@ -4511,10 +4511,12 @@ function CategoryCard({ category, index, onClick }: { category: typeof categorie
           className="mb-4"
           style={{
             fontFamily: "'Cormorant Garamond', serif",
-            fontSize: "14px",
-            color: "rgba(200,170,110,0.65)",
-            lineHeight: 1.7,
-            fontStyle: "italic"
+            fontSize: "15.5px",
+            color: "rgba(225, 200, 150, 0.95)",
+            lineHeight: 1.6,
+            fontStyle: "italic",
+            textShadow: "0 2px 8px rgba(0,0,0,0.95), 0 1px 2px rgba(0,0,0,0.8)",
+            letterSpacing: "0.02em"
           }}
         >
           {category.desc}
@@ -4524,13 +4526,17 @@ function CategoryCard({ category, index, onClick }: { category: typeof categorie
           {category.tags.map((tag) => (
             <span
               key={tag}
-              className="border border-[rgba(200,170,110,0.25)] px-2 py-1"
+              className="px-2.5 py-1"
               style={{
                 fontFamily: "'Jost', sans-serif",
                 fontSize: "9px",
                 letterSpacing: "0.18em",
                 textTransform: "uppercase",
-                color: "rgba(200,170,110,0.55)"
+                color: "rgba(210,180,120,0.9)",
+                border: "1px solid rgba(200,170,110,0.4)",
+                background: "rgba(10, 8, 5, 0.6)",
+                backdropFilter: "blur(2px)",
+                textShadow: "0 1px 4px rgba(0,0,0,1)"
               }}
             >
               {tag}
